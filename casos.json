@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizado": "2026-10-09",
+  "atualizado": "2026-11-29",
   "distratores": [
     "Angina instável",
     "IAM sem supra de ST",
@@ -2963,6 +2963,651 @@
       ],
       "comentario": "Doença de Behçet: vasculite de vasos de qualquer calibre, com úlceras orais e genitais, uveíte e trombose. Trombose é inflamatória: o tratamento-base é imunossupressão; colchicina para lesões mucocutâneas.",
       "revisado": true
+    },
+    {
+      "id": "facil-conjuntivite-viral",
+      "data": "2026-12-23",
+      "nivel": "facil",
+      "diagnostico": "Conjuntivite viral",
+      "sinonimos": [
+        "conjuntivite viral",
+        "conjuntivite adenoviral",
+        "conjuntivite por adenovirus",
+        "ceratoconjuntivite adenoviral",
+        "ceratoconjuntivite epidemica",
+        "conjuntivite viral aguda"
+      ],
+      "dicas": [
+        "Homem, 28 anos, procura a UPA com o olho direito vermelho há 2 dias.",
+        "Sente areia no olho e lacrimeja muito, com secreção clara. Hoje o olho esquerdo também começou a ficar vermelho.",
+        "Há uma semana teve dor de garganta e coriza. O filho de 4 anos teve quadro parecido na creche.",
+        "Hiperemia difusa com folículos na conjuntiva tarsal inferior, secreção serosa e linfonodo pré-auricular palpável e doloroso. Acuidade visual preservada, sem dor ocular profunda.",
+        "Teste rápido para adenovírus em swab conjuntival positivo."
+      ],
+      "comentario": "Conjuntivite adenoviral: secreção aquosa, folículos e linfonodo pré-auricular. Tratamento sintomático (compressas frias e lubrificante), higiene das mãos e afastamento; sem colírio antibiótico ou corticoide de rotina.",
+      "revisado": false
+    },
+    {
+      "id": "inter-sindrome-de-takotsubo",
+      "data": "2026-12-23",
+      "nivel": "inter",
+      "diagnostico": "Síndrome de Takotsubo",
+      "sinonimos": [
+        "takotsubo",
+        "sindrome de takotsubo",
+        "cardiomiopatia de takotsubo",
+        "cardiomiopatia induzida por estresse",
+        "cardiomiopatia do estresse",
+        "cardiomiopatia de estresse",
+        "sindrome do coracao partido",
+        "sindrome do balonamento apical"
+      ],
+      "dicas": [
+        "Mulher, 67 anos, chega ao PS com dor torácica opressiva há 1 hora.",
+        "A dor começou no velório do marido, que morreu ontem.",
+        "Pós-menopausa, sem diabetes, sem tabagismo e sem história de doença coronariana.",
+        "FC 112 bpm, crepitações em bases. ECG com supradesnivelamento de ST de V2 a V5. Troponina elevada, mas baixa para a extensão da alteração no ECG.",
+        "Cateterismo: coronárias sem obstrução. Ventriculografia: acinesia médio-apical com hipercinesia basal, ventrículo esquerdo em forma de ânfora."
+      ],
+      "comentario": "Takotsubo: simula IAM com supra após estresse intenso, mas com coronárias normais e balonamento apical. Exige cateterismo para excluir SCA; tratamento de suporte, e a função costuma normalizar em semanas.",
+      "revisado": false
+    },
+    {
+      "id": "dificil-insuficiencia-aortica-cronica",
+      "data": "2026-12-23",
+      "nivel": "dificil",
+      "diagnostico": "Insuficiência aórtica crônica",
+      "sinonimos": [
+        "insuficiencia aortica",
+        "insuficiencia aortica cronica",
+        "regurgitacao aortica",
+        "regurgitacao aortica cronica",
+        "insuficiencia valvar aortica",
+        "insuficiencia aortica grave"
+      ],
+      "dicas": [
+        "Homem, 42 anos, com cansaço aos esforços que piora há 1 ano.",
+        "Sente o coração 'batendo forte' no peito e no pescoço, principalmente quando deita do lado esquerdo.",
+        "Sabe desde jovem que tem valva aórtica bicúspide, mas abandonou o acompanhamento.",
+        "PA 168 x 44 mmHg. Pulso em martelo d'água, pulsação visível das carótidas e balanço da cabeça a cada batimento. Ictus desviado para baixo e para a esquerda. Sopro diastólico aspirativo na borda esternal esquerda, mais audível sentado e inclinado para a frente.",
+        "Ecocardiograma: jato regurgitante com vena contracta de 7 mm e fluxo reverso holodiastólico na aorta descendente; VE dilatado, com diâmetro sistólico final de 52 mm e FEVE de 55%."
+      ],
+      "comentario": "Insuficiência aórtica crônica grave: pressão de pulso ampla e sopro diastólico aspirativo. Troca valvar nos sintomáticos; nos assintomáticos, se FEVE ≤ 55% ou diâmetro sistólico do VE acima de 50 mm.",
+      "revisado": false
+    },
+    {
+      "id": "mdificil-cardiomiopatia-arritmogenica-do-ventriculo-direito",
+      "data": "2026-12-23",
+      "nivel": "mdificil",
+      "diagnostico": "Cardiomiopatia arritmogênica do ventrículo direito",
+      "sinonimos": [
+        "cardiomiopatia arritmogenica",
+        "cardiomiopatia arritmogenica do ventriculo direito",
+        "cardiomiopatia arritmogenica do vd",
+        "displasia arritmogenica do ventriculo direito",
+        "displasia arritmogenica do vd",
+        "cavd",
+        "davd",
+        "arvc",
+        "arvd"
+      ],
+      "dicas": [
+        "Homem, 23 anos, jogador de futebol amador, desmaiou durante uma partida.",
+        "Antes de desmaiar sentiu palpitações rápidas. Já tinha palpitações nos treinos.",
+        "Um primo morreu subitamente aos 28 anos enquanto corria. Não usa drogas nem suplementos.",
+        "Exame físico normal. ECG em ritmo sinusal com ondas T invertidas de V1 a V4. Holter: mais de 1.000 extrassístoles ventriculares em 24 h, com morfologia de bloqueio de ramo esquerdo e eixo superior.",
+        "Onda épsilon de V1 a V3. RM cardíaca: VD dilatado, com discinesia regional, microaneurismas e infiltração fibrogordurosa com realce tardio. Variante patogênica em PKP2 (placofilina-2)."
+      ],
+      "comentario": "Cardiomiopatia arritmogênica do VD: substituição fibrogordurosa do miocárdio, TV com origem no VD e morte súbita em jovens atletas. Suspender esporte competitivo, betabloqueador e CDI após síncope arrítmica; rastrear familiares.",
+      "revisado": false
+    },
+    {
+      "id": "facil-sindrome-do-tunel-do-carpo",
+      "data": "2026-12-24",
+      "nivel": "facil",
+      "diagnostico": "Síndrome do túnel do carpo",
+      "sinonimos": [
+        "tunel do carpo",
+        "sindrome do tunel do carpo",
+        "stc",
+        "neuropatia do mediano",
+        "neuropatia compressiva do mediano",
+        "compressao do nervo mediano"
+      ],
+      "dicas": [
+        "Mulher, 52 anos, com formigamento na mão direita há 4 meses.",
+        "O formigamento a acorda de madrugada e melhora quando ela sacode a mão. Poupa o dedo mínimo.",
+        "É diabética e tem hipotireoidismo. Trabalha como costureira há 20 anos.",
+        "Sinais de Tinel e de Phalen positivos no punho direito. Hipotrofia discreta da eminência tenar e fraqueza na abdução do polegar.",
+        "Eletroneuromiografia: aumento da latência distal motora e redução da velocidade de condução sensitiva do nervo mediano no punho."
+      ],
+      "comentario": "Síndrome do túnel do carpo: parestesia noturna no território do mediano com Tinel e Phalen positivos. Órtese noturna e infiltração nos casos leves; descompressão cirúrgica se houver déficit motor ou falha do tratamento.",
+      "revisado": false
+    },
+    {
+      "id": "inter-acidente-elapidico",
+      "data": "2026-12-24",
+      "nivel": "inter",
+      "diagnostico": "Acidente elapídico",
+      "sinonimos": [
+        "acidente elapidico",
+        "acidente por coral",
+        "picada de coral",
+        "picada de cobra coral",
+        "acidente por micrurus",
+        "envenenamento por coral",
+        "acidente por coral verdadeira",
+        "ofidismo elapidico"
+      ],
+      "dicas": [
+        "Homem, 19 anos, trabalhador rural, chega ao PS 1 hora após ser picado na mão por uma cobra.",
+        "No local há dor leve e quase nenhum inchaço. Não há bolhas nem sangramento.",
+        "Começou a enxergar dobrado e sente as pálpebras pesadas. Diz que a cobra era pequena e colorida.",
+        "Ptose palpebral bilateral, oftalmoplegia, dificuldade para engolir e fácies miastênica. Força reduzida nos membros, sensibilidade normal. Urina de cor normal.",
+        "Tempo de coagulação e CK normais. A serpente trazida tem anéis vermelhos, pretos e brancos que dão a volta completa no corpo e presas fixas anteriores."
+      ],
+      "comentario": "Acidente elapídico (Micrurus): quadro neuroparalítico com pouca reação local. Todo caso é tratado como potencialmente grave: soro antielapídico (10 ampolas IV) e suporte ventilatório; a neostigmina pode ser tentada.",
+      "revisado": false
+    },
+    {
+      "id": "dificil-hemofilia-a",
+      "data": "2026-12-24",
+      "nivel": "dificil",
+      "diagnostico": "Hemofilia A",
+      "sinonimos": [
+        "hemofilia a",
+        "hemofilia classica",
+        "deficiencia de fator viii",
+        "deficiencia do fator viii",
+        "deficiencia de fator 8",
+        "hemofilia tipo a"
+      ],
+      "dicas": [
+        "Menino, 9 anos, com o joelho direito muito inchado e doloroso após cair de bicicleta ontem.",
+        "A mãe conta que ele sempre teve roxos grandes com pequenos traumas e sangrou muito após extrair um dente.",
+        "Um tio materno morreu jovem por sangramento após cirurgia. A irmã não tem sintomas.",
+        "Joelho quente, tenso, com derrame articular volumoso e limitação dolorosa. Equimoses em fases diferentes nas pernas. Sem petéquias, sem sangramento de mucosas.",
+        "Plaquetas 280.000/mm³, TP normal, TTPa 78 s que corrige no teste da mistura. Fator VIII 2%; fator IX e fator de von Willebrand normais."
+      ],
+      "comentario": "Hemofilia A moderada (fator VIII entre 1% e 5%): hemartrose com TTPa prolongado isolado em menino. Repor fator VIII o quanto antes; evitar AINEs e injeções intramusculares. Profilaxia (fator ou emicizumabe) previne a artropatia.",
+      "revisado": false
+    },
+    {
+      "id": "mdificil-doenca-granulomatosa-cronica",
+      "data": "2026-12-24",
+      "nivel": "mdificil",
+      "diagnostico": "Doença granulomatosa crônica",
+      "sinonimos": [
+        "doenca granulomatosa cronica",
+        "dgc",
+        "cgd",
+        "granulomatosa cronica",
+        "deficiencia da nadph oxidase",
+        "doenca granulomatosa cronica da infancia"
+      ],
+      "dicas": [
+        "Menino, 5 anos, internado pela 4ª vez por um abscesso, agora no fígado.",
+        "Desde bebê teve linfadenite cervical que supurou, abscessos de pele por S. aureus e Serratia e uma pneumonia por fungo filamentoso.",
+        "Um irmão por parte de mãe morreu aos 3 anos de infecção grave. A BCG causou abscesso local e linfonodo axilar que supurou.",
+        "Baixo peso, hepatoesplenomegalia, cicatrizes de drenagens no pescoço e na axila, gengivite e aftas.",
+        "Teste da di-hidrorrodamina (DHR) por citometria de fluxo: neutrófilos sem explosão respiratória após estímulo com PMA. Imunoglobulinas normais."
+      ],
+      "comentario": "Doença granulomatosa crônica: defeito da NADPH oxidase dos fagócitos, com infecções por bactérias catalase-positivas e fungos e formação de granulomas. Profilaxia com SMX-TMP e itraconazol; o transplante de células-tronco hematopoéticas é curativo.",
+      "revisado": false
+    },
+    {
+      "id": "facil-prostatite-bacteriana-aguda",
+      "data": "2026-12-25",
+      "nivel": "facil",
+      "diagnostico": "Prostatite bacteriana aguda",
+      "sinonimos": [
+        "prostatite aguda",
+        "prostatite bacteriana aguda",
+        "prostatite aguda bacteriana"
+      ],
+      "dicas": [
+        "Homem, 58 anos, com febre de 39 °C e calafrios desde ontem.",
+        "Ardência para urinar, urgência e jato fraco. Dor no períneo que piora ao sentar.",
+        "Há 1 semana usou sonda vesical de demora durante a correção de uma hérnia inguinal.",
+        "FC 108 bpm, PA 124 x 78 mmHg. Toque retal: próstata aumentada, quente, amolecida e muito dolorosa. Giordano negativo.",
+        "Urina com leucocitúria e nitrito positivo; urocultura com mais de 100.000 UFC/mL de E. coli. PSA 24 ng/mL."
+      ],
+      "comentario": "Prostatite bacteriana aguda: febre, sintomas urinários e próstata quente e dolorosa ao toque. Não fazer massagem prostática; colher urocultura e tratar com quinolona ou SMX-TMP por 2 a 4 semanas. O PSA volta ao normal após o tratamento.",
+      "revisado": false
+    },
+    {
+      "id": "inter-intermacao",
+      "data": "2026-12-25",
+      "nivel": "inter",
+      "diagnostico": "Intermação",
+      "sinonimos": [
+        "intermacao",
+        "insolacao",
+        "golpe de calor",
+        "heat stroke",
+        "intermacao por esforco",
+        "intermacao por exercicio",
+        "hipertermia por esforco"
+      ],
+      "dicas": [
+        "Homem, 22 anos, trazido pelo SAMU após desmaiar numa corrida de rua de 21 km.",
+        "Fazia 34 °C ao meio-dia. Os amigos dizem que ele ficou confuso e cambaleante nos últimos quilômetros.",
+        "Saudável, sem uso de medicações ou drogas e sem anestesia recente. Bebeu pouca água durante a prova.",
+        "Agitado e desorientado, Glasgow 12. Temperatura retal 41,8 °C, FC 148 bpm, PA 92 x 54 mmHg. Pele quente e ainda úmida de suor.",
+        "CK 8.900 U/L, TGO 410 U/L, creatinina 2,1 mg/dL, lactato 5 mmol/L. Temperatura central acima de 40 °C com disfunção do SNC após esforço no calor, sem outra causa."
+      ],
+      "comentario": "Intermação por esforço: temperatura central acima de 40 °C com alteração neurológica. Resfriamento imediato por imersão em água gelada até cerca de 39 °C salva vidas; antitérmicos não funcionam.",
+      "revisado": false
+    },
+    {
+      "id": "dificil-sindrome-dos-ovarios-policisticos",
+      "data": "2026-12-25",
+      "nivel": "dificil",
+      "diagnostico": "Síndrome dos ovários policísticos",
+      "sinonimos": [
+        "sop",
+        "sindrome dos ovarios policisticos",
+        "sindrome do ovario policistico",
+        "ovarios policisticos",
+        "ovario policistico",
+        "sindrome de stein leventhal",
+        "stein leventhal",
+        "pcos"
+      ],
+      "dicas": [
+        "Mulher, 24 anos, procura atendimento porque não menstrua há 4 meses.",
+        "Desde a menarca os ciclos são irregulares, com 4 a 5 menstruações por ano. Teste de gravidez negativo.",
+        "Incomodada com pelos no queixo e no abdome e com acne persistente. Ganhou 12 kg nos últimos 2 anos.",
+        "IMC 31 kg/m². Hirsutismo (Ferriman-Gallwey 14), acne inflamatória e acantose nigricans na nuca e nas axilas. Sem estrias violáceas, sem clitoromegalia, sem voz grave.",
+        "Testosterona total levemente elevada; TSH, prolactina e 17-OH-progesterona normais. USG transvaginal: ovários com 20 ou mais folículos de 2 a 9 mm cada."
+      ],
+      "comentario": "SOP pelos critérios de Rotterdam (2 de 3: oligo-anovulação, hiperandrogenismo e morfologia ovariana), após excluir outras causas. Mudança de estilo de vida, anticoncepcional combinado para o ciclo e o hirsutismo; rastrear diabetes e dislipidemia.",
+      "revisado": false
+    },
+    {
+      "id": "mdificil-lobomicose",
+      "data": "2026-12-25",
+      "nivel": "mdificil",
+      "diagnostico": "Lobomicose",
+      "sinonimos": [
+        "lobomicose",
+        "doenca de jorge lobo",
+        "doenca de lobo",
+        "lacaziose",
+        "blastomicose queloidiana",
+        "lacazia loboi"
+      ],
+      "dicas": [
+        "Homem, 58 anos, seringueiro do Acre, com lesões de pele que crescem devagar há 12 anos.",
+        "As lesões quase não doem e coçam pouco. Nunca teve febre nem perda de peso.",
+        "Trabalha na mata desde criança e lembra de ter se ferido com espinhos no local onde as lesões começaram.",
+        "Nódulos e placas lisos, brilhantes, de aspecto queloidiano, na orelha esquerda e no antebraço. Sem linfonodomegalia; mucosas e pulmões normais.",
+        "Biópsia: grande quantidade de células fúngicas arredondadas, de parede espessa, unidas em cadeias por pontes tubulares ('colar de contas'). A cultura não cresce."
+      ],
+      "comentario": "Lobomicose (Lacazia loboi): micose subcutânea crônica da Amazônia, com lesões queloidianas e sem disseminação sistêmica. Excisão cirúrgica ampla nas lesões localizadas; resposta variável a itraconazol e clofazimina.",
+      "revisado": false
+    },
+    {
+      "id": "facil-gengivoestomatite-herpetica-primaria",
+      "data": "2026-12-26",
+      "nivel": "facil",
+      "diagnostico": "Gengivoestomatite herpética primária",
+      "sinonimos": [
+        "gengivoestomatite herpetica",
+        "gengivoestomatite herpetica primaria",
+        "gengivoestomatite herpetica aguda",
+        "primoinfeccao herpetica",
+        "primoinfeccao por herpes simples",
+        "herpes oral primario"
+      ],
+      "dicas": [
+        "Menino, 2 anos, levado à UPA porque parou de comer e quase não bebe líquidos há 2 dias.",
+        "Febre de 39,5 °C, irritabilidade, baba muito e tem hálito fétido.",
+        "Frequenta creche. Vacinação em dia. Diurese reduzida hoje.",
+        "Gengivas edemaciadas, vermelhas e sangrantes, com vesículas e úlceras rasas em língua, palato duro e lábios. Linfonodos submandibulares dolorosos. Mãos e pés sem lesões.",
+        "Citodiagnóstico de Tzanck com células gigantes multinucleadas; PCR da lesão positivo para herpes simples tipo 1."
+      ],
+      "comentario": "Primoinfecção pelo HSV-1: gengivite intensa e lesões na parte anterior da boca, ao contrário da herpangina. Prioridade é hidratação e analgesia; aciclovir oral ajuda se iniciado nos primeiros 3 dias.",
+      "revisado": false
+    },
+    {
+      "id": "inter-abscesso-retrofaringeo",
+      "data": "2026-12-26",
+      "nivel": "inter",
+      "diagnostico": "Abscesso retrofaríngeo",
+      "sinonimos": [
+        "abscesso retrofaringeo",
+        "abscesso do espaco retrofaringeo",
+        "abscesso retrofaringeo pediatrico",
+        "infeccao do espaco retrofaringeo"
+      ],
+      "dicas": [
+        "Menino, 3 anos, com febre alta e recusa alimentar há 3 dias.",
+        "Começou como um resfriado. Agora baba, chora ao engolir e não quer mexer o pescoço.",
+        "Vacinação completa. Está há 2 dias com amoxicilina, sem melhora.",
+        "Torcicolo com dor à extensão do pescoço, voz abafada, abaulamento da parede posterior da faringe. Sem trismo, amígdalas simétricas, sem estridor.",
+        "Radiografia lateral do pescoço em extensão: espaço pré-vertebral alargado (mais de 7 mm em C2). TC com contraste: coleção com realce periférico atrás da faringe."
+      ],
+      "comentario": "Abscesso retrofaríngeo, típico em menores de 5 anos após IVAS. Risco de obstrução da via aérea e mediastinite: antibiótico IV (ampicilina-sulbactam ou clindamicina) e drenagem cirúrgica se coleção grande ou falha clínica.",
+      "revisado": false
+    },
+    {
+      "id": "dificil-demencia-com-corpos-de-lewy",
+      "data": "2026-12-26",
+      "nivel": "dificil",
+      "diagnostico": "Demência com corpos de Lewy",
+      "sinonimos": [
+        "demencia com corpos de lewy",
+        "demencia por corpos de lewy",
+        "doenca de corpos de lewy",
+        "doenca por corpos de lewy",
+        "demencia de lewy",
+        "corpos de lewy",
+        "lewy",
+        "dcl"
+      ],
+      "dicas": [
+        "Homem, 72 anos, trazido pela filha por esquecimento e confusão que pioraram no último ano.",
+        "Há dias em que está lúcido e conversa bem; em outros, fica sonolento e com o olhar perdido por horas.",
+        "Vê crianças e cachorros dentro de casa que não existem, com riqueza de detalhes. A esposa conta que há anos ele grita e se debate durante os sonhos.",
+        "Bradicinesia e rigidez leves e simétricas, sem tremor de repouso. MEEM 20, com déficit visuoespacial importante (não copia os pentágonos). Ficou muito rígido e confuso depois de receber haloperidol numa internação.",
+        "SPECT com TRODAT: captação dopaminérgica reduzida nos núcleos da base. Polissonografia: sono REM sem atonia."
+      ],
+      "comentario": "Demência com corpos de Lewy: flutuação cognitiva, alucinações visuais bem formadas, parkinsonismo e distúrbio comportamental do sono REM. Evitar antipsicóticos típicos (sensibilidade grave a neurolépticos); inibidor da colinesterase é a base do tratamento.",
+      "revisado": false
+    },
+    {
+      "id": "mdificil-sindrome-de-alport",
+      "data": "2026-12-26",
+      "nivel": "mdificil",
+      "diagnostico": "Síndrome de Alport",
+      "sinonimos": [
+        "alport",
+        "sindrome de alport",
+        "doenca de alport",
+        "nefrite hereditaria",
+        "nefropatia do colageno iv"
+      ],
+      "dicas": [
+        "Jovem, 17 anos, com urina cor de coca-cola há 2 dias, logo após uma gripe.",
+        "Desde criança aparece sangue microscópico na urina em exames de rotina. Agora tem urina espumosa e tornozelos inchados.",
+        "O tio materno faz hemodiálise desde os 30 anos e usa aparelho auditivo. A mãe tem apenas hematúria microscópica.",
+        "PA 142 x 90 mmHg. Audiometria com perda neurossensorial bilateral nas frequências altas. Lâmpada de fenda com lenticone anterior e retina com pontilhado perimacular.",
+        "Microscopia eletrônica da biópsia renal: membrana basal glomerular com espessamento irregular, áreas adelgaçadas e lamelação em 'cesta de vime'. Variante patogênica em COL4A5."
+      ],
+      "comentario": "Síndrome de Alport ligada ao X (COL4A5): hematúria, surdez neurossensorial e lenticone anterior. IECA ou BRA precoce retarda a progressão; transplante renal na DRC terminal, com risco de anti-MBG no enxerto.",
+      "revisado": false
+    },
+    {
+      "id": "facil-cefaleia-do-tipo-tensional",
+      "data": "2026-12-27",
+      "nivel": "facil",
+      "diagnostico": "Cefaleia do tipo tensional",
+      "sinonimos": [
+        "cefaleia tensional",
+        "cefaleia do tipo tensional",
+        "cefaleia tipo tensao",
+        "cefaleia de tensao",
+        "ctt",
+        "cefaleia tensional episodica"
+      ],
+      "dicas": [
+        "Mulher, 35 anos, com dor de cabeça há 3 dias.",
+        "A dor é em aperto, como uma faixa ao redor da cabeça, de intensidade leve a moderada. Não piora ao subir escadas.",
+        "Sem náusea, fotofobia ou fonofobia. Tem dormido mal por prazos no trabalho e tem episódios parecidos algumas vezes por mês.",
+        "Exame neurológico normal, sem rigidez de nuca, fundo de olho normal. Músculos pericranianos e trapézios dolorosos à palpação. PA 118 x 76 mmHg.",
+        "Preenche os critérios da ICHD-3 e não tem nenhum sinal de alarme (SNOOP), o que dispensa neuroimagem."
+      ],
+      "comentario": "Cefaleia do tipo tensional episódica: bilateral, em pressão, leve a moderada, sem náusea e sem piora com esforço. Analgésico simples ou AINE na crise; evitar o uso excessivo de analgésicos.",
+      "revisado": false
+    },
+    {
+      "id": "inter-disseccao-de-arteria-carotida-interna",
+      "data": "2026-12-27",
+      "nivel": "inter",
+      "diagnostico": "Dissecção de artéria carótida interna",
+      "sinonimos": [
+        "disseccao de carotida",
+        "disseccao carotidea",
+        "disseccao da carotida interna",
+        "disseccao de arteria carotida",
+        "disseccao de arteria carotida interna",
+        "disseccao da arteria carotida interna"
+      ],
+      "dicas": [
+        "Mulher, 38 anos, com dor no lado direito do pescoço e da cabeça há 2 dias.",
+        "A dor começou logo depois de um movimento brusco de rotação do pescoço numa aula de crossfit.",
+        "Hoje teve 20 minutos de fraqueza na mão esquerda e fala arrastada, que passaram sozinhos. Sem fatores de risco cardiovascular.",
+        "Pálpebra direita levemente caída e pupila direita menor, sem alteração do suor na face. Zumbido pulsátil à direita. Exame neurológico atual normal.",
+        "Angio-RM cervical: afilamento progressivo da carótida interna direita ('chama de vela') e hematoma intramural em crescente no T1 com supressão de gordura."
+      ],
+      "comentario": "Dissecção da carótida interna: dor cervical ou cefaleia ipsilateral, Horner parcial e isquemia contralateral em jovem. É uma das principais causas de AVC em jovens; tratar com antitrombótico (antiagregação ou anticoagulação).",
+      "revisado": false
+    },
+    {
+      "id": "dificil-pneumonite-de-hipersensibilidade",
+      "data": "2026-12-27",
+      "nivel": "dificil",
+      "diagnostico": "Pneumonite de hipersensibilidade",
+      "sinonimos": [
+        "pneumonite de hipersensibilidade",
+        "pneumonite por hipersensibilidade",
+        "alveolite alergica extrinseca",
+        "pulmao do criador de passaros",
+        "pulmao de criador de aves",
+        "pulmao do criador de aves"
+      ],
+      "dicas": [
+        "Mulher, 55 anos, com tosse seca e falta de ar progressivas há 8 meses.",
+        "Os sintomas melhoram quando passa duas semanas na casa da filha, em outra cidade, e voltam dias depois que ela retorna.",
+        "Nunca fumou. Cria 15 calopsitas e periquitos num viveiro dentro de casa.",
+        "Crepitações inspiratórias e grasnidos (squawks) nas bases. SpO2 91% em ar ambiente, caindo para 85% ao caminhar. Sem baqueteamento digital.",
+        "TC de alta resolução: vidro fosco com nódulos centrolobulares e áreas de aprisionamento aéreo em mosaico (padrão de três densidades). Lavado broncoalveolar com 45% de linfócitos."
+      ],
+      "comentario": "Pneumonite de hipersensibilidade por antígeno aviário. Afastar a exposição é a medida mais importante; corticoide nas formas sintomáticas e antifibrótico se houver fibrose progressiva.",
+      "revisado": false
+    },
+    {
+      "id": "mdificil-ataxia-de-friedreich",
+      "data": "2026-12-27",
+      "nivel": "mdificil",
+      "diagnostico": "Ataxia de Friedreich",
+      "sinonimos": [
+        "ataxia de friedreich",
+        "friedreich",
+        "doenca de friedreich",
+        "ataxia de friedrich",
+        "friedrich"
+      ],
+      "dicas": [
+        "Adolescente, 14 anos, com quedas frequentes e marcha desajeitada há 2 anos.",
+        "Piora no escuro e ao fechar os olhos. A fala ficou arrastada. O rendimento escolar continua bom.",
+        "Os pais são primos de primeiro grau. A irmã mais velha teve quadro parecido e hoje usa cadeira de rodas. Ele começou a ter palpitações.",
+        "Reflexos abolidos nos membros inferiores com Babinski bilateral, perda de propriocepção e vibração, Romberg positivo e dismetria. Pés cavos e escoliose.",
+        "Ecocardiograma com miocardiopatia hipertrófica concêntrica. Teste genético: expansão homozigótica de repetições GAA no gene FXN (frataxina)."
+      ],
+      "comentario": "Ataxia de Friedreich (autossômica recessiva, expansão GAA no FXN): ataxia com arreflexia e Babinski, pés cavos, escoliose, cardiomiopatia hipertrófica e diabetes. A cardiomiopatia é a principal causa de morte; omaveloxolona é o primeiro tratamento modificador aprovado (a partir de 16 anos).",
+      "revisado": false
+    },
+    {
+      "id": "facil-paroniquia-aguda",
+      "data": "2026-12-28",
+      "nivel": "facil",
+      "diagnostico": "Paroníquia aguda",
+      "sinonimos": [
+        "paroniquia",
+        "paroniquia aguda",
+        "panaricio",
+        "unheiro",
+        "paroniquia bacteriana"
+      ],
+      "dicas": [
+        "Homem, 30 anos, com dor latejante no dedo indicador direito há 2 dias.",
+        "Há 4 dias arrancou com os dentes uma 'espiga' de pele ao lado da unha.",
+        "Trabalha como cozinheiro. Sem febre, sem diabetes, sem outras lesões.",
+        "Prega ungueal lateral vermelha, edemaciada e com coleção amarelada flutuante. Polpa digital macia e indolor; tendões flexores sem dor.",
+        "Incisão e drenagem com saída de pus; cultura com Staphylococcus aureus."
+      ],
+      "comentario": "Paroníquia aguda, quase sempre por S. aureus após trauma da cutícula. Com abscesso, a conduta principal é drenar; antibiótico só se houver celulite ao redor.",
+      "revisado": false
+    },
+    {
+      "id": "inter-sindrome-do-choque-toxico-estafilococico",
+      "data": "2026-12-28",
+      "nivel": "inter",
+      "diagnostico": "Síndrome do choque tóxico estafilocócico",
+      "sinonimos": [
+        "choque toxico",
+        "sindrome do choque toxico",
+        "sindrome do choque toxico estafilococico",
+        "choque toxico estafilococico",
+        "sct",
+        "tss"
+      ],
+      "dicas": [
+        "Mulher, 21 anos, trazida ao PS com febre de 39,8 °C, vômitos e diarreia há 1 dia.",
+        "Está muito fraca, fica tonta ao levantar e tem dores musculares intensas.",
+        "Está no 3º dia da menstruação e usa absorvente interno, trocado pela última vez há mais de 12 horas.",
+        "PA 78 x 40 mmHg, FC 132 bpm. Eritema difuso tipo 'queimadura de sol' no tronco e nas palmas, hiperemia conjuntival e da mucosa oral. Sem rigidez de nuca, sem petéquias.",
+        "Creatinina 2,6 mg/dL, plaquetas 82.000/mm³, CK e transaminases elevadas. Hemoculturas negativas; cultura do absorvente com S. aureus produtor de TSST-1. Descamação de palmas e plantas 10 dias depois."
+      ],
+      "comentario": "Síndrome do choque tóxico estafilocócico (TSST-1) associada a absorvente interno. Retirar o corpo estranho, ressuscitação volêmica e antibiótico antiestafilocócico associado a clindamicina para bloquear a produção da toxina.",
+      "revisado": false
+    },
+    {
+      "id": "dificil-doenca-renal-policistica-autossomica-dominante",
+      "data": "2026-12-28",
+      "nivel": "dificil",
+      "diagnostico": "Doença renal policística autossômica dominante",
+      "sinonimos": [
+        "doenca renal policistica",
+        "doenca renal policistica autossomica dominante",
+        "drpad",
+        "adpkd",
+        "rins policisticos",
+        "rim policistico",
+        "policistose renal",
+        "doenca policistica renal"
+      ],
+      "dicas": [
+        "Homem, 39 anos, com dor lombar à direita e urina vermelha há 1 dia.",
+        "Já teve outros episódios de sangue na urina. Descobriu pressão alta aos 30 anos.",
+        "O pai fez hemodiálise e morreu de hemorragia cerebral aos 52 anos. Um tio paterno também precisou de diálise.",
+        "PA 158 x 98 mmHg. Massas irregulares palpáveis nos dois flancos. Fígado palpável a 4 cm do rebordo costal.",
+        "TC de abdome: rins aumentados, com mais de 16 cm, substituídos por inúmeros cistos bilaterais, além de cistos hepáticos. Creatinina 1,6 mg/dL."
+      ],
+      "comentario": "Doença renal policística autossômica dominante (PKD1/PKD2). Controle pressórico com IECA ou BRA, hidratação abundante e tolvaptana se progressão rápida; rastrear aneurisma cerebral com angio-RM quando há história familiar de hemorragia.",
+      "revisado": false
+    },
+    {
+      "id": "mdificil-sindrome-de-chediak-higashi",
+      "data": "2026-12-28",
+      "nivel": "mdificil",
+      "diagnostico": "Síndrome de Chédiak-Higashi",
+      "sinonimos": [
+        "chediak higashi",
+        "sindrome de chediak higashi",
+        "doenca de chediak higashi",
+        "chediak",
+        "sindrome de chediak"
+      ],
+      "dicas": [
+        "Menina, 3 anos, com infecções de pele e pulmão de repetição desde o primeiro ano de vida.",
+        "Sangra fácil na gengiva e tem roxos com pequenos traumas. Já fez vários ciclos de antibiótico.",
+        "Os pais são consanguíneos. A mãe diz que ela tem incômodo com a luz e sempre teve pele e cabelo mais claros que os irmãos.",
+        "Albinismo oculocutâneo parcial, cabelo prateado-acinzentado, nistagmo e fotofobia. Hepatoesplenomegalia leve.",
+        "Esfregaço de sangue periférico: grânulos citoplasmáticos gigantes em neutrófilos e linfócitos. Microscopia do cabelo com grumos grandes e regulares de melanina."
+      ],
+      "comentario": "Chédiak-Higashi (gene LYST): defeito do tráfego lisossomal com albinismo parcial, infecções piogênicas e grânulos gigantes nos leucócitos. Risco de fase acelerada (linfo-histiocitose hemofagocítica); o transplante de células-tronco hematopoéticas é o tratamento definitivo.",
+      "revisado": false
+    },
+    {
+      "id": "facil-urticaria-aguda",
+      "data": "2026-12-29",
+      "nivel": "facil",
+      "diagnostico": "Urticária aguda",
+      "sinonimos": [
+        "urticaria aguda",
+        "urticaria aguda espontanea",
+        "urticaria alergica aguda",
+        "urticaria aguda alergica"
+      ],
+      "dicas": [
+        "Mulher, 24 anos, chega à UPA com coceira intensa pelo corpo há 3 horas.",
+        "Começou depois de jantar camarão. Surgiram placas vermelhas que somem de um lugar e aparecem em outro em poucas horas.",
+        "Sem falta de ar, sem rouquidão, sem vômitos ou dor abdominal. Nunca teve quadro parecido.",
+        "Placas eritematoedematosas de bordas bem definidas e centro mais pálido em tronco e membros, que somem à digitopressão. Sem edema de lábios ou língua. PA 116 x 74 mmHg, SpO2 99%.",
+        "Cada lesão marcada com caneta desaparece em menos de 24 horas sem deixar mancha ou púrpura."
+      ],
+      "comentario": "Urticária aguda (menos de 6 semanas). Sem acometimento respiratório, cardiovascular ou gastrointestinal, não é anafilaxia: anti-histamínico H1 de segunda geração e afastar o desencadeante.",
+      "revisado": false
+    },
+    {
+      "id": "inter-megacolon-toxico",
+      "data": "2026-12-29",
+      "nivel": "inter",
+      "diagnostico": "Megacólon tóxico",
+      "sinonimos": [
+        "megacolon toxico",
+        "megacolon toxico por retocolite",
+        "dilatacao toxica do colon",
+        "colite toxica"
+      ],
+      "dicas": [
+        "Homem, 26 anos, com diarreia com sangue há 3 semanas e agora com a barriga distendida.",
+        "Chegava a 10 evacuações por dia; nas últimas 24 horas evacuou menos, mas a barriga inchou e dói muito.",
+        "Tem retocolite ulcerativa há 1 ano e parou a mesalazina por conta própria. Ontem tomou loperamida para segurar a diarreia.",
+        "Febre de 38,9 °C, FC 124 bpm, PA 96 x 60 mmHg, prostrado. Abdome distendido, timpânico, doloroso difusamente, com ruídos hidroaéreos diminuídos.",
+        "Radiografia de abdome: cólon transverso com 7,5 cm de diâmetro e perda das haustrações. Leucócitos 18.500/mm³, Hb 9,2 g/dL, albumina 2,4 g/dL."
+      ],
+      "comentario": "Megacólon tóxico: cólon acima de 6 cm com toxicidade sistêmica em colite grave; antidiarreicos e opioides precipitam. Suspender esses fármacos, corticoide IV, antibiótico, pesquisar C. difficile e acionar o cirurgião; colectomia se piora ou perfuração.",
+      "revisado": false
+    },
+    {
+      "id": "dificil-leucemia-linfocitica-cronica",
+      "data": "2026-12-29",
+      "nivel": "dificil",
+      "diagnostico": "Leucemia linfocítica crônica",
+      "sinonimos": [
+        "llc",
+        "leucemia linfocitica cronica",
+        "leucemia linfoide cronica",
+        "leucemia linfatica cronica",
+        "cll",
+        "linfoma linfocitico de pequenas celulas"
+      ],
+      "dicas": [
+        "Homem, 68 anos, assintomático, encaminhado por alteração no hemograma de rotina.",
+        "Notou caroços indolores no pescoço e nas axilas há alguns meses. Sem febre, sudorese noturna ou perda de peso.",
+        "Teve herpes-zóster no ano passado e duas pneumonias nos últimos 2 anos.",
+        "Linfonodos cervicais, axilares e inguinais de 1 a 2 cm, móveis e fibroelásticos. Baço palpável a 2 cm do rebordo costal.",
+        "Leucócitos 62.000/mm³, com 85% de linfócitos pequenos e maduros e muitas sombras de Gumprecht (smudge cells). Imunofenotipagem: linfócitos B CD5+, CD23+, CD20 fraco, com restrição de cadeia leve."
+      ],
+      "comentario": "LLC: linfocitose B monoclonal ≥ 5.000/mm³ com fenótipo CD5+/CD23+. Tratar só se doença ativa (citopenias, sintomas B, massas volumosas); antes de tratar, pesquisar del(17p)/TP53 e o status do IGHV.",
+      "revisado": false
+    },
+    {
+      "id": "mdificil-doenca-de-menetrier",
+      "data": "2026-12-29",
+      "nivel": "mdificil",
+      "diagnostico": "Doença de Ménétrier",
+      "sinonimos": [
+        "menetrier",
+        "doenca de menetrier",
+        "gastropatia hipertrofica gigante",
+        "gastropatia hiperplasica gigante",
+        "gastrite hipertrofica gigante",
+        "gastropatia hipertrofica perdedora de proteinas"
+      ],
+      "dicas": [
+        "Homem, 50 anos, com dor epigástrica e plenitude após as refeições há 6 meses.",
+        "Náuseas, vômitos ocasionais e perda de 9 kg. Agora as pernas incham.",
+        "Não usa AINE e não bebe. Sem doença hepática, renal ou cardíaca conhecida; urina sem proteína.",
+        "Edema de membros inferiores até os joelhos, sem ascite e sem estigmas de hepatopatia. Albumina 2,1 g/dL.",
+        "EDA: pregas gástricas gigantes, cerebriformes, no corpo e no fundo, poupando o antro. Biópsia profunda com hiperplasia foveolar acentuada e atrofia glandular; hipocloridria, gastrina normal e alfa-1 antitripsina fecal aumentada."
+      ],
+      "comentario": "Doença de Ménétrier: gastropatia hiperplásica com pregas gigantes que poupam o antro, hipocloridria e perda de proteína pelo estômago (excesso de TGF-alfa). Cetuximabe (anti-EGFR) é a terapia mais eficaz; gastrectomia nos refratários.",
+      "revisado": false
     },
     {
       "id": "facil-convulsao-febril-simples",
