@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizado": "2026-10-09",
+  "atualizado": "2026-12-06",
   "distratores": [
     "Angina instável",
     "IAM sem supra de ST",
@@ -2963,6 +2963,639 @@
       ],
       "comentario": "Doença de Behçet: vasculite de vasos de qualquer calibre, com úlceras orais e genitais, uveíte e trombose. Trombose é inflamatória: o tratamento-base é imunossupressão; colchicina para lesões mucocutâneas.",
       "revisado": true
+    },
+    {
+      "id": "facil-mastite-puerperal",
+      "data": "2026-12-30",
+      "nivel": "facil",
+      "diagnostico": "Mastite puerperal",
+      "sinonimos": [
+        "mastite",
+        "mastite puerperal",
+        "mastite lactacional",
+        "mastite aguda puerperal",
+        "mastite infecciosa"
+      ],
+      "dicas": [
+        "Mulher, 27 anos, com febre de 38,9 °C e calafrios há 1 dia.",
+        "Está com dor e vermelhidão em uma das mamas, que pioraram nos últimos 2 dias. Sente o corpo todo dolorido, 'como se estivesse gripada'.",
+        "Teve parto normal há 3 semanas e amamenta em livre demanda. Tem fissura no mamilo direito e o bebê pega mal o peito.",
+        "Mama direita com área em cunha eritematosa, quente e dolorosa no quadrante superior externo, sem flutuação. Fissura no mamilo direito.",
+        "Ultrassonografia mamária sem coleção (afasta abscesso). Leucócitos 14.500/mm³; cultura do leite com Staphylococcus aureus."
+      ],
+      "comentario": "Mastite lactacional, geralmente por S. aureus a partir de fissura mamilar. Manter a amamentação e o esvaziamento da mama, analgesia e antibiótico antiestafilocócico (cefalexina); USG se não melhorar em 48–72 h para afastar abscesso.",
+      "revisado": false
+    },
+    {
+      "id": "inter-angioedema-induzido-por-ieca",
+      "data": "2026-12-30",
+      "nivel": "inter",
+      "diagnostico": "Angioedema induzido por IECA",
+      "sinonimos": [
+        "angioedema por ieca",
+        "angioedema induzido por ieca",
+        "angioedema por enalapril",
+        "angioedema por inibidor da eca",
+        "angioedema por bradicinina",
+        "angioedema bradicininergico"
+      ],
+      "dicas": [
+        "Homem, 58 anos, negro, chega ao PS com inchaço na boca que começou ao acordar.",
+        "O lábio inferior e a língua incharam muito em 4 horas e a fala ficou 'empastada'. Não tem coceira nem placas pelo corpo e não comeu nada diferente.",
+        "Hipertenso, toma enalapril 20 mg 2x/dia há 3 anos. Nunca teve reação a remédios. Não há casos parecidos na família.",
+        "Edema assimétrico de lábio e língua, sem urticária, sem sibilos, sem hipotensão. Voz abafada, sem estridor. Não melhorou com adrenalina IM, anti-histamínico e corticoide.",
+        "Nasofibrolaringoscopia com edema de base de língua, sem acometer a glote. C4 e inibidor de C1-esterase (nível e função) normais; triptase sérica normal."
+      ],
+      "comentario": "Angioedema mediado por bradicinina pelo IECA (mais comum em negros, pode surgir após anos de uso). Não responde a adrenalina nem anti-histamínico: prioridade é a via aérea e suspender o IECA para sempre; icatibanto ou plasma fresco são opções.",
+      "revisado": false
+    },
+    {
+      "id": "dificil-poliangeite-microscopica",
+      "data": "2026-12-30",
+      "nivel": "dificil",
+      "diagnostico": "Poliangeíte microscópica",
+      "sinonimos": [
+        "poliangeite microscopica",
+        "poliangiite microscopica",
+        "poliarterite microscopica",
+        "pam"
+      ],
+      "dicas": [
+        "Homem, 64 anos, com cansaço, febre baixa e perda de 7 kg em 2 meses.",
+        "Há 1 semana tossiu sangue algumas vezes e notou a urina escura, 'cor de Coca-Cola'.",
+        "Sem asma, sem sinusite ou otite de repetição, sem lesões nasais. No último mês teve dores musculares e formigamento no pé direito.",
+        "PA 168 x 98 mmHg, crepitações em bases, púrpura palpável em membros inferiores e pé caído à direita. Nariz e ouvidos normais.",
+        "Creatinina 3,8 mg/dL, hematúria dismórfica com cilindros hemáticos. p-ANCA anti-MPO positivo, anti-MBG negativo. Biópsia renal: glomerulonefrite necrosante crescêntica pauci-imune, sem granulomas."
+      ],
+      "comentario": "Poliangeíte microscópica: vasculite de pequenos vasos ANCA anti-MPO, com síndrome pulmão-rim e mononeurite, sem granulomas (diferente da GPA). Indução com pulso de corticoide e rituximabe ou ciclofosfamida.",
+      "revisado": false
+    },
+    {
+      "id": "mdificil-homocistinuria",
+      "data": "2026-12-30",
+      "nivel": "mdificil",
+      "diagnostico": "Homocistinúria",
+      "sinonimos": [
+        "homocistinuria",
+        "homocistinuria classica",
+        "deficiencia de cistationina beta sintase",
+        "deficiencia de cbs"
+      ],
+      "dicas": [
+        "Homem, 19 anos, com dor e inchaço na panturrilha esquerda há 3 dias.",
+        "O Doppler confirmou trombose venosa profunda. É o segundo episódio de trombose, sem fator desencadeante.",
+        "Usa óculos de grau alto desde criança e já operou o cristalino de um olho. Teve dificuldade escolar. Os pais são primos.",
+        "Alto e magro, com membros longos, pectus excavatum, cabelos claros e finos. Lâmpada de fenda: subluxação do cristalino para baixo (inferonasal).",
+        "Homocisteína total plasmática de 210 µmol/L com metionina elevada. Sequenciamento com mutação bialélica no gene CBS."
+      ],
+      "comentario": "Homocistinúria clássica (deficiência de cistationina beta-sintase): hábito marfanoide, deficiência intelectual, ectopia do cristalino para baixo (no Marfan, para cima) e tromboses. Testar resposta à piridoxina; dieta pobre em metionina e betaína.",
+      "revisado": false
+    },
+    {
+      "id": "facil-doenca-do-refluxo-gastroesofagico",
+      "data": "2026-12-31",
+      "nivel": "facil",
+      "diagnostico": "Doença do refluxo gastroesofágico",
+      "sinonimos": [
+        "drge",
+        "doenca do refluxo gastroesofagico",
+        "doenca do refluxo",
+        "refluxo gastroesofagico",
+        "refluxo",
+        "esofagite de refluxo",
+        "esofagite erosiva",
+        "esofagite peptica"
+      ],
+      "dicas": [
+        "Homem, 45 anos, vem à UPA com dor em queimação no peito há 2 horas.",
+        "A dor sobe do estômago para a garganta, começou ao deitar logo após um jantar pesado e melhora parcialmente com antiácido. Sente gosto azedo na boca.",
+        "Obeso, fumante, toma vários cafés por dia. Há 1 ano tem esses episódios 3 vezes por semana, além de tosse seca à noite. Sem dispneia aos esforços.",
+        "Bom estado geral, PA 128 x 82 mmHg, FC 80 bpm, abdome sem dor. ECG e troponina ultrassensível seriada normais.",
+        "Endoscopia digestiva alta com erosões maiores que 5 mm no esôfago distal, sem confluência entre as pregas (Los Angeles B). pHmetria de 24 h com tempo de exposição ácida de 8%."
+      ],
+      "comentario": "DRGE típica (pirose e regurgitação). Na dor torácica, afastar SCA antes; esofagite LA B ou mais, ou exposição ácida > 6% na pHmetria, confirmam. Medidas comportamentais e IBP por 8 semanas.",
+      "revisado": false
+    },
+    {
+      "id": "inter-neutropenia-febril",
+      "data": "2026-12-31",
+      "nivel": "inter",
+      "diagnostico": "Neutropenia febril",
+      "sinonimos": [
+        "neutropenia febril",
+        "febre neutropenica",
+        "neutropenia febril pos quimioterapia",
+        "neutropenia febril pos qt"
+      ],
+      "dicas": [
+        "Mulher, 49 anos, com febre de 38,6 °C e calafrios desde a madrugada.",
+        "Sem tosse, sem disúria, sem diarreia. Sente-se muito fraca e tem feridas dolorosas na boca.",
+        "Em tratamento de câncer de mama: fez o 2º ciclo de doxorrubicina e ciclofosfamida há 10 dias. Tem cateter venoso totalmente implantado.",
+        "PA 104 x 62 mmHg, FC 112 bpm, FR 20 irpm. Mucosite oral. Pulmões limpos, local do cateter sem secreção, abdome indolor.",
+        "Leucócitos 600/mm³ com 200 neutrófilos/mm³, Hb 10 g/dL, plaquetas 98.000/mm³, lactato 1,6 mmol/L. Hemoculturas colhidas do cateter e de veia periférica."
+      ],
+      "comentario": "Neutropenia febril (febre ≥ 38,3 °C, ou ≥ 38 °C por 1 h, com neutrófilos < 500/mm³) no nadir da quimioterapia. Colher culturas e iniciar antibiótico antipseudomonas (cefepime ou piperacilina-tazobactam) em até 1 hora.",
+      "revisado": false
+    },
+    {
+      "id": "dificil-siringomielia",
+      "data": "2026-12-31",
+      "nivel": "dificil",
+      "diagnostico": "Siringomielia",
+      "sinonimos": [
+        "siringomielia",
+        "siringomielia cervical",
+        "siringe medular",
+        "siringe cervical",
+        "cavidade siringomielica"
+      ],
+      "dicas": [
+        "Homem, 35 anos, com dormência e fraqueza nas mãos há 2 anos, piorando devagar.",
+        "Queimou as mãos várias vezes cozinhando sem perceber; só via a bolha depois. Tem dor em queimação nos ombros e na nuca.",
+        "Tem dor de cabeça na nuca que piora ao tossir e ao fazer força. Sem diabetes, sem álcool; exame de hanseníase anterior negativo.",
+        "Perda da sensibilidade térmica e dolorosa 'em capa' nos ombros e braços, com tato e propriocepção preservados. Atrofia de interósseos, arreflexia nos membros superiores e hiper-reflexia nos inferiores.",
+        "RM de coluna cervical: cavidade cística intramedular central de C2 a T2. RM de crânio com tonsilas cerebelares 9 mm abaixo do forame magno (Chiari tipo I)."
+      ],
+      "comentario": "Siringomielia (geralmente associada a Chiari I): a cavidade central interrompe as fibras espinotalâmicas que cruzam, gerando perda sensitiva dissociada em capa e amiotrofia das mãos. Sintomática: descompressão da fossa posterior.",
+      "revisado": false
+    },
+    {
+      "id": "mdificil-sindrome-da-pessoa-rigida",
+      "data": "2026-12-31",
+      "nivel": "mdificil",
+      "diagnostico": "Síndrome da pessoa rígida",
+      "sinonimos": [
+        "sindrome da pessoa rigida",
+        "pessoa rigida",
+        "stiff person",
+        "sindrome stiff person",
+        "stiff man",
+        "sindrome do homem rigido"
+      ],
+      "dicas": [
+        "Mulher, 46 anos, com rigidez nas costas e dificuldade para andar há 1 ano.",
+        "Os músculos 'travam' com espasmos muito dolorosos quando leva um susto, ouve uma buzina ou alguém a toca. Tem medo de atravessar a rua e já caiu 'dura como uma estátua'.",
+        "Tem diabetes tipo 1 desde os 30 anos e vitiligo. Já foi rotulada de ansiosa; melhora bastante com diazepam.",
+        "Hiperlordose lombar fixa, contração contínua da musculatura paravertebral e abdominal, marcha lenta e rígida. Força e sensibilidade normais, sem sinais piramidais.",
+        "Anti-GAD65 sérico muito elevado (> 2.000 U/mL) e presente no liquor. Eletroneuromiografia com atividade contínua de unidades motoras em agonistas e antagonistas, que cessa com diazepam IV."
+      ],
+      "comentario": "Síndrome da pessoa rígida: autoimune (anti-GAD), com rigidez axial e espasmos provocados por estímulos, associada a DM1 e outras autoimunidades. Benzodiazepínico e baclofeno; imunoglobulina IV nos refratários; se anti-anfifisina, buscar câncer de mama.",
+      "revisado": false
+    },
+    {
+      "id": "facil-fratura-supracondiliana-do-umero",
+      "data": "2027-01-01",
+      "nivel": "facil",
+      "diagnostico": "Fratura supracondiliana do úmero",
+      "sinonimos": [
+        "fratura supracondiliana",
+        "fratura supracondiliana do umero",
+        "fratura supracondiliana de umero",
+        "fratura supracondilar",
+        "fratura supracondilar do umero"
+      ],
+      "dicas": [
+        "Menino, 6 anos, trazido pela mãe chorando com dor no cotovelo esquerdo.",
+        "Caiu do trepa-trepa no parquinho há 1 hora, apoiando a mão com o braço esticado. Não deixa ninguém mexer no braço.",
+        "Sem doenças prévias, vacinação em dia. Não há relato de traumas anteriores nem suspeita de maus-tratos; a queda foi presenciada pela professora.",
+        "Cotovelo muito edemaciado, com deformidade em extensão e equimose na prega anterior. Pulso radial palpável e mão bem perfundida; não consegue fazer o sinal de 'OK' com polegar e indicador.",
+        "Radiografia do cotovelo: traço transversal no úmero distal acima dos côndilos, com desvio posterior completo do fragmento distal (Gartland III) e sinal do coxim gorduroso posterior."
+      ],
+      "comentario": "Fratura supracondiliana do úmero: a fratura de cotovelo mais comum na criança (queda com a mão espalmada). Checar pulso e nervos (o interósseo anterior é o mais lesado); Gartland III exige redução e fixação percutânea com fios.",
+      "revisado": false
+    },
+    {
+      "id": "inter-fibrilacao-atrial-pre-excitada",
+      "data": "2027-01-01",
+      "nivel": "inter",
+      "diagnostico": "Fibrilação atrial pré-excitada (Wolff-Parkinson-White)",
+      "sinonimos": [
+        "fa pre excitada",
+        "fibrilacao atrial pre excitada",
+        "fa com pre excitacao",
+        "fibrilacao atrial com pre excitacao",
+        "wolff parkinson white",
+        "sindrome de wolff parkinson white",
+        "wpw",
+        "fa na wpw"
+      ],
+      "dicas": [
+        "Homem, 22 anos, com palpitação forte e tontura há 1 hora.",
+        "Começou de repente durante um jogo de futebol. Sem dor no peito. Já teve 2 episódios curtos de taquicardia que passaram sozinhos.",
+        "Um ECG do exame admissional, há 1 ano, foi chamado de 'alterado', mas ele não voltou ao médico. Nega uso de drogas.",
+        "PA 98 x 60 mmHg, FC em torno de 230 bpm e irregular, consciente, extremidades frias com enchimento capilar lentificado.",
+        "ECG: taquicardia irregularmente irregular com QRS largos de morfologias que variam batimento a batimento, menor intervalo RR de 200 ms. Após a cardioversão, PR curto e onda delta."
+      ],
+      "comentario": "FA conduzida por via acessória (WPW): taquicardia irregular de QRS largo e bizarro. Não usar bloqueadores do nó AV (adenosina, verapamil, diltiazem, betabloqueador, digoxina, amiodarona IV); cardioversão elétrica se instável ou procainamida, e depois ablação da via.",
+      "revisado": false
+    },
+    {
+      "id": "dificil-bocio-multinodular-toxico",
+      "data": "2027-01-01",
+      "nivel": "dificil",
+      "diagnostico": "Bócio multinodular tóxico",
+      "sinonimos": [
+        "bocio multinodular toxico",
+        "bocio toxico multinodular",
+        "bocio nodular toxico",
+        "bocio multinodular hiperfuncionante",
+        "doenca de plummer",
+        "bmnt"
+      ],
+      "dicas": [
+        "Mulher, 71 anos, com palpitações e perda de 5 kg em 3 meses.",
+        "Sente-se agitada, dorme mal e o intestino ficou mais solto. Nega dor no pescoço.",
+        "Há 20 anos tem um 'papo' que cresce devagar e nunca foi investigado. Não usa amiodarona, não fez exames com contraste iodado e não há doença de tireoide na família.",
+        "FC 118 bpm irregular, tremor fino. Tireoide aumentada, com vários nódulos endurecidos e indolores; sem exoftalmia nem mixedema pré-tibial.",
+        "TSH < 0,01 mUI/L, T4 livre 3,1 ng/dL, TRAb negativo. Cintilografia com múltiplos nódulos hipercaptantes intercalados com áreas hipocaptantes e supressão do restante do parênquima."
+      ],
+      "comentario": "Bócio multinodular tóxico: causa comum de hipertireoidismo em idosos com bócio antigo (frequente FA). TRAb negativo e cintilografia com nódulos quentes e frios; betabloqueador e metimazol, com tratamento definitivo por iodo radioativo ou tireoidectomia.",
+      "revisado": false
+    },
+    {
+      "id": "mdificil-adrenoleucodistrofia-ligada-ao-x",
+      "data": "2027-01-01",
+      "nivel": "mdificil",
+      "diagnostico": "Adrenoleucodistrofia ligada ao X",
+      "sinonimos": [
+        "adrenoleucodistrofia",
+        "adrenoleucodistrofia ligada ao x",
+        "adrenoleucodistrofia cerebral",
+        "x ald",
+        "ald"
+      ],
+      "dicas": [
+        "Menino, 8 anos, levado ao PS após a primeira convulsão.",
+        "Há 6 meses os pais notam mudança de comportamento, desatenção e queda nas notas; agora esbarra nas coisas e não enxerga bem de um lado.",
+        "Os pais acham que ele 'vive bronzeado' mesmo no inverno. Um tio materno morreu na infância de uma doença que 'foi paralisando o corpo'.",
+        "Hemianopsia, hiper-reflexia e incoordenação. Hiperpigmentação em gengivas e nas pregas palmares. PA 88 x 50 mmHg.",
+        "RM de crânio com desmielinização simétrica da substância branca parieto-occipital e do esplênio do corpo caloso, com realce na borda. Ácidos graxos de cadeia muito longa (C26:0) elevados; ACTH alto e cortisol baixo; mutação no ABCD1."
+      ],
+      "comentario": "Adrenoleucodistrofia ligada ao X (gene ABCD1): acúmulo de ácidos graxos de cadeia muito longa, com insuficiência adrenal e desmielinização cerebral em meninos. Repor corticoide; transplante de células-tronco hematopoéticas na fase inicial da doença cerebral.",
+      "revisado": false
+    },
+    {
+      "id": "facil-intoxicacao-por-benzodiazepinicos",
+      "data": "2027-01-02",
+      "nivel": "facil",
+      "diagnostico": "Intoxicação por benzodiazepínicos",
+      "sinonimos": [
+        "intoxicacao por benzodiazepinicos",
+        "intoxicacao por benzodiazepinico",
+        "intoxicacao benzodiazepinica",
+        "overdose de benzodiazepinico",
+        "overdose de benzodiazepinicos",
+        "intoxicacao por bzd"
+      ],
+      "dicas": [
+        "Mulher, 34 anos, trazida pelo SAMU sonolenta, encontrada pela irmã no quarto.",
+        "Desperta ao chamado alto, fala arrastada e volta a dormir. Sem vômitos, sem liberação esfincteriana, sem movimentos anormais.",
+        "Tem transtorno de ansiedade e insônia, com receita de controle especial. Brigou com o namorado ontem. A irmã achou cartelas vazias de um remédio 'tarja preta' perto da cama.",
+        "PA 112 x 70 mmHg, FC 78 bpm, FR 14 irpm, SpO2 96%, Tax 36,4 °C. Pupilas médias e fotorreagentes, ataxia e nistagmo, sem sinais focais. Glicemia capilar 102 mg/dL.",
+        "Imunoensaio de drogas na urina positivo para benzodiazepínicos; etanol sérico, paracetamol e salicilato negativos. ECG e TC de crânio normais."
+      ],
+      "comentario": "Intoxicação isolada por benzodiazepínico: sedação com sinais vitais preservados. Tratamento de suporte; flumazenil não é rotina (risco de convulsão em usuários crônicos e coingestões). Pesquisar coingestão e avaliar risco de suicídio.",
+      "revisado": false
+    },
+    {
+      "id": "inter-compressao-medular-metastatica",
+      "data": "2027-01-02",
+      "nivel": "inter",
+      "diagnostico": "Compressão medular metastática",
+      "sinonimos": [
+        "compressao medular",
+        "compressao medular metastatica",
+        "compressao medular maligna",
+        "compressao medular neoplasica",
+        "sindrome de compressao medular"
+      ],
+      "dicas": [
+        "Homem, 68 anos, com dor nas costas há 3 semanas e agora fraqueza nas pernas.",
+        "A dor é na coluna torácica, piora deitado à noite e ao tossir, e irradia em faixa para o tórax. Há 2 dias tropeça ao andar e hoje não conseguiu subir a escada.",
+        "Teve câncer de próstata tratado há 4 anos e abandonou o acompanhamento. Perdeu 6 kg em 3 meses.",
+        "Paraparesia grau 3, hiper-reflexia patelar e aquileu, Babinski bilateral, nível sensitivo em T8 e bexigoma. Dor à percussão da coluna torácica.",
+        "RM de coluna total com metástases vertebrais múltiplas, colapso de T7 e massa epidural comprimindo a medula. PSA de 380 ng/mL."
+      ],
+      "comentario": "Compressão medular metastática: emergência oncológica. Dexametasona imediata, RM de toda a coluna e avaliação para descompressão cirúrgica e/ou radioterapia em até 24 h; o prognóstico depende da capacidade de andar no diagnóstico.",
+      "revisado": false
+    },
+    {
+      "id": "dificil-lupus-induzido-por-farmacos",
+      "data": "2027-01-02",
+      "nivel": "dificil",
+      "diagnostico": "Lúpus induzido por fármacos",
+      "sinonimos": [
+        "lupus induzido por farmacos",
+        "lupus induzido por drogas",
+        "lupus induzido por medicamentos",
+        "lupus induzido por hidralazina",
+        "lupus farmacoinduzido",
+        "lupus medicamentoso"
+      ],
+      "dicas": [
+        "Homem, 66 anos, com dores nas juntas e febre baixa há 6 semanas.",
+        "Dói nas mãos, punhos e joelhos, sente muito cansaço e tem dor no peito ao respirar fundo.",
+        "Hipertenso de difícil controle; há 8 meses iniciou hidralazina 50 mg 3x/dia. Sem lesões de pele, sem úlceras orais, urina sem espuma.",
+        "Atrito pericárdico e sinovite discreta em punhos e metacarpofalângicas. Sem eritema malar, sem alopecia, sem edema.",
+        "FAN 1:640 padrão nuclear homogêneo, anti-histona positivo, anti-DNA nativo e anti-Sm negativos, complemento normal. Urina tipo 1 normal."
+      ],
+      "comentario": "Lúpus induzido por fármacos (hidralazina, procainamida, isoniazida, minociclina, anti-TNF): artrite e serosite com anti-histona positivo, anti-DNA e complemento normais e sem acometer rim ou SNC. Suspender a droga; melhora em semanas.",
+      "revisado": false
+    },
+    {
+      "id": "mdificil-sindrome-de-wiskott-aldrich",
+      "data": "2027-01-02",
+      "nivel": "mdificil",
+      "diagnostico": "Síndrome de Wiskott-Aldrich",
+      "sinonimos": [
+        "wiskott aldrich",
+        "sindrome de wiskott aldrich",
+        "swa"
+      ],
+      "dicas": [
+        "Menino, 14 meses, trazido com febre e secreção no ouvido pela quarta vez no ano.",
+        "Desde os primeiros meses tem fezes com sangue e manchas roxas com facilidade. Já teve 2 pneumonias.",
+        "Tem eczema extenso desde o 2º mês de vida. Um irmão da mãe morreu aos 3 anos por sangramento cerebral.",
+        "Eczema em face e dobras, petéquias difusas e otite média supurada. Sem hepatoesplenomegalia.",
+        "Plaquetas 18.000/mm³ com volume plaquetário médio de 5 fL (microplaquetas). IgM baixa, IgA e IgE altas. Proteína WASP ausente na citometria; mutação no gene WAS."
+      ],
+      "comentario": "Wiskott-Aldrich (ligada ao X): eczema, plaquetopenia com plaquetas pequenas e imunodeficiência com infecções por germes encapsulados; risco de autoimunidade e linfoma. Transplante de células-tronco hematopoéticas é curativo.",
+      "revisado": false
+    },
+    {
+      "id": "facil-vaginose-bacteriana",
+      "data": "2027-01-03",
+      "nivel": "facil",
+      "diagnostico": "Vaginose bacteriana",
+      "sinonimos": [
+        "vaginose",
+        "vaginose bacteriana",
+        "gardnerella",
+        "vaginose por gardnerella",
+        "gardnerelose"
+      ],
+      "dicas": [
+        "Mulher, 26 anos, com corrimento vaginal há 1 semana.",
+        "O corrimento é fino e acinzentado, sem coceira e sem dor. O que mais incomoda é o cheiro forte, pior após a relação sexual e na menstruação.",
+        "Tem novo parceiro há 2 meses, não usa preservativo e costuma fazer duchas vaginais. Sem febre nem dor pélvica.",
+        "Exame especular: conteúdo homogêneo branco-acinzentado, aderido às paredes, sem hiperemia de vagina ou colo. Toque sem dor à mobilização do colo.",
+        "pH vaginal 5,0, teste das aminas (KOH 10%) com odor de peixe e células-guia (clue cells) na bacterioscopia, com escore de Nugent 8."
+      ],
+      "comentario": "Vaginose bacteriana (critérios de Amsel: corrimento homogêneo, pH > 4,5, teste das aminas positivo e clue cells). Metronidazol 500 mg VO de 12/12 h por 7 dias; não é IST e o parceiro não precisa ser tratado.",
+      "revisado": false
+    },
+    {
+      "id": "inter-intoxicacao-por-cocaina",
+      "data": "2027-01-03",
+      "nivel": "inter",
+      "diagnostico": "Intoxicação por cocaína",
+      "sinonimos": [
+        "intoxicacao por cocaina",
+        "intoxicacao aguda por cocaina",
+        "intoxicacao por crack",
+        "overdose de cocaina",
+        "toxicidade por cocaina",
+        "sindrome simpaticomimetica por cocaina"
+      ],
+      "dicas": [
+        "Homem, 27 anos, trazido por amigos ao PS muito agitado e com dor no peito.",
+        "Estava numa festa desde a noite anterior. Está suado, inquieto, diz que 'o coração vai sair pela boca' e que vê vultos.",
+        "Já teve 2 atendimentos por agitação. Os amigos contam que ele bebeu e 'usou alguma coisa' no banheiro. Tem sangramentos nasais frequentes.",
+        "PA 190 x 110 mmHg, FC 138 bpm, Tax 38,6 °C, pupilas midriáticas, pele quente e úmida, ruídos hidroaéreos presentes, hiper-reflexia sem clônus.",
+        "ECG com taquicardia sinusal, sem supra de ST; CPK 2.400 U/L. Imunoensaio na urina positivo para benzoilecgonina."
+      ],
+      "comentario": "Toxíndrome simpaticomimética por cocaína. Benzodiazepínico IV é a base do tratamento (agitação, taquicardia, hipertensão e dor torácica), com resfriamento e hidratação; evitar betabloqueador na fase aguda e investigar SCA e rabdomiólise.",
+      "revisado": false
+    },
+    {
+      "id": "dificil-leishmaniose-tegumentar-americana",
+      "data": "2027-01-03",
+      "nivel": "dificil",
+      "diagnostico": "Leishmaniose tegumentar americana",
+      "sinonimos": [
+        "leishmaniose tegumentar",
+        "leishmaniose tegumentar americana",
+        "leishmaniose cutanea",
+        "leishmaniose cutanea localizada",
+        "ulcera de bauru",
+        "lta"
+      ],
+      "dicas": [
+        "Homem, 38 anos, com uma ferida na perna que não cicatriza há 2 meses.",
+        "Começou como uma 'espinha' que cresceu e abriu. Dói pouco e não melhorou com pomada de antibiótico.",
+        "Trabalha em desmatamento numa área rural de Rondônia, dorme em acampamento perto da mata e leva muitas picadas de 'mosquito-palha'.",
+        "Úlcera arredondada de 3 cm, indolor, com bordas elevadas 'em moldura' e fundo granuloso avermelhado; linfonodo inguinal palpável. Mucosa nasal normal.",
+        "Biópsia da borda com formas amastigotas no imprint e infiltrado granulomatoso; PCR positiva para Leishmania (Viannia) braziliensis."
+      ],
+      "comentario": "Leishmaniose tegumentar americana: úlcera indolor com borda em moldura após exposição em área de mata. Confirmar com pesquisa direta/PCR, examinar mucosa nasal e tratar conforme o Ministério da Saúde (antimoniato de meglumina, anfotericina B lipossomal ou miltefosina).",
+      "revisado": false
+    },
+    {
+      "id": "mdificil-doenca-de-chagas-aguda",
+      "data": "2027-01-03",
+      "nivel": "mdificil",
+      "diagnostico": "Doença de Chagas aguda",
+      "sinonimos": [
+        "doenca de chagas aguda",
+        "chagas aguda",
+        "chagas agudo",
+        "fase aguda da doenca de chagas",
+        "doenca de chagas aguda por transmissao oral",
+        "chagas oral",
+        "tripanossomiase americana aguda",
+        "miocardite chagasica aguda"
+      ],
+      "dicas": [
+        "Homem, 33 anos, com febre diária há 15 dias, cansaço e inchaço no rosto e nas pernas.",
+        "Sente falta de ar ao deitar e dor no peito. Vários parentes adoeceram com febre na mesma época.",
+        "Mora em Abaetetuba (PA). Há 3 semanas toda a família tomou açaí batido artesanalmente, comprado na mesma feira.",
+        "Tax 38,2 °C, FC 120 bpm, edema de face e membros inferiores, hepatoesplenomegalia, estertores em bases e terceira bulha.",
+        "Gota espessa e esfregaço de sangue com formas tripomastigotas de Trypanosoma cruzi. ECG com baixa voltagem e BRD; ecocardiograma com derrame pericárdico."
+      ],
+      "comentario": "Doença de Chagas aguda por transmissão oral (açaí ou caldo de cana contaminados), em surtos familiares, com miocardite e derrame pericárdico. Diagnóstico parasitológico direto no sangue; benznidazol e notificação imediata.",
+      "revisado": false
+    },
+    {
+      "id": "facil-crise-vaso-oclusiva-da-doenca-falciforme",
+      "data": "2027-01-04",
+      "nivel": "facil",
+      "diagnostico": "Crise vaso-oclusiva da doença falciforme",
+      "sinonimos": [
+        "crise vaso oclusiva",
+        "crise vaso oclusiva falciforme",
+        "crise vaso oclusiva da doenca falciforme",
+        "crise algica",
+        "crise algica falciforme",
+        "crise dolorosa falciforme",
+        "crise de falcizacao"
+      ],
+      "dicas": [
+        "Homem, 19 anos, com dor intensa nas costas, braços e pernas há 12 horas.",
+        "Nota 9 de 10, sem trauma. Diz que 'é igual às outras vezes' e que a dipirona em casa não resolveu. Passou o fim de semana num calor forte bebendo pouca água.",
+        "Desde a infância tem episódios assim; já teve priapismo e uma internação por dor no peito com febre. Usa hidroxiureia e ácido fólico.",
+        "Mucosas descoradas +2/4, ictérico +1/4, afebril, SpO2 97%, ausculta pulmonar normal. Dor à palpação de ossos longos e coluna, sem sinais flogísticos articulares.",
+        "Hb 7,8 g/dL (basal 8), reticulócitos 9%, LDH e bilirrubina indireta elevadas, radiografia de tórax normal. Esfregaço com drepanócitos; eletroforese de hemoglobina com HbS 90% e sem HbA."
+      ],
+      "comentario": "Crise vaso-oclusiva na anemia falciforme (HbSS), a complicação aguda mais comum. Analgesia rápida e escalonada (opioide nos primeiros 30–60 min), hidratação, O2 só se houver hipoxemia, e vigiar síndrome torácica aguda.",
+      "revisado": false
+    },
+    {
+      "id": "inter-disseccao-espontanea-de-arteria-coronaria",
+      "data": "2027-01-04",
+      "nivel": "inter",
+      "diagnostico": "Dissecção espontânea de artéria coronária",
+      "sinonimos": [
+        "disseccao espontanea de arteria coronaria",
+        "disseccao espontanea de coronaria",
+        "disseccao coronaria espontanea",
+        "disseccao coronariana espontanea",
+        "disseccao de coronaria",
+        "scad"
+      ],
+      "dicas": [
+        "Mulher, 36 anos, com dor no peito em aperto há 1 hora, irradiando para o braço esquerdo.",
+        "A dor começou em casa pouco depois de uma discussão forte, com sudorese e náusea.",
+        "Teve parto há 5 semanas e está amamentando. Não fuma, não tem diabetes nem colesterol alto. Tem enxaqueca; a irmã teve um aneurisma cerebral.",
+        "PA 132 x 84 mmHg, FC 96 bpm, ausculta normal. ECG com infradesnivelamento de ST de 1 mm em V4–V6 e troponina ultrassensível em ascensão.",
+        "Coronariografia sem placas ateroscleróticas; descendente anterior distal com estreitamento longo, liso e abrupto por hematoma intramural, confirmado por tomografia de coerência óptica."
+      ],
+      "comentario": "SCAD: causa importante de IAM em mulheres jovens, no periparto e com displasia fibromuscular. Conduta em geral conservadora (a angioplastia pode estender a dissecção), sem trombólise; betabloqueador e rastreio de displasia fibromuscular.",
+      "revisado": false
+    },
+    {
+      "id": "dificil-epilepsia-de-ausencia-infantil",
+      "data": "2027-01-04",
+      "nivel": "dificil",
+      "diagnostico": "Epilepsia de ausência infantil",
+      "sinonimos": [
+        "epilepsia de ausencia infantil",
+        "epilepsia ausencia infantil",
+        "epilepsia ausencia da infancia",
+        "epilepsia de ausencia",
+        "crise de ausencia",
+        "crises de ausencia",
+        "ausencia tipica",
+        "picnolepsia"
+      ],
+      "dicas": [
+        "Menina, 7 anos, levada ao pronto-atendimento porque a professora acha que ela 'vive no mundo da lua'.",
+        "Várias vezes ao dia para de falar, fica com o olhar fixo por alguns segundos e depois continua a frase como se nada tivesse acontecido. Não cai e não fica confusa depois.",
+        "Desenvolvimento normal; as notas caíram neste semestre. O pai teve episódios parecidos na infância.",
+        "Exame neurológico normal. Ao hiperventilar por 3 minutos, para de responder, pisca os olhos repetidamente e volta ao normal em 10 segundos.",
+        "EEG com descargas generalizadas de ponta-onda a 3 Hz, simétricas, desencadeadas pela hiperventilação, com atividade de base normal."
+      ],
+      "comentario": "Epilepsia ausência da infância: crises de segundos, muitas por dia, sem pós-ictal, provocadas pela hiperventilação; EEG com ponta-onda a 3 Hz. Etossuximida é a primeira escolha (valproato é alternativa); carbamazepina piora as crises.",
+      "revisado": false
+    },
+    {
+      "id": "mdificil-hiperinfeccao-por-strongyloides",
+      "data": "2027-01-04",
+      "nivel": "mdificil",
+      "diagnostico": "Hiperinfecção por Strongyloides",
+      "sinonimos": [
+        "hiperinfeccao por strongyloides",
+        "hiperinfeccao por estrongiloides",
+        "sindrome de hiperinfeccao por strongyloides",
+        "estrongiloidiase disseminada",
+        "estrongiloidiase grave",
+        "estrongiloidiase",
+        "strongyloides disseminado"
+      ],
+      "dicas": [
+        "Homem, 61 anos, internado com febre, dor abdominal e falta de ar há 3 dias.",
+        "Antes disso teve vômitos e diarreia por 1 semana. Agora tosse com sangue.",
+        "Nasceu na zona rural da Bahia e trabalhou anos descalço na roça. Há 6 semanas usa prednisona 60 mg/dia por uma doença autoimune; tem HTLV-1 positivo em exame antigo.",
+        "PA 86 x 50 mmHg, FC 124 bpm, FR 30 irpm, SpO2 87%. Púrpura periumbilical em 'impressão digital'. Abdome distendido e doloroso.",
+        "Hemoculturas com Escherichia coli, sem eosinofilia. Larvas filarioides no escarro e no aspirado traqueal; parasitológico de fezes com numerosas larvas rabditoides."
+      ],
+      "comentario": "Hiperinfecção/disseminação por Strongyloides stercoralis em imunossuprimido (corticoide, HTLV-1), com bacteremia por gram-negativos levados pelas larvas. Ivermectina diária até negativar, reduzir a imunossupressão e antibióticos; rastrear e tratar antes de corticoide.",
+      "revisado": false
+    },
+    {
+      "id": "facil-larva-migrans-cutanea",
+      "data": "2027-01-05",
+      "nivel": "facil",
+      "diagnostico": "Larva migrans cutânea",
+      "sinonimos": [
+        "larva migrans",
+        "larva migrans cutanea",
+        "bicho geografico",
+        "dermatite serpiginosa",
+        "dermatite linear serpiginosa",
+        "ancilostomiase cutanea"
+      ],
+      "dicas": [
+        "Menina, 8 anos, com coceira intensa no pé há 5 dias.",
+        "A coceira piora à noite e a mãe percebeu que 'a mancha anda' alguns milímetros por dia.",
+        "Voltou de férias numa praia do Nordeste, onde brincou descalça na areia frequentada por cães e gatos.",
+        "Planta do pé com lesão eritematosa, elevada, linear e tortuosa, de 4 cm, com escoriações e uma vesícula na extremidade.",
+        "Trajeto avançou 1 cm desde ontem; hemograma com eosinofilia leve (8%). Quadro típico da migração na epiderme da larva de Ancylostoma braziliense."
+      ],
+      "comentario": "Larva migrans cutânea (bicho geográfico) por larvas de ancilostomídeos de cães e gatos. Diagnóstico clínico; albendazol 400 mg VO por 3 dias ou ivermectina em dose única, e tiabendazol tópico em lesão única.",
+      "revisado": false
+    },
+    {
+      "id": "inter-apendagite-epiploica",
+      "data": "2027-01-05",
+      "nivel": "inter",
+      "diagnostico": "Apendagite epiploica",
+      "sinonimos": [
+        "apendagite epiploica",
+        "apendagite epiploica primaria",
+        "apendagite",
+        "apendicite epiploica",
+        "epiploite"
+      ],
+      "dicas": [
+        "Homem, 42 anos, com dor abdominal do lado esquerdo há 2 dias.",
+        "A dor é bem localizada, em pontada, e piora ao tossir e ao se esticar. Sem febre, sem vômitos, intestino funcionando normalmente.",
+        "Obeso, sem cirurgias prévias. Fez colonoscopia aos 40 anos, normal. Nunca teve episódio parecido.",
+        "Bom estado geral, Tax 37,1 °C. Dor focal na fossa ilíaca esquerda, que ele aponta com um dedo, com leve descompressão dolorosa local. Sem massa palpável.",
+        "Leucograma e PCR normais. TC: lesão ovalada de 2 cm com densidade de gordura junto ao sigmoide, com anel hiperdenso fino e ponto central hiperdenso; sem divertículos."
+      ],
+      "comentario": "Apendagite epiploica: torção e infarto de um apêndice epiploico que imita diverticulite ou apendicite. A TC com o 'sinal do anel' fecha o diagnóstico; tratamento com anti-inflamatório, sem antibiótico nem cirurgia.",
+      "revisado": false
+    },
+    {
+      "id": "dificil-anemia-aplastica",
+      "data": "2027-01-05",
+      "nivel": "dificil",
+      "diagnostico": "Anemia aplástica",
+      "sinonimos": [
+        "anemia aplastica",
+        "anemia aplastica adquirida",
+        "aplasia medular",
+        "aplasia medular adquirida",
+        "aplasia de medula ossea"
+      ],
+      "dicas": [
+        "Mulher, 24 anos, com cansaço e falta de ar aos esforços há 1 mês.",
+        "Notou manchas roxas nas pernas sem trauma e sangramento na gengiva ao escovar os dentes. Teve 2 episódios de febre com dor de garganta.",
+        "Teve uma hepatite aguda sem causa definida há 4 meses, que melhorou sozinha. Não usa remédios. Sem perda de peso.",
+        "Palidez +3/4 e petéquias em membros inferiores, sem icterícia. Sem linfonodomegalia e sem hepatoesplenomegalia.",
+        "Hb 6,8 g/dL com VCM 102 fL, reticulócitos 0,2%, leucócitos 1.500/mm³ (350 neutrófilos), plaquetas 9.000/mm³, sem blastos. Biópsia de medula óssea com celularidade de 10%, substituída por gordura, sem infiltração ou fibrose."
+      ],
+      "comentario": "Anemia aplástica grave: pancitopenia com reticulócitos baixos e medula hipocelular sem infiltração; a forma pós-hepatite é clássica. Transplante alogênico de medula no jovem com doador compatível; senão, ATG, ciclosporina e eltrombopague.",
+      "revisado": false
+    },
+    {
+      "id": "mdificil-sindrome-de-tolosa-hunt",
+      "data": "2027-01-05",
+      "nivel": "mdificil",
+      "diagnostico": "Síndrome de Tolosa-Hunt",
+      "sinonimos": [
+        "tolosa hunt",
+        "sindrome de tolosa hunt"
+      ],
+      "dicas": [
+        "Mulher, 44 anos, com dor de cabeça forte atrás do olho direito há 10 dias.",
+        "Há 4 dias começou a ver dobrado e a pálpebra direita caiu. A dor é constante, em pressão, e não melhora com analgésico comum.",
+        "Sem febre, sem diabetes, sem trauma, sem sinusite. Teve um episódio parecido há 2 anos que melhorou rápido com um remédio de que não lembra o nome.",
+        "Ptose e oftalmoplegia completa à direita (III, IV e VI), hipoestesia na testa direita (V1), pupila preservada. Sem proptose nem quemose; fundo de olho normal.",
+        "RM com tecido inflamatório captante no seio cavernoso e fissura orbital superior direitos, sem trombose; angio-RM normal. Glicemia, VHS, ANCA e liquor normais. Dor some em 48 h com prednisona 1 mg/kg."
+      ],
+      "comentario": "Tolosa-Hunt: inflamação granulomatosa idiopática do seio cavernoso/fissura orbital superior, com oftalmoplegia dolorosa e resposta dramática ao corticoide. Diagnóstico de exclusão: afastar tumor, linfoma, infecção e trombose e repetir a RM no seguimento.",
+      "revisado": false
     },
     {
       "id": "facil-convulsao-febril-simples",
