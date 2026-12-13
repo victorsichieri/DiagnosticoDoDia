@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizado": "2026-10-09",
+  "atualizado": "2026-12-13",
   "distratores": [
     "Angina instável",
     "IAM sem supra de ST",
@@ -2963,6 +2963,648 @@
       ],
       "comentario": "Doença de Behçet: vasculite de vasos de qualquer calibre, com úlceras orais e genitais, uveíte e trombose. Trombose é inflamatória: o tratamento-base é imunossupressão; colchicina para lesões mucocutâneas.",
       "revisado": true
+    },
+    {
+      "id": "facil-intoxicacao-alcoolica-aguda",
+      "data": "2027-01-06",
+      "nivel": "facil",
+      "diagnostico": "Intoxicação alcoólica aguda",
+      "sinonimos": [
+        "intoxicacao alcoolica",
+        "intoxicacao alcoolica aguda",
+        "intoxicacao etilica",
+        "intoxicacao etilica aguda",
+        "embriaguez",
+        "coma alcoolico",
+        "intoxicacao por etanol"
+      ],
+      "dicas": [
+        "Homem, 24 anos, trazido pelo SAMU às 3 h da manhã, sonolento e confuso, encontrado deitado na calçada.",
+        "Amigos contam que estava em uma festa de formatura e passou a falar enrolado, cambalear e vomitar antes de 'apagar'. Negam trauma, drogas ou convulsão.",
+        "Sem doenças prévias nem uso de remédios. Glicemia capilar de 98 mg/dL na chegada.",
+        "Glasgow 12 (abre os olhos à voz), hálito etílico, fala arrastada, nistagmo horizontal e rubor facial. PA 110 x 70 mmHg, FC 104 bpm, FR 14 irpm, pupilas isocóricas e fotorreagentes, sem sinais de trauma craniano.",
+        "Dosagem sérica de etanol de 280 mg/dL. Gasometria sem acidose metabólica, eletrólitos normais e TC de crânio sem alterações."
+      ],
+      "comentario": "Intoxicação alcoólica aguda: tratamento de suporte (via aérea, decúbito lateral, glicemia e tiamina antes da glicose em etilistas crônicos). Sempre afastar trauma de crânio, hipoglicemia e outras intoxicações quando o rebaixamento não condiz com a alcoolemia.",
+      "revisado": false
+    },
+    {
+      "id": "inter-hemotorax-macico",
+      "data": "2027-01-06",
+      "nivel": "inter",
+      "diagnostico": "Hemotórax maciço",
+      "sinonimos": [
+        "hemotorax",
+        "hemotorax macico",
+        "hemotorax traumatico",
+        "hemotorax direito",
+        "hemotorax macico direito"
+      ],
+      "dicas": [
+        "Homem, 33 anos, trazido pelo SAMU após acidente de moto contra carro, com falta de ar.",
+        "Bateu o lado direito do tórax no para-choque. Na cena estava consciente; no trajeto ficou mais pálido e sonolento.",
+        "Sem doenças prévias. Recebeu 1 L de cristaloide no trajeto, sem melhora da pressão.",
+        "PA 78 x 50 mmHg, FC 132 bpm, FR 30 irpm, SpO2 88%. Traqueia centrada, jugulares colabadas, murmúrio vesicular abolido e macicez à percussão em todo o hemitórax direito, com crepitação de arcos costais.",
+        "eFAST com grande coleção anecoica no espaço pleural direito. Drenagem torácica imediata com saída de 1.700 mL de sangue."
+      ],
+      "comentario": "Hemotórax maciço: saída de ≥ 1.500 mL na drenagem inicial (ou > 200 mL/h por 2 a 4 h) indica toracotomia. Reposição com hemocomponentes (protocolo de transfusão maciça) e ácido tranexâmico nas primeiras 3 horas.",
+      "revisado": false
+    },
+    {
+      "id": "dificil-neuralgia-do-trigemeo",
+      "data": "2027-01-06",
+      "nivel": "dificil",
+      "diagnostico": "Neuralgia do trigêmeo",
+      "sinonimos": [
+        "neuralgia do trigemeo",
+        "neuralgia do trigemio",
+        "neuralgia trigeminal",
+        "neuralgia classica do trigemeo",
+        "tic douloureux"
+      ],
+      "dicas": [
+        "Mulher, 62 anos, procura o ambulatório por dor no rosto há 4 meses.",
+        "A dor é em choque, dura segundos e vem em sequências de vários choques por dia, sempre na bochecha e no lábio superior direitos. Ela chega a parar de mastigar no meio da refeição.",
+        "Os choques aparecem ao escovar os dentes, encostar no lábio ou sentir vento frio no rosto. Já extraiu dois dentes, sem melhora.",
+        "Exame neurológico normal, com sensibilidade facial e reflexo corneano preservados. Um toque leve na asa do nariz à direita desencadeia o choque, com careta de dor.",
+        "RM de crânio com sequências para fossa posterior: a artéria cerebelar superior comprime a raiz do V nervo craniano direito na zona de entrada; sem lesões desmielinizantes nem tumor."
+      ],
+      "comentario": "Neuralgia do trigêmeo clássica (ramo V2), por compressão neurovascular. Carbamazepina ou oxcarbazepina são a primeira linha; nos refratários, descompressão microvascular. Déficit sensitivo, idade jovem ou dor bilateral sugerem causa secundária (esclerose múltipla, tumor).",
+      "revisado": false
+    },
+    {
+      "id": "mdificil-doenca-de-rosai-dorfman",
+      "data": "2027-01-06",
+      "nivel": "mdificil",
+      "diagnostico": "Doença de Rosai-Dorfman",
+      "sinonimos": [
+        "doenca de rosai dorfman",
+        "rosai dorfman",
+        "sindrome de rosai dorfman",
+        "histiocitose de rosai dorfman",
+        "histiocitose sinusal com linfadenopatia macica"
+      ],
+      "dicas": [
+        "Homem, 17 anos, vai ao ambulatório por 'caroços no pescoço' há 4 meses.",
+        "Os nódulos são indolores, cresceram devagar e ficaram enormes, dos dois lados do pescoço. Tem febre baixa à tarde e suor noturno.",
+        "Fez 2 cursos de antibiótico sem melhora. PPD não reator; sorologias para toxoplasmose, EBV, CMV e HIV negativas.",
+        "Linfonodomegalias cervicais bilaterais volumosas (até 6 cm), indolores, móveis e fibroelásticas, sem hepatoesplenomegalia e sem lesões de pele.",
+        "VHS 92 mm/h e hipergamaglobulinemia policlonal. Biópsia: seios linfonodais distendidos por histiócitos grandes com linfócitos íntegros no citoplasma (emperipolese); histiócitos S100 e CD68 positivos, CD1a negativo."
+      ],
+      "comentario": "Doença de Rosai-Dorfman (histiocitose sinusal com linfadenopatia maciça): emperipolese em histiócitos S100+/CD1a− é a marca. Muitos casos regridem sozinhos; corticoide, quimioterapia ou cirurgia ficam para doença sintomática ou com acometimento de órgãos.",
+      "revisado": false
+    },
+    {
+      "id": "facil-pneumonia-aspirativa",
+      "data": "2027-01-07",
+      "nivel": "facil",
+      "diagnostico": "Pneumonia aspirativa",
+      "sinonimos": [
+        "pneumonia aspirativa",
+        "pneumonia por aspiracao",
+        "pneumonia de aspiracao",
+        "pneumonia aspirativa bacteriana"
+      ],
+      "dicas": [
+        "Homem, 78 anos, trazido pela filha à UPA por febre e tosse há 3 dias.",
+        "A tosse tem catarro amarelado com mau cheiro e ele está mais cansado e sonolento. Há 1 semana engasgou ao tomar sopa e teve um acesso forte de tosse.",
+        "Teve AVC há 6 meses e ficou com dificuldade para engolir; engasga com líquidos com frequência. Usa dentadura mal adaptada e tem higiene oral precária.",
+        "Temperatura 38,4 °C, FR 26 irpm, SpO2 91% em ar ambiente, PA 118 x 70 mmHg, FC 104 bpm. Estertores crepitantes na base direita, posterior. Confuso, sem rigidez de nuca.",
+        "Raio X: consolidação no lobo inferior direito, segmentos basais posteriores. Leucócitos 16.200/mm³ com desvio à esquerda, PCR 180 mg/L e ureia 56 mg/dL."
+      ],
+      "comentario": "Pneumonia aspirativa em idoso com disfagia pós-AVC: acomete segmentos pendentes, mais à direita. CURB-65 = 3 (confusão, ureia > 50 mg/dL e idade ≥ 65): internar e tratar como PAC (ex.: ceftriaxona ou amoxicilina-clavulanato), com cobertura anaeróbia só se houver abscesso ou empiema; avaliação fonoaudiológica da deglutição.",
+      "revisado": false
+    },
+    {
+      "id": "inter-intoxicacao-por-betabloqueador",
+      "data": "2027-01-07",
+      "nivel": "inter",
+      "diagnostico": "Intoxicação por betabloqueador",
+      "sinonimos": [
+        "intoxicacao por betabloqueador",
+        "intoxicacao por betabloqueadores",
+        "intoxicacao por beta bloqueador",
+        "intoxicacao por propranolol",
+        "overdose de propranolol",
+        "overdose de betabloqueador"
+      ],
+      "dicas": [
+        "Mulher, 19 anos, trazida ao PS pela mãe 2 horas após ingerir 'um monte de comprimidos'.",
+        "Está tonta, com muito sono e desmaiou em casa. A mãe trouxe a cartela vazia de um remédio que a avó usa para 'tremor e coração acelerado': 40 comprimidos de 40 mg.",
+        "Sem doenças clínicas prévias, acompanha crises de ansiedade. Nega álcool e outras substâncias.",
+        "PA 70 x 40 mmHg, FC 38 bpm, pele fria, sonolenta (Glasgow 13), sibilos discretos e glicemia capilar de 52 mg/dL. Não respondeu a 2 L de cristaloide e atropina 1 mg.",
+        "ECG: bradicardia sinusal, BAV de 1º grau e QRS de 128 ms. Frequência e pressão sobem após glucagon IV em bolus."
+      ],
+      "comentario": "Intoxicação por betabloqueador (propranolol): bradicardia, hipotensão e hipoglicemia, com QRS largo e convulsões pelo efeito estabilizador de membrana. Atropina, glucagon, cálcio, insulina em altas doses com glicose e vasopressores; bicarbonato se QRS largo; emulsão lipídica e ECMO nos refratários.",
+      "revisado": false
+    },
+    {
+      "id": "dificil-esferocitose-hereditaria",
+      "data": "2027-01-07",
+      "nivel": "dificil",
+      "diagnostico": "Esferocitose hereditária",
+      "sinonimos": [
+        "esferocitose hereditaria",
+        "esferocitose",
+        "doenca de minkowski chauffard",
+        "minkowski chauffard",
+        "anemia de minkowski chauffard"
+      ],
+      "dicas": [
+        "Homem, 19 anos, vai ao ambulatório por 'olhos amarelados' que vão e voltam desde a infância.",
+        "A icterícia piora quando ele tem gripe. Há 2 semanas teve dor no hipocôndrio direito após comer pastel.",
+        "O pai tirou o baço na juventude e a irmã tem 'anemia desde criança'. Não usa remédios e nunca piorou após comer fava.",
+        "Icterícia 1+/4+, palidez leve e baço palpável a 3 cm do rebordo costal esquerdo. Sem linfonodomegalias.",
+        "Hb 10,8 g/dL, CHCM 37 g/dL, reticulócitos 9%, bilirrubina indireta 3,4 mg/dL, Coombs direto negativo. Sangue periférico com microesferócitos e teste EMA (eosina-5-maleimida) reduzido na citometria. USG: colelitíase."
+      ],
+      "comentario": "Esferocitose hereditária: anemia hemolítica autossômica dominante por defeito de membrana (anquirina, espectrina), com CHCM alto, Coombs negativo e EMA reduzido. Ácido fólico; esplenectomia nas formas moderadas a graves (de preferência após os 6 anos e com vacinação prévia), com colecistectomia se houver cálculos.",
+      "revisado": false
+    },
+    {
+      "id": "mdificil-acrodermatite-enteropatica",
+      "data": "2027-01-07",
+      "nivel": "mdificil",
+      "diagnostico": "Acrodermatite enteropática",
+      "sinonimos": [
+        "acrodermatite enteropatica",
+        "acrodermatite enteropatica hereditaria",
+        "deficiencia hereditaria de zinco",
+        "sindrome de danbolt closs",
+        "danbolt closs"
+      ],
+      "dicas": [
+        "Menina, 8 meses, levada ao pediatra por feridas na pele e diarreia há 2 meses.",
+        "As lesões começaram ao redor da boca e na área da fralda e depois surgiram nas mãos e nos pés. Está irritada, chora muito e o cabelo está caindo.",
+        "Mamou só no peito até os 6 meses e o quadro começou logo após o desmame. Os pais são primos. Já usou antifúngico e corticoide tópicos, sem melhora.",
+        "Placas eritematosas, descamativas e erosadas, de bordas bem definidas, ao redor da boca, dos olhos e na região perineal, com vesículas e bolhas nos dedos, paroníquia e alopecia difusa.",
+        "Zinco sérico de 22 µg/dL (normal > 70) e fosfatase alcalina baixa. Variantes bialélicas no gene SLC39A4. Melhora dramática em poucos dias após reposição oral de zinco."
+      ],
+      "comentario": "Acrodermatite enteropática: defeito autossômico recessivo na absorção intestinal de zinco (SLC39A4/ZIP4), com dermatite periorificial e acral, alopecia e diarreia, tipicamente após o desmame. Reposição oral de zinco por toda a vida.",
+      "revisado": false
+    },
+    {
+      "id": "facil-gastroenterite-aguda-por-rotavirus",
+      "data": "2027-01-08",
+      "nivel": "facil",
+      "diagnostico": "Gastroenterite aguda por rotavírus",
+      "sinonimos": [
+        "gastroenterite aguda",
+        "gastroenterite viral",
+        "gastroenterite aguda viral",
+        "gea",
+        "rotavirose",
+        "gastroenterite por rotavirus",
+        "diarreia aguda por rotavirus",
+        "infeccao por rotavirus"
+      ],
+      "dicas": [
+        "Menino, 14 meses, trazido ao PS com vômitos e febre de 38,3 °C desde ontem.",
+        "Depois dos vômitos começou diarreia aquosa, amarelada, sem sangue, 8 vezes por dia. Está irritado e aceita pouco o peito. O irmão de 4 anos teve quadro parecido na semana passada.",
+        "Frequenta creche. Cartão vacinal atrasado: não recebeu a vacina oral prevista para os 2 e 4 meses.",
+        "Choro sem lágrimas, olhos fundos, mucosas secas, sinal da prega desaparecendo lentamente e bebe água com avidez. Abdome flácido, ruídos hidroaéreos aumentados, sem dor ou massas.",
+        "Pesquisa de antígeno de rotavírus nas fezes positiva, sem leucócitos nem sangue oculto. Sódio 138 mEq/L."
+      ],
+      "comentario": "Gastroenterite aguda por rotavírus com desidratação (plano B): terapia de reidratação oral na unidade com SRO, zinco por 10 a 14 dias e manutenção da alimentação; sem antidiarreicos. A vacina oral aos 2 e 4 meses previne as formas graves.",
+      "revisado": false
+    },
+    {
+      "id": "inter-oclusao-arterial-aguda-de-membro-inferior",
+      "data": "2027-01-08",
+      "nivel": "inter",
+      "diagnostico": "Oclusão arterial aguda de membro inferior",
+      "sinonimos": [
+        "oclusao arterial aguda",
+        "oclusao arterial aguda de membro inferior",
+        "isquemia arterial aguda de membro inferior",
+        "isquemia aguda de membro inferior",
+        "isquemia aguda de membro",
+        "embolia arterial de membro inferior",
+        "embolia de arteria poplitea",
+        "oaa"
+      ],
+      "dicas": [
+        "Mulher, 76 anos, chega ao PS com dor forte na perna esquerda que começou de repente há 4 horas.",
+        "A dor surgiu enquanto assistia à TV, a perna ficou fria e 'dormente' e agora tem dificuldade para mexer os dedos do pé. Nunca teve dor ao caminhar.",
+        "Hipertensa, tem 'coração que bate descompassado' e parou o anticoagulante por conta própria há 2 meses.",
+        "Pulso irregular, FC 112 bpm. Pé e terço distal da perna esquerda pálidos e frios, pulsos femoral e poplíteo presentes, pedioso e tibial posterior ausentes; hipoestesia no pé e paresia de dorsiflexão. Membro direito com pulsos normais.",
+        "ECG com fibrilação atrial. Angiotomografia com interrupção abrupta do contraste, em 'menisco', na trifurcação da artéria poplítea esquerda, sem circulação colateral."
+      ],
+      "comentario": "Oclusão arterial aguda embólica (fonte: FA sem anticoagulação), Rutherford IIb pelo déficit sensitivo e motor. Heparina não fracionada IV imediata e revascularização de urgência (embolectomia com cateter de Fogarty); atenção à síndrome de reperfusão.",
+      "revisado": false
+    },
+    {
+      "id": "dificil-pancreatite-cronica",
+      "data": "2027-01-08",
+      "nivel": "dificil",
+      "diagnostico": "Pancreatite crônica",
+      "sinonimos": [
+        "pancreatite cronica",
+        "pancreatite cronica alcoolica",
+        "pancreatite cronica calcificante"
+      ],
+      "dicas": [
+        "Homem, 48 anos, vai ao ambulatório por dor abdominal que vai e volta há 2 anos.",
+        "Dor epigástrica em faixa para o dorso, que piora depois de comer; por isso come pouco e perdeu 10 kg. Há 6 meses tem fezes volumosas e gordurosas, que boiam no vaso.",
+        "Bebe 1 garrafa de cachaça por dia há 20 anos e fuma. Já foi internado duas vezes por 'inflamação no pâncreas'. Recebeu diagnóstico de diabetes há 1 ano.",
+        "Emagrecido, IMC 18 kg/m², dor leve à palpação do epigástrio, sem massas, sem icterícia e sem ascite.",
+        "Elastase fecal 45 µg/g. TC de abdome: calcificações difusas no parênquima pancreático, atrofia da glândula e ducto pancreático principal dilatado e irregular, 'em contas de rosário'. Lipase normal."
+      ],
+      "comentario": "Pancreatite crônica alcoólica: dor, esteatorreia (insuficiência exócrina) e diabetes, com calcificações pancreáticas na TC. Abstinência de álcool e tabaco, enzimas pancreáticas nas refeições, analgesia escalonada e controle do diabetes pancreatogênico; atenção ao risco de adenocarcinoma.",
+      "revisado": false
+    },
+    {
+      "id": "mdificil-sindrome-de-bartter",
+      "data": "2027-01-08",
+      "nivel": "mdificil",
+      "diagnostico": "Síndrome de Bartter",
+      "sinonimos": [
+        "sindrome de bartter",
+        "bartter",
+        "doenca de bartter",
+        "tubulopatia de bartter"
+      ],
+      "dicas": [
+        "Menino, 5 anos, levado ao ambulatório por baixa estatura e 'sede o tempo todo'.",
+        "Bebe vários litros de água por dia, urina muito, inclusive à noite, e tem câimbras e fraqueza. Gosta de comer sal puro.",
+        "Nasceu prematuro de 32 semanas, após gestação com excesso de líquido amniótico que precisou ser drenado. Não usa diuréticos nem laxantes.",
+        "Peso e altura abaixo do percentil 3, PA 92 x 56 mmHg (normal para a idade), sem edema, com desidratação leve.",
+        "K 2,6 mEq/L, HCO3 32 mEq/L, magnésio normal, renina e aldosterona muito elevadas e cloro urinário alto. Cálcio urinário elevado e USG renal com nefrocalcinose medular."
+      ],
+      "comentario": "Síndrome de Bartter: tubulopatia da alça de Henle (efeito 'tipo furosemida') com hipocalemia, alcalose metabólica, hiper-reninemia com PA normal e hipercalciúria com nefrocalcinose. Difere de Gitelman ('tipo tiazídico'), que tem hipocalciúria e hipomagnesemia. Reposição de potássio e sal, indometacina e espironolactona.",
+      "revisado": false
+    },
+    {
+      "id": "facil-coledocolitiase",
+      "data": "2027-01-09",
+      "nivel": "facil",
+      "diagnostico": "Coledocolitíase",
+      "sinonimos": [
+        "coledocolitiase",
+        "calculo de coledoco",
+        "calculo no coledoco",
+        "litiase de coledoco",
+        "litiase do coledoco",
+        "coledocolitiase sintomatica"
+      ],
+      "dicas": [
+        "Mulher, 46 anos, procura a UPA por dor no andar superior do abdome há 2 dias.",
+        "A dor é em cólica, irradia para o dorso e começou após uma feijoada. Ontem notou urina 'cor de mate' e fezes esbranquiçadas. Nega febre.",
+        "Teve episódios de dor parecida após refeições gordurosas no último ano. Obesa, 3 gestações. Não bebe álcool.",
+        "Ictérica 2+/4+, afebril, PA 128 x 80 mmHg. Dor à palpação de hipocôndrio direito e epigástrio, sem sinal de Murphy, vesícula não palpável e sem sinais de peritonite.",
+        "Bilirrubina total 6,2 mg/dL (direta 5,1), FA e GGT 4 vezes o normal, lipase normal. USG: vesícula com múltiplos cálculos e colédoco de 11 mm; colangiorressonância com cálculo de 8 mm no colédoco distal."
+      ],
+      "comentario": "Coledocolitíase sintomática sem colangite: cálculo no colédoco confirmado por imagem. Conduta: CPRE com papilotomia e extração do cálculo, seguida de colecistectomia videolaparoscópica na mesma internação.",
+      "revisado": false
+    },
+    {
+      "id": "inter-apoplexia-hipofisaria",
+      "data": "2027-01-09",
+      "nivel": "inter",
+      "diagnostico": "Apoplexia hipofisária",
+      "sinonimos": [
+        "apoplexia hipofisaria",
+        "apoplexia pituitaria",
+        "apoplexia de adenoma hipofisario",
+        "hemorragia hipofisaria",
+        "apoplexia da hipofise"
+      ],
+      "dicas": [
+        "Homem, 52 anos, chega ao PS com cefaleia súbita e muito intensa, 'a pior da vida', há 6 horas.",
+        "Logo depois passou a ver 'dobrado' e vomitou várias vezes. Está cada vez mais sonolento.",
+        "Há 1 ano vem perdendo a visão lateral ('esbarra nas portas') e notou queda da libido. Começou anticoagulação por TVP há 1 semana.",
+        "PA 88 x 54 mmHg, FC 110 bpm, glicemia capilar 62 mg/dL. Rigidez de nuca leve, hemianopsia bitemporal, ptose e oftalmoplegia à direita com pupila midriática.",
+        "TC de crânio sem sangue no espaço subaracnóideo. RM de sela: macroadenoma hipofisário de 2,8 cm com hemorragia intratumoral e expansão suprasselar. Cortisol sérico 2 µg/dL."
+      ],
+      "comentario": "Apoplexia hipofisária: hemorragia ou infarto de adenoma hipofisário que simula hemorragia subaracnóidea. Prioridade é hidrocortisona IV imediata pela insuficiência adrenal secundária; descompressão transesfenoidal se déficit visual grave ou rebaixamento.",
+      "revisado": false
+    },
+    {
+      "id": "dificil-hiperplasia-adrenal-congenita-forma-nao-classica",
+      "data": "2027-01-09",
+      "nivel": "dificil",
+      "diagnostico": "Hiperplasia adrenal congênita forma não clássica",
+      "sinonimos": [
+        "hiperplasia adrenal congenita",
+        "hiperplasia adrenal congenita nao classica",
+        "hiperplasia adrenal congenita forma nao classica",
+        "hiperplasia suprarrenal congenita",
+        "hiperplasia suprarrenal congenita nao classica",
+        "hac",
+        "hac nao classica",
+        "hac de inicio tardio",
+        "deficiencia de 21 hidroxilase",
+        "deficiencia de 21 hidroxilase nao classica"
+      ],
+      "dicas": [
+        "Mulher, 22 anos, vai ao ambulatório por excesso de pelos e espinhas que pioraram nos últimos anos.",
+        "Menstrua de forma irregular desde a menarca, a cada 45 a 60 dias. Raspa os pelos do queixo toda semana.",
+        "Teve pelos pubianos aos 7 anos e estirão precoce; hoje é a mais baixa da família. Os pais são primos de primeiro grau.",
+        "Escore de Ferriman-Gallwey 16, acne inflamatória em face e dorso, sem clitoromegalia, sem estrias violáceas e sem galactorreia. PA normal, IMC 22 kg/m².",
+        "17-hidroxiprogesterona basal de 8 ng/mL na fase folicular, subindo para 32 ng/mL após estímulo com ACTH (cortrosina). Testosterona discretamente elevada, DHEA-S e prolactina normais."
+      ],
+      "comentario": "Hiperplasia adrenal congênita não clássica por deficiência de 21-hidroxilase, diferencial obrigatório da SOP: 17-OHP > 10 ng/mL após ACTH confirma. Hiperandrogenismo tratado com anticoncepcional oral e antiandrogênio; glicocorticoide se infertilidade; oferecer aconselhamento genético.",
+      "revisado": false
+    },
+    {
+      "id": "mdificil-rinoescleroma",
+      "data": "2027-01-09",
+      "nivel": "mdificil",
+      "diagnostico": "Rinoescleroma",
+      "sinonimos": [
+        "rinoescleroma",
+        "escleroma",
+        "escleroma respiratorio",
+        "infeccao por klebsiella rhinoscleromatis"
+      ],
+      "dicas": [
+        "Homem, 38 anos, vai ao otorrino por nariz entupido e secreção com mau cheiro há 2 anos.",
+        "Forma crostas no nariz, perdeu o olfato e o nariz foi ficando 'inchado e duro'. Há poucos meses ficou rouco.",
+        "Mora na zona rural, em casa pequena com muitas pessoas. Usou vários antibióticos por poucos dias, sem melhora. HIV negativo.",
+        "Massas nodulares endurecidas e granulomatosas no vestíbulo nasal, com alargamento do dorso do nariz ('nariz de Hebra'), e espessamento subglótico na laringoscopia.",
+        "Biópsia: grandes macrófagos vacuolados (células de Mikulicz) com bacilos no citoplasma e corpúsculos de Russell; cultura positiva para Klebsiella pneumoniae subespécie rhinoscleromatis."
+      ],
+      "comentario": "Rinoescleroma: infecção granulomatosa crônica por Klebsiella pneumoniae subsp. rhinoscleromatis, com células de Mikulicz patognomônicas. Antibiótico prolongado por meses (ciprofloxacino ou doxiciclina) e cirurgia para obstrução de via aérea.",
+      "revisado": false
+    },
+    {
+      "id": "facil-pre-eclampsia-com-sinais-de-gravidade",
+      "data": "2027-01-10",
+      "nivel": "facil",
+      "diagnostico": "Pré-eclâmpsia com sinais de gravidade",
+      "sinonimos": [
+        "pre eclampsia",
+        "pre eclampsia grave",
+        "pre eclampsia com sinais de gravidade",
+        "pre eclampsia com criterios de gravidade",
+        "pre eclampsia severa",
+        "pe grave"
+      ],
+      "dicas": [
+        "Mulher, 31 anos, gestante de 34 semanas, chega à maternidade com dor de cabeça forte desde a manhã.",
+        "A cefaleia não melhora com paracetamol, ela vê 'pontos brilhantes' e notou o rosto e as mãos inchados nos últimos dias. O bebê está mexendo bem.",
+        "Primigesta, pré-natal com 8 consultas, PA sempre em torno de 110 x 70 mmHg até 28 semanas. A mãe teve 'pressão alta na gravidez'.",
+        "PA 168 x 112 mmHg, confirmada após 15 minutos. Reflexos patelares vivos, edema de mãos e face, consciente e orientada, sem convulsão. Altura uterina compatível, BCF 140 bpm.",
+        "Proteinúria 2+ na fita e relação proteína/creatinina urinária de 0,9. Plaquetas 165.000/mm³, TGO 32 U/L, LDH 380 U/L e creatinina 0,8 mg/dL."
+      ],
+      "comentario": "Pré-eclâmpsia com sinais de gravidade (PA ≥ 160 x 110 mmHg e sintomas cerebrais e visuais), sem HELLP. Sulfato de magnésio para prevenir convulsão, anti-hipertensivo de ação rápida (hidralazina IV ou nifedipina VO) e interrupção da gestação após estabilização, já que tem 34 semanas.",
+      "revisado": false
+    },
+    {
+      "id": "inter-abscesso-tubo-ovariano",
+      "data": "2027-01-10",
+      "nivel": "inter",
+      "diagnostico": "Abscesso tubo-ovariano",
+      "sinonimos": [
+        "abscesso tubo ovariano",
+        "abscesso tuboovariano",
+        "abscesso tubovariano",
+        "ato",
+        "dip com abscesso tubo ovariano",
+        "doenca inflamatoria pelvica com abscesso tubo ovariano"
+      ],
+      "dicas": [
+        "Mulher, 26 anos, chega ao PS com dor no baixo ventre e febre há 4 dias.",
+        "A dor começou difusa no pé da barriga e foi se concentrando à direita; dói na relação sexual. Tem corrimento amarelado com odor e sangramento após a relação.",
+        "Usa DIU de cobre há 3 anos, tem dois parceiros e não usa preservativo. Tratou 'infecção urinária' há 10 dias com antibiótico por 3 dias, sem melhora. Beta-hCG negativo.",
+        "Temperatura 39,0 °C, FC 108 bpm. Dor à mobilização do colo, secreção purulenta no orifício cervical e massa anexial direita dolorosa e pouco móvel ao toque bimanual.",
+        "Leucócitos 19.800/mm³, PCR 186 mg/L. USG transvaginal: massa anexial complexa e multiloculada de 7 cm à direita, com paredes espessas e debris. NAAT do colo positivo para Chlamydia trachomatis."
+      ],
+      "comentario": "Abscesso tubo-ovariano, complicação da doença inflamatória pélvica. Internar e iniciar antibiótico IV (ex.: ceftriaxona + doxiciclina + metronidazol); drenagem guiada por imagem ou cirurgia se abscesso ≥ 7 a 8 cm, sem melhora em 48 a 72 h ou suspeita de ruptura.",
+      "revisado": false
+    },
+    {
+      "id": "dificil-mielopatia-associada-ao-htlv-1",
+      "data": "2027-01-10",
+      "nivel": "dificil",
+      "diagnostico": "Mielopatia associada ao HTLV-1",
+      "sinonimos": [
+        "mielopatia associada ao htlv 1",
+        "mielopatia associada ao htlv",
+        "mielopatia por htlv",
+        "mielopatia por htlv 1",
+        "paraparesia espastica tropical",
+        "ham tsp",
+        "ham",
+        "tsp"
+      ],
+      "dicas": [
+        "Mulher, 52 anos, vai ao ambulatório por dificuldade para andar que piora há 3 anos.",
+        "Sente as pernas 'duras' e pesadas, tropeça com frequência e hoje usa bengala. Tem urgência urinária com perdas, constipação e dor lombar crônica.",
+        "Natural de Salvador. Recebeu transfusão de sangue em 1985, após um parto. A mãe morreu de uma 'leucemia rara'.",
+        "Paraparesia espástica com hiper-reflexia, clônus e Babinski bilaterais e marcha espástica. Vibração diminuída nos pés, sem nível sensitivo definido. Força normal nos membros superiores.",
+        "Anti-HTLV-1 positivo no sangue e no líquor, confirmado por Western blot, com síntese intratecal de anticorpos. RM com atrofia da medula torácica, sem compressão. B12 normal, VDRL e HIV negativos."
+      ],
+      "comentario": "Mielopatia associada ao HTLV-1 (paraparesia espástica tropical): mielopatia torácica crônica com bexiga neurogênica, endêmica na Bahia e transmitida por sangue, sexo e aleitamento. Tratamento sintomático (antiespásticos, fisioterapia, manejo vesical); corticoide pode ajudar nas fases de progressão rápida.",
+      "revisado": false
+    },
+    {
+      "id": "mdificil-doenca-de-castleman-multicentrica",
+      "data": "2027-01-10",
+      "nivel": "mdificil",
+      "diagnostico": "Doença de Castleman multicêntrica",
+      "sinonimos": [
+        "doenca de castleman",
+        "castleman",
+        "doenca de castleman multicentrica",
+        "castleman multicentrico",
+        "doenca de castleman multicentrica associada ao hhv 8",
+        "doenca de castleman associada ao hhv 8",
+        "hiperplasia linfonodal angiofolicular"
+      ],
+      "dicas": [
+        "Homem, 41 anos, internado para investigar febre e perda de peso há 2 meses.",
+        "Tem febre diária, sudorese noturna, perdeu 8 kg e as pernas incharam. Notou ínguas no pescoço, nas axilas e na virilha.",
+        "Vive com HIV, em terapia antirretroviral há 3 anos, com carga viral indetectável e CD4 de 410 células/mm³. Já tratou sarcoma de Kaposi na pele.",
+        "Temperatura 38,6 °C, linfonodomegalias generalizadas de 2 a 3 cm, elásticas e móveis, esplenomegalia a 6 cm do rebordo, edema 2+/4+ em membros inferiores e ascite discreta.",
+        "PCR 140 mg/L, Hb 8,9 g/dL, plaquetas 92.000/mm³, albumina 2,4 g/dL, IL-6 e carga viral de HHV-8 plasmática muito elevadas. Biópsia de linfonodo: folículos com aspecto em 'pirulito' e plasmoblastos LANA-1 positivos na zona do manto, sem linfoma."
+      ],
+      "comentario": "Doença de Castleman multicêntrica associada ao HHV-8: síndrome inflamatória mediada por IL-6 em pessoas com HIV, com plasmoblastos LANA-1+. Rituximabe (com etoposídeo nos casos graves ou doxorrubicina lipossomal se houver Kaposi) e manutenção da TARV; vigiar evolução para linfoma.",
+      "revisado": false
+    },
+    {
+      "id": "facil-fissura-anal-aguda",
+      "data": "2027-01-11",
+      "nivel": "facil",
+      "diagnostico": "Fissura anal aguda",
+      "sinonimos": [
+        "fissura anal",
+        "fissura anal aguda",
+        "fissura anal posterior",
+        "fissura no anus",
+        "fissura perianal"
+      ],
+      "dicas": [
+        "Homem, 29 anos, vai à UPA por dor anal forte há 5 dias.",
+        "A dor é 'como caco de vidro' durante a evacuação e dura cerca de 1 hora depois. Notou pouco sangue vivo no papel higiênico.",
+        "Tem intestino preso, evacua a cada 3 dias com fezes endurecidas, come poucas fibras e bebe pouca água. Sem perda de peso e sem febre.",
+        "Toque retal impossível pela dor, com esfíncter muito contraído. Sem abaulamento, calor ou flutuação perianal e sem nódulo violáceo externo.",
+        "Inspeção com afastamento delicado das nádegas: úlcera linear de 6 mm, de bordas regulares, na linha média posterior do canal anal, sem plicoma sentinela."
+      ],
+      "comentario": "Fissura anal aguda: típica da linha média posterior, ligada a constipação e hipertonia esfincteriana. Tratamento conservador com fibras, água, banho de assento, analgesia e relaxante esfincteriano tópico (diltiazem ou nitrato); fissura fora da linha média exige investigar Crohn, IST, tuberculose ou câncer.",
+      "revisado": false
+    },
+    {
+      "id": "inter-pielonefrite-enfisematosa",
+      "data": "2027-01-11",
+      "nivel": "inter",
+      "diagnostico": "Pielonefrite enfisematosa",
+      "sinonimos": [
+        "pielonefrite enfisematosa",
+        "pielonefrite enfisematosa esquerda",
+        "nefrite enfisematosa"
+      ],
+      "dicas": [
+        "Mulher, 63 anos, trazida ao PS por febre alta, calafrios e confusão há 2 dias.",
+        "Há 1 semana tem dor no flanco esquerdo, ardência para urinar e vômitos. A família diz que ela 'não está falando coisa com coisa' desde ontem.",
+        "Diabética há 20 anos, mal controlada (HbA1c 12%), usa insulina NPH de forma irregular.",
+        "PA 84 x 50 mmHg, FC 124 bpm, temperatura 39,4 °C, FR 26 irpm. Punho-percussão lombar esquerda muito dolorosa e dor à palpação profunda do flanco esquerdo.",
+        "Glicemia 486 mg/dL, lactato 4,8 mmol/L, urocultura com E. coli. TC de abdome: gás no parênquima renal esquerdo e no espaço perirrenal, com destruição do parênquima."
+      ],
+      "comentario": "Pielonefrite enfisematosa: infecção necrosante com gás no rim, quase sempre em diabéticos (E. coli, Klebsiella). A TC faz o diagnóstico; antibiótico de amplo espectro, controle glicêmico e drenagem percutânea, com nefrectomia nos casos extensos ou sem resposta.",
+      "revisado": false
+    },
+    {
+      "id": "dificil-glomeruloesclerose-segmentar-e-focal",
+      "data": "2027-01-11",
+      "nivel": "dificil",
+      "diagnostico": "Glomeruloesclerose segmentar e focal",
+      "sinonimos": [
+        "glomeruloesclerose segmentar e focal",
+        "glomeruloesclerose segmentar focal",
+        "glomeruloesclerose focal e segmentar",
+        "glomeruloesclerose focal segmentar",
+        "gesf",
+        "gesf primaria",
+        "fsgs",
+        "glomeruloesclerose segmentar e focal primaria"
+      ],
+      "dicas": [
+        "Homem, 34 anos, procura a UPA por inchaço nas pernas há 1 mês.",
+        "O edema começou nos tornozelos e subiu até as coxas, e a urina faz muita espuma. Acorda com o rosto inchado.",
+        "Descobriu hipertensão há 6 meses. Nega anti-inflamatórios, drogas ou anabolizantes; sorologias para HIV, hepatites B e C e sífilis negativas.",
+        "PA 156 x 96 mmHg, edema 4+/4+ em membros inferiores, edema de bolsa escrotal e palpebral. Sem lesões de pele, artrite ou púrpura.",
+        "Proteinúria de 9,2 g/24 h, albumina 1,9 g/dL, colesterol 380 mg/dL, hematúria microscópica e creatinina 1,5 mg/dL; complemento normal, FAN e anti-PLA2R negativos. Biópsia renal: esclerose de segmentos de alguns glomérulos e apagamento difuso dos podócitos na microscopia eletrônica."
+      ],
+      "comentario": "Glomeruloesclerose segmentar e focal primária: síndrome nefrótica com hipertensão, hematúria e perda de função, uma das causas mais comuns no adulto. Bloqueio do SRAA, estatina e corticoide em dose alta (inibidor de calcineurina se contraindicação ou resistência); excluir causas secundárias (HIV, obesidade, drogas, genéticas).",
+      "revisado": false
+    },
+    {
+      "id": "mdificil-sindrome-de-ehlers-danlos-vascular",
+      "data": "2027-01-11",
+      "nivel": "mdificil",
+      "diagnostico": "Síndrome de Ehlers-Danlos vascular",
+      "sinonimos": [
+        "sindrome de ehlers danlos vascular",
+        "ehlers danlos vascular",
+        "sindrome de ehlers danlos tipo iv",
+        "ehlers danlos tipo iv",
+        "ehlers danlos tipo 4",
+        "sedv"
+      ],
+      "dicas": [
+        "Homem, 26 anos, chega ao PS com dor abdominal súbita e intensa no flanco esquerdo, seguida de desmaio.",
+        "Não houve trauma. Há 2 anos teve perfuração espontânea do sigmoide e precisou de cirurgia de urgência.",
+        "O irmão morreu aos 30 anos por 'aneurisma que rompeu' e a mãe teve ruptura uterina no parto. Ele 'fica roxo com facilidade'.",
+        "PA 82 x 50 mmHg, FC 128 bpm. Pele fina e translúcida com veias visíveis no tórax, equimoses extensas, face magra com nariz afilado, lábios finos e olhos proeminentes. Hipermobilidade só nas pequenas articulações das mãos.",
+        "Angiotomografia: ruptura de aneurisma da artéria esplênica com hemoperitônio. Teste genético: variante patogênica heterozigota em COL3A1 (colágeno tipo III)."
+      ],
+      "comentario": "Síndrome de Ehlers-Danlos vascular: doença autossômica dominante do colágeno tipo III, com rupturas espontâneas de artérias, intestino e útero. Evitar procedimentos invasivos e cirurgia eletiva sempre que possível pela friabilidade dos tecidos; celiprolol pode reduzir eventos arteriais.",
+      "revisado": false
+    },
+    {
+      "id": "facil-herpes-genital",
+      "data": "2027-01-12",
+      "nivel": "facil",
+      "diagnostico": "Herpes genital",
+      "sinonimos": [
+        "herpes genital",
+        "herpes genital primario",
+        "primoinfeccao por herpes genital",
+        "primoinfeccao herpetica genital",
+        "herpes simples genital",
+        "herpes progenital",
+        "hsv 2",
+        "hsv2",
+        "infeccao genital por herpes simples"
+      ],
+      "dicas": [
+        "Mulher, 22 anos, procura a UPA por ardor e dor intensa na vulva há 3 dias.",
+        "Antes das feridas teve formigamento local, febre, mal-estar e dor no corpo. Agora sente muita dor ao urinar, quando a urina passa pelas lesões.",
+        "Começou a se relacionar com um novo parceiro há 10 dias, sem preservativo. Nunca teve quadro parecido.",
+        "Múltiplas úlceras rasas, dolorosas e agrupadas, algumas ainda vesículas sobre base eritematosa, em grandes e pequenos lábios. Linfonodos inguinais bilaterais dolorosos e temperatura de 38,1 °C.",
+        "PCR do raspado das lesões positivo para herpes-vírus simples tipo 2 (HSV-2). Teste rápido para sífilis e HIV negativos."
+      ],
+      "comentario": "Primoinfecção por herpes genital (HSV-2): úlceras múltiplas e dolorosas com sintomas sistêmicos. Aciclovir 400 mg VO de 8/8 h por 7 a 10 dias (PCDT-IST) e analgesia; testar sífilis, HIV e hepatites e orientar a parceria.",
+      "revisado": false
+    },
+    {
+      "id": "inter-ingestao-de-substancia-caustica",
+      "data": "2027-01-12",
+      "nivel": "inter",
+      "diagnostico": "Ingestão de substância cáustica",
+      "sinonimos": [
+        "ingestao de caustico",
+        "ingestao de substancia caustica",
+        "ingestao de soda caustica",
+        "intoxicacao por soda caustica",
+        "esofagite caustica",
+        "esofagite corrosiva",
+        "lesao caustica de esofago",
+        "queimadura caustica de esofago"
+      ],
+      "dicas": [
+        "Menino, 3 anos, trazido ao PS chorando muito e babando, 40 minutos após 'beber algo' na lavanderia.",
+        "A mãe o encontrou com uma garrafa de refrigerante onde guardava produto para desentupir pia. Ele recusa água e vomitou uma vez.",
+        "Previamente hígido. O produto foi comprado a granel, sem rótulo. Ninguém provocou vômito em casa.",
+        "Sialorreia, lesões esbranquiçadas e edema em lábios, língua e palato, rouquidão leve, sem estridor. Pulmões limpos e abdome sem defesa.",
+        "Endoscopia digestiva alta nas primeiras 24 h: úlceras profundas e circunferenciais com placas esbranquiçadas no esôfago médio e distal (Zargar IIb). Raio X sem pneumomediastino e sem ar livre."
+      ],
+      "comentario": "Ingestão de cáustico alcalino: não provocar vômito, não tentar neutralizar e não passar sonda às cegas; jejum, proteção da via aérea e EDA entre 12 e 24 h para classificar (Zargar). Lesões IIb e III têm alto risco de estenose esofágica e perfuração.",
+      "revisado": false
+    },
+    {
+      "id": "dificil-doenca-de-alzheimer",
+      "data": "2027-01-12",
+      "nivel": "dificil",
+      "diagnostico": "Doença de Alzheimer",
+      "sinonimos": [
+        "doenca de alzheimer",
+        "alzheimer",
+        "demencia de alzheimer",
+        "demencia tipo alzheimer",
+        "demencia por doenca de alzheimer"
+      ],
+      "dicas": [
+        "Mulher, 74 anos, levada ao ambulatório pela filha por 'esquecimento' há 2 anos.",
+        "Repete as mesmas perguntas, esqueceu a panela no fogo duas vezes e se perdeu voltando da padaria. A piora é lenta e contínua, sem flutuações ao longo do dia.",
+        "Sem alucinações, quedas, tremor ou agitação durante o sono. Hipertensa controlada. A mãe ficou 'caduca' depois dos 80 anos.",
+        "Miniexame do estado mental 20/30, com falha importante na evocação tardia que não melhora com pistas e desorientação temporal. Exame neurológico sem sinais focais, sem parkinsonismo e com marcha normal.",
+        "B12, TSH e VDRL normais. RM: atrofia hipocampal bilateral desproporcional, sem lesões vasculares relevantes. Líquor com beta-amiloide 42 baixo e tau fosforilada elevada."
+      ],
+      "comentario": "Doença de Alzheimer: demência amnéstica de progressão lenta, com atrofia hipocampal e biomarcadores de amiloide e tau alterados. Inibidor de colinesterase (donepezila, rivastigmina, galantamina) nas fases leve a moderada e memantina na moderada a grave, após excluir causas reversíveis.",
+      "revisado": false
+    },
+    {
+      "id": "mdificil-sindrome-de-susac",
+      "data": "2027-01-12",
+      "nivel": "mdificil",
+      "diagnostico": "Síndrome de Susac",
+      "sinonimos": [
+        "sindrome de susac",
+        "susac",
+        "vasculopatia retinococleocerebral",
+        "microangiopatia retinococleocerebral",
+        "endoteliopatia de susac"
+      ],
+      "dicas": [
+        "Mulher, 28 anos, internada por confusão mental e cefaleia há 3 semanas.",
+        "Ficou esquecida, com mudanças de comportamento, e passou a ter zumbido e perda de audição no ouvido direito. Também notou 'manchas' no campo visual do olho esquerdo.",
+        "Sem doenças prévias, sem uso de drogas e sem febre. A família achou que era 'estresse'.",
+        "Desorientada, com déficit de memória, sem sinais meníngeos ou déficit motor focal. Audiometria com perda neurossensorial em frequências baixas à direita. Fundo de olho com oclusões de ramos arteriais da retina e placas de Gass.",
+        "RM de encéfalo: múltiplas lesões pequenas 'em bola de neve' no centro do corpo caloso em T2/FLAIR, que deixam 'buracos' em T1. Angiofluoresceinografia com hiperfluorescência das paredes arteriolares. Líquor com proteína de 110 mg/dL, sem bandas oligoclonais."
+      ],
+      "comentario": "Síndrome de Susac: endoteliopatia autoimune com tríade encefalopatia, oclusões de ramos arteriais da retina e perda auditiva neurossensorial. Lesões centrais do corpo caloso ('bolas de neve') a distinguem da esclerose múltipla; tratamento com corticoide, imunoglobulina IV e imunossupressores.",
+      "revisado": false
     },
     {
       "id": "facil-convulsao-febril-simples",
