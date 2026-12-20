@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizado": "2026-10-09",
+  "atualizado": "2026-12-20",
   "distratores": [
     "Angina instável",
     "IAM sem supra de ST",
@@ -2963,6 +2963,634 @@
       ],
       "comentario": "Doença de Behçet: vasculite de vasos de qualquer calibre, com úlceras orais e genitais, uveíte e trombose. Trombose é inflamatória: o tratamento-base é imunossupressão; colchicina para lesões mucocutâneas.",
       "revisado": true
+    },
+    {
+      "id": "facil-artrite-septica",
+      "data": "2027-01-13",
+      "nivel": "facil",
+      "diagnostico": "Artrite séptica",
+      "sinonimos": [
+        "artrite septica",
+        "artrite septica do joelho",
+        "artrite bacteriana",
+        "artrite piogenica",
+        "artrite infecciosa",
+        "pioartrite"
+      ],
+      "dicas": [
+        "Homem, 64 anos, chega à UPA com dor intensa no joelho direito há 2 dias.",
+        "A dor começou sem trauma, piora com qualquer movimento e veio com febre de 38,8 °C e calafrios.",
+        "Diabético com controle ruim. Recebeu infiltração de corticoide nesse joelho há 3 semanas.",
+        "Joelho quente, vermelho, com derrame volumoso e bloqueio da flexão por dor. Sem tofos em outras articulações.",
+        "Artrocentese: líquido turvo com 85.000 leucócitos/mm³ (92% neutrófilos), sem cristais, e Gram com cocos gram-positivos em cachos."
+      ],
+      "comentario": "Artrite séptica (provável S. aureus). Monoartrite aguda febril exige punção antes do antibiótico; a conduta é drenagem articular (punção seriada, artroscopia ou artrotomia) mais antibiótico venoso.",
+      "revisado": false
+    },
+    {
+      "id": "inter-empiema-pleural",
+      "data": "2027-01-13",
+      "nivel": "inter",
+      "diagnostico": "Empiema pleural",
+      "sinonimos": [
+        "empiema",
+        "empiema pleural",
+        "piotorax",
+        "empiema parapneumonico"
+      ],
+      "dicas": [
+        "Homem, 52 anos, volta ao pronto-socorro com febre persistente e dor torácica à esquerda.",
+        "Há 12 dias recebeu amoxicilina para pneumonia. Melhorou nos primeiros dias, mas a febre voltou e a falta de ar aumentou.",
+        "Etilista, com dentes em mau estado. Perdeu 4 kg no período.",
+        "Macicez à percussão e murmúrio vesicular abolido no terço inferior do hemitórax esquerdo. Radiografia com opacidade com menisco; ultrassom com líquido septado.",
+        "Toracocentese: líquido purulento e fétido, pH 6,9, glicose 22 mg/dL, DHL 3.100 U/L e Gram com cocos gram-positivos e bacilos gram-negativos."
+      ],
+      "comentario": "Empiema pleural. Pus no espaço pleural exige drenagem torácica e antibiótico com cobertura para anaeróbios; se loculado, fibrinolítico intrapleural (alteplase + DNase) ou videotoracoscopia.",
+      "revisado": false
+    },
+    {
+      "id": "dificil-pneumocistose",
+      "data": "2027-01-13",
+      "nivel": "dificil",
+      "diagnostico": "Pneumocistose",
+      "sinonimos": [
+        "pneumocistose",
+        "pneumonia por pneumocystis",
+        "pneumonia por pneumocystis jirovecii",
+        "pneumocystis",
+        "pneumocystis jirovecii",
+        "pcp",
+        "pneumocistose pulmonar"
+      ],
+      "dicas": [
+        "Homem, 34 anos, procura o pronto-socorro com falta de ar que piora há 3 semanas.",
+        "Tosse seca, febre baixa e cansaço progressivo. Perdeu 8 kg em 3 meses.",
+        "Nunca fez teste para infecções sexualmente transmissíveis. Tem placas brancas na boca há 1 mês.",
+        "SpO2 93% em repouso que cai para 82% ao caminhar no corredor. Ausculta pulmonar quase normal. Monilíase oral.",
+        "Anti-HIV reagente, CD4 de 38 células/mm³, DHL 620 U/L e TC com vidro fosco bilateral difuso. Imunofluorescência do escarro induzido positiva para Pneumocystis jirovecii."
+      ],
+      "comentario": "Pneumocistose em HIV com CD4 < 200. Sulfametoxazol-trimetoprima por 21 dias, com prednisona se PaO2 < 70 mmHg ou gradiente alvéolo-arterial ≥ 35 mmHg; iniciar TARV em até 2 semanas.",
+      "revisado": false
+    },
+    {
+      "id": "mdificil-pseudo-hipoparatireoidismo-tipo-1a",
+      "data": "2027-01-13",
+      "nivel": "mdificil",
+      "diagnostico": "Pseudo-hipoparatireoidismo tipo 1a",
+      "sinonimos": [
+        "pseudo hipoparatireoidismo",
+        "pseudohipoparatireoidismo",
+        "pseudo hipoparatireoidismo tipo 1a",
+        "pseudohipoparatireoidismo tipo 1a",
+        "osteodistrofia hereditaria de albright",
+        "php1a"
+      ],
+      "dicas": [
+        "Mulher, 19 anos, chega à UPA com formigamento ao redor da boca e câimbras nas mãos.",
+        "Já teve episódios parecidos e uma crise convulsiva aos 15 anos. Nunca fez cirurgia no pescoço.",
+        "Tem hipotireoidismo leve desde a infância. Baixa estatura e obesidade desde criança; a mãe tem a mesma aparência física.",
+        "Face arredondada, 4º e 5º dedos das mãos curtos (encurtamento dos metacarpos), nódulos endurecidos subcutâneos e sinais de Chvostek e Trousseau positivos.",
+        "Cálcio total 6,9 mg/dL, fósforo 7,1 mg/dL, PTH 390 pg/mL (elevado), magnésio, 25-OH vitamina D e creatinina normais. Mutação inativadora materna no gene GNAS."
+      ],
+      "comentario": "Pseudo-hipoparatireoidismo tipo 1a: resistência ao PTH (hipocalcemia e hiperfosfatemia com PTH alto) e osteodistrofia hereditária de Albright. Tratamento com cálcio e calcitriol.",
+      "revisado": false
+    },
+    {
+      "id": "facil-hipocalemia",
+      "data": "2027-01-14",
+      "nivel": "facil",
+      "diagnostico": "Hipocalemia",
+      "sinonimos": [
+        "hipocalemia",
+        "hipocalemia grave",
+        "hipopotassemia",
+        "potassio baixo",
+        "hipocalemia sintomatica"
+      ],
+      "dicas": [
+        "Mulher, 70 anos, vem ao pronto-socorro com fraqueza generalizada e câimbras há 3 dias.",
+        "Teve diarreia aquosa por 5 dias e continuou tomando todos os remédios de casa.",
+        "Hipertensa, usa hidroclorotiazida 25 mg por dia. Nega dor torácica ou déficit focal.",
+        "Fraqueza simétrica dos membros, mais proximal, com reflexos diminuídos. ECG: ondas T achatadas, infradesnivelamento discreto de ST e onda proeminente após a T.",
+        "Potássio sérico de 2,3 mEq/L, magnésio de 1,4 mg/dL e função renal normal. ECG com onda U."
+      ],
+      "comentario": "Hipocalemia grave (perda digestiva somada ao tiazídico). Repor KCl venoso com monitorização (até 10–20 mEq/h em veia periférica) e corrigir o magnésio, senão o potássio não sobe.",
+      "revisado": false
+    },
+    {
+      "id": "inter-febre-amarela",
+      "data": "2027-01-14",
+      "nivel": "inter",
+      "diagnostico": "Febre amarela",
+      "sinonimos": [
+        "febre amarela",
+        "febre amarela silvestre",
+        "febre amarela grave"
+      ],
+      "dicas": [
+        "Homem, 38 anos, chega ao pronto-socorro com icterícia e vômitos com sangue.",
+        "Há 6 dias teve febre alta, cefaleia e dor no corpo. Melhorou por um dia e depois piorou, com olhos amarelos e urina escura.",
+        "Trabalha em área de mata no interior de Minas Gerais, onde morreram macacos recentemente. Nunca se vacinou.",
+        "Ictérico, febril (39,2 °C) com FC de 68 bpm, gengivorragia e oligúria.",
+        "AST 9.800 U/L e ALT 6.200 U/L, bilirrubina direta 9 mg/dL, creatinina 3,8 mg/dL e INR 3,1. RT-PCR no sangue positivo para o vírus da febre amarela."
+      ],
+      "comentario": "Febre amarela grave (período toxêmico): icterícia, hemorragia e insuficiência renal após remissão transitória, com bradicardia relativa (sinal de Faget). Suporte em UTI, notificação imediata e vacinação de bloqueio.",
+      "revisado": false
+    },
+    {
+      "id": "dificil-polirradiculoneuropatia-desmielinizante-inflamatoria-cronica",
+      "data": "2027-01-14",
+      "nivel": "dificil",
+      "diagnostico": "Polirradiculoneuropatia desmielinizante inflamatória crônica",
+      "sinonimos": [
+        "pdic",
+        "cidp",
+        "polirradiculoneuropatia desmielinizante inflamatoria cronica",
+        "polineuropatia desmielinizante inflamatoria cronica",
+        "polineuropatia inflamatoria desmielinizante cronica",
+        "polirradiculoneurite cronica",
+        "polirradiculoneuropatia inflamatoria desmielinizante cronica"
+      ],
+      "dicas": [
+        "Homem, 52 anos, vem ao neurologista do pronto-atendimento com fraqueza nas pernas e nos braços.",
+        "Os sintomas começaram há 5 meses e pioraram de forma lenta e contínua, com formigamento nas mãos e nos pés. Teve uma melhora parcial no meio do caminho e voltou a piorar.",
+        "Não teve infecção antes do quadro. Sem diabetes, etilismo ou uso de quimioterápicos. Glicemia, B12 e TSH normais.",
+        "Fraqueza proximal e distal simétrica nos quatro membros, arreflexia global e perda de sensibilidade vibratória nos pés. Nervos cranianos normais.",
+        "ENMG: velocidades de condução muito reduzidas, bloqueios de condução e dispersão temporal em vários nervos (padrão desmielinizante). LCR: proteína 115 mg/dL com 2 células/mm³."
+      ],
+      "comentario": "PDIC/CIDP: neuropatia desmielinizante adquirida que progride por mais de 8 semanas (diferente de Guillain-Barré). Tratamento com corticoide, imunoglobulina IV ou plasmaférese.",
+      "revisado": false
+    },
+    {
+      "id": "mdificil-xantomatose-cerebrotendinea",
+      "data": "2027-01-14",
+      "nivel": "mdificil",
+      "diagnostico": "Xantomatose cerebrotendínea",
+      "sinonimos": [
+        "xantomatose cerebrotendinea",
+        "xantomatose cerebrotendinosa",
+        "ctx",
+        "doenca de van bogaert",
+        "deficiencia de esterol 27 hidroxilase",
+        "doenca de van bogaert scherer epstein"
+      ],
+      "dicas": [
+        "Homem, 34 anos, é levado ao neurologista por dificuldade progressiva para andar.",
+        "Há 5 anos tem marcha cada vez mais instável e rígida, além de piora da memória.",
+        "Tem diarreia crônica desde a infância e operou catarata nos dois olhos aos 14 anos. Pais consanguíneos.",
+        "Ataxia cerebelar, espasticidade com hiper-reflexia e Babinski bilateral. Massas firmes e indolores sobre os dois tendões calcâneos. Colesterol total normal.",
+        "Colestanol sérico muito elevado; RM com hipersinal em T2 nos núcleos denteados do cerebelo. Mutação bialélica no gene CYP27A1."
+      ],
+      "comentario": "Xantomatose cerebrotendínea: catarata juvenil, diarreia crônica, xantomas tendíneos com colesterol normal e doença neurológica progressiva. O ácido quenodesoxicólico pode estabilizar o quadro se iniciado cedo.",
+      "revisado": false
+    },
+    {
+      "id": "facil-tromboflebite-superficial",
+      "data": "2027-01-15",
+      "nivel": "facil",
+      "diagnostico": "Tromboflebite superficial",
+      "sinonimos": [
+        "tromboflebite superficial",
+        "trombose venosa superficial",
+        "tvs",
+        "tromboflebite de safena",
+        "trombose de safena",
+        "tromboflebite superficial de safena"
+      ],
+      "dicas": [
+        "Mulher, 55 anos, procura a UPA com dor e vermelhidão na face medial da perna esquerda há 3 dias.",
+        "Notou um 'cordão' duro e dolorido abaixo da pele, que foi subindo em direção ao joelho. Sem febre.",
+        "Tem varizes de grosso calibre há 15 anos. Sem viagem longa, cirurgia ou imobilização recente.",
+        "Trajeto linear endurecido, quente e doloroso de cerca de 10 cm na face medial da perna. Panturrilha sem empastamento e sem edema do membro.",
+        "Doppler venoso: trombo em veia safena magna na perna, com 10 cm de extensão, a mais de 3 cm da junção safenofemoral e sistema venoso profundo pérvio."
+      ],
+      "comentario": "Tromboflebite superficial de safena magna. Com extensão ≥ 5 cm, indica-se fondaparinux 2,5 mg por 45 dias; trombo a até 3 cm da junção safenofemoral é tratado como TVP.",
+      "revisado": false
+    },
+    {
+      "id": "inter-pneumomediastino-espontaneo",
+      "data": "2027-01-15",
+      "nivel": "inter",
+      "diagnostico": "Pneumomediastino espontâneo",
+      "sinonimos": [
+        "pneumomediastino",
+        "pneumomediastino espontaneo",
+        "sindrome de hamman",
+        "enfisema mediastinal"
+      ],
+      "dicas": [
+        "Homem, 19 anos, procura a UPA com dor retroesternal e no pescoço há 6 horas.",
+        "A dor começou durante uma crise de asma com tosse intensa. Piora ao engolir e a voz ficou anasalada. Não vomitou.",
+        "Asmático, usa salbutamol de resgate. Fuma narguilé nos fins de semana.",
+        "Crepitação à palpação da região supraclavicular e cervical. À ausculta precordial, estalidos crepitantes sincrônicos com os batimentos cardíacos.",
+        "Tomografia de tórax: ar contornando as estruturas do mediastino e o pericárdio, sem pneumotórax; esofagograma com contraste hidrossolúvel sem extravasamento."
+      ],
+      "comentario": "Pneumomediastino espontâneo (com sinal de Hamman). Ocorre por ruptura alveolar em manobras de Valsalva; é benigno, tratado com analgesia, repouso e O2, desde que se exclua perfuração esofágica.",
+      "revisado": false
+    },
+    {
+      "id": "dificil-doenca-mista-do-tecido-conjuntivo",
+      "data": "2027-01-15",
+      "nivel": "dificil",
+      "diagnostico": "Doença mista do tecido conjuntivo",
+      "sinonimos": [
+        "dmtc",
+        "doenca mista do tecido conjuntivo",
+        "doenca mista do tecido conectivo",
+        "sindrome de sharp",
+        "doenca de sharp",
+        "mctd",
+        "doenca mista"
+      ],
+      "dicas": [
+        "Mulher, 32 anos, procura atendimento com inchaço nas mãos e dor articular há 6 meses.",
+        "Os dedos ficam brancos e depois roxos no frio. Sente fraqueza para subir escadas e pentear o cabelo.",
+        "Nos últimos meses surgiu falta de ar aos esforços e dificuldade para engolir sólidos.",
+        "Mãos edemaciadas com dedos em 'salsicha', sinovite de pequenas articulações e fraqueza proximal. Pele sem espessamento acima dos punhos. CK de 1.400 U/L.",
+        "FAN 1/1.280 padrão nuclear pontilhado grosso, anti-U1 RNP muito elevado, anti-DNA, anti-Sm e anti-Scl-70 negativos. Ecocardiograma com PSAP estimada em 52 mmHg."
+      ],
+      "comentario": "Doença mista do tecido conjuntivo: sobreposição de lúpus, esclerose sistêmica e miosite com anti-U1 RNP em título alto. A hipertensão pulmonar é a principal causa de morte, então rastrear com ecocardiograma.",
+      "revisado": false
+    },
+    {
+      "id": "mdificil-doenca-de-pompe-de-inicio-tardio",
+      "data": "2027-01-15",
+      "nivel": "mdificil",
+      "diagnostico": "Doença de Pompe de início tardio",
+      "sinonimos": [
+        "doenca de pompe",
+        "pompe",
+        "doenca de pompe de inicio tardio",
+        "glicogenose tipo 2",
+        "glicogenose tipo ii",
+        "deficiencia de maltase acida",
+        "deficiencia de alfa glicosidase acida"
+      ],
+      "dicas": [
+        "Mulher, 38 anos, chega ao pronto-socorro sonolenta, com falta de ar e dor de cabeça ao acordar.",
+        "Há anos tem dificuldade para levantar da cadeira e subir escadas. A falta de ar piora muito deitada.",
+        "Foi rotulada como 'distrofia de cinturas', sem confirmação. Nenhum parente tem quadro parecido; CK sempre 'um pouco alta'.",
+        "Fraqueza de cintura pélvica e axial com sinal de Gowers, respiração paradoxal em decúbito e CVF que cai 35% do sentado para o supino. Gasometria com PaCO2 de 58 mmHg.",
+        "CK 640 U/L; atividade da alfa-glicosidase ácida muito reduzida em gota de sangue seco, com mutações no gene GAA. Biópsia muscular com miopatia vacuolar PAS positiva."
+      ],
+      "comentario": "Doença de Pompe de início tardio (glicogenose tipo II): fraqueza de cinturas com insuficiência diafragmática desproporcional. Tratamento com terapia de reposição enzimática e ventilação não invasiva.",
+      "revisado": false
+    },
+    {
+      "id": "facil-zika",
+      "data": "2027-01-16",
+      "nivel": "facil",
+      "diagnostico": "Zika",
+      "sinonimos": [
+        "zika",
+        "zika virus",
+        "virus zika",
+        "febre zika",
+        "infeccao pelo virus zika",
+        "infeccao por zika",
+        "zikv"
+      ],
+      "dicas": [
+        "Homem, 29 anos, chega à UPA com manchas vermelhas pelo corpo e olhos vermelhos há 2 dias.",
+        "As manchas coçam bastante e apareceram já no primeiro dia. Teve febre baixa, que já passou, e dor leve nas mãos.",
+        "Mora em bairro com muitos casos de arbovirose neste verão. A namorada está tentando engravidar.",
+        "Exantema maculopapular pruriginoso em tronco e membros, hiperemia conjuntival sem secreção e discreto edema periarticular nos punhos. Prova do laço negativa.",
+        "RT-PCR em sangue e urina positivo para vírus Zika; RT-PCR negativo para dengue e chikungunya."
+      ],
+      "comentario": "Infecção pelo vírus Zika: exantema pruriginoso precoce, conjuntivite não purulenta e febre baixa. Tratamento sintomático, notificação e orientação de preservativo e prevenção de gestação pelo risco de transmissão sexual e síndrome congênita.",
+      "revisado": false
+    },
+    {
+      "id": "inter-intoxicacao-por-cianeto",
+      "data": "2027-01-16",
+      "nivel": "inter",
+      "diagnostico": "Intoxicação por cianeto",
+      "sinonimos": [
+        "intoxicacao por cianeto",
+        "intoxicacao cianidrica",
+        "envenenamento por cianeto",
+        "cianeto",
+        "intoxicacao por acido cianidrico"
+      ],
+      "dicas": [
+        "Mulher, 45 anos, é trazida pelo SAMU em rebaixamento de consciência.",
+        "Foi resgatada pelos bombeiros de um apartamento em chamas, com muita fumaça de móveis e colchões queimando.",
+        "Teve uma crise convulsiva no trajeto. Sem doenças prévias.",
+        "Glasgow 8, PA 80 x 50 mmHg, FC 50 bpm, fuligem nas narinas e na orofaringe, SpO2 98% em O2 a 100%. Pele avermelhada, sem cianose.",
+        "Gasometria: pH 7,05 e lactato de 13 mmol/L, com carboxi-hemoglobina de apenas 9% e saturação venosa central de O2 de 88%."
+      ],
+      "comentario": "Intoxicação por cianeto na inalação de fumaça. Lactato > 8 mmol/L com carboxi-hemoglobina que não explica o quadro sugere bloqueio da citocromo oxidase; tratar empiricamente com hidroxocobalamina 5 g IV.",
+      "revisado": false
+    },
+    {
+      "id": "dificil-distrofia-miotonica-tipo-1",
+      "data": "2027-01-16",
+      "nivel": "dificil",
+      "diagnostico": "Distrofia miotônica tipo 1",
+      "sinonimos": [
+        "distrofia miotonica",
+        "distrofia miotonica tipo 1",
+        "doenca de steinert",
+        "steinert",
+        "distrofia miotonica de steinert",
+        "distrofia de steinert"
+      ],
+      "dicas": [
+        "Homem, 36 anos, é atendido após um episódio de síncope no trabalho.",
+        "Há anos tem dificuldade para soltar a mão depois de apertar algo, como a maçaneta, e tropeça por fraqueza nos pés.",
+        "Fez cirurgia de catarata bilateral aos 30 anos. O pai usou marcapasso e morreu subitamente aos 50; o filho dele nasceu muito hipotônico.",
+        "Calvície frontal, ptose bilateral, face alongada com atrofia de temporais e esternocleidomastóideos. A percussão da eminência tenar provoca contração lenta e mantida. ECG com BAV de 1º grau e bloqueio de ramo.",
+        "ENMG com descargas miotônicas de amplitude e frequência variáveis ('motor de avião de mergulho'); teste genético com expansão de repetições CTG no gene DMPK."
+      ],
+      "comentario": "Distrofia miotônica tipo 1 (Steinert), autossômica dominante com antecipação. A principal ameaça é cardíaca: ECG/Holter periódicos e marcapasso ou CDI quando houver distúrbio de condução.",
+      "revisado": false
+    },
+    {
+      "id": "mdificil-sindrome-de-schnitzler",
+      "data": "2027-01-16",
+      "nivel": "mdificil",
+      "diagnostico": "Síndrome de Schnitzler",
+      "sinonimos": [
+        "sindrome de schnitzler",
+        "schnitzler",
+        "doenca de schnitzler"
+      ],
+      "dicas": [
+        "Homem, 58 anos, procura atendimento com manchas na pele que vêm e vão há 2 anos.",
+        "As lesões coçam pouco, duram até 24 horas e vêm acompanhadas de febre, cansaço e dor nos ossos das pernas.",
+        "Já usou anti-histamínicos em dose quadruplicada, sem melhora. Perdeu 5 kg.",
+        "Placas urticariformes no tronco e membros, linfonodos axilares palpáveis e dor à palpação das tíbias. PCR 95 mg/L e leucocitose neutrofílica.",
+        "Imunofixação sérica com componente monoclonal IgM kappa; biópsia de pele com infiltrado neutrofílico sem vasculite; cintilografia com hipercaptação nas tíbias. Resposta drástica à anakinra."
+      ],
+      "comentario": "Síndrome de Schnitzler: urticária crônica com gamopatia monoclonal IgM e inflamação sistêmica. Responde de forma marcante ao bloqueio da IL-1 e exige seguimento pelo risco de linfoma.",
+      "revisado": false
+    },
+    {
+      "id": "facil-abscesso-cutaneo",
+      "data": "2027-01-17",
+      "nivel": "facil",
+      "diagnostico": "Abscesso cutâneo",
+      "sinonimos": [
+        "abscesso cutaneo",
+        "abscesso subcutaneo",
+        "abscesso de pele",
+        "abscesso de partes moles",
+        "abscesso axilar"
+      ],
+      "dicas": [
+        "Homem, 34 anos, vem à UPA com um caroço doloroso na axila direita há 5 dias.",
+        "Começou como uma espinha, foi crescendo, ficou mais dolorido e latejante. Sem febre.",
+        "Hígido. Faz depilação com lâmina na axila. Nega diabetes ou uso de drogas injetáveis.",
+        "Nódulo de 3 cm, quente, eritematoso, com centro amolecido e flutuante, circundado por halo de eritema de 1 cm.",
+        "Ultrassonografia de partes moles: coleção hipoecoica de 2,8 cm com debris e reforço acústico posterior."
+      ],
+      "comentario": "Abscesso cutâneo. O tratamento é incisão e drenagem; antibiótico só se houver celulite extensa, sinais sistêmicos, imunossupressão ou falha da drenagem.",
+      "revisado": false
+    },
+    {
+      "id": "inter-colite-isquemica",
+      "data": "2027-01-17",
+      "nivel": "inter",
+      "diagnostico": "Colite isquêmica",
+      "sinonimos": [
+        "colite isquemica",
+        "colopatia isquemica",
+        "isquemia colonica",
+        "isquemia de colon",
+        "isquemia do colon"
+      ],
+      "dicas": [
+        "Mulher, 74 anos, chega ao pronto-socorro com dor abdominal em cólica e sangue nas fezes.",
+        "A dor começou de repente no lado esquerdo do abdome e, poucas horas depois, evacuou fezes diarreicas com sangue vivo e coágulos.",
+        "Hipertensa e constipada crônica, em uso de furosemida. Está desidratada após vários dias de calor intenso. Ritmo cardíaco regular.",
+        "Estável hemodinamicamente; dor leve à palpação do flanco e fossa ilíaca esquerdos, sem sinais de peritonite. A dor é desproporcionalmente pequena para quem está sangrando.",
+        "TC: espessamento parietal segmentar do cólon descendente e ângulo esplênico, com reto preservado e artéria mesentérica superior pérvia. Colonoscopia: mucosa edemaciada e friável com úlceras longitudinais segmentares."
+      ],
+      "comentario": "Colite isquêmica. Hipoperfusão do cólon em áreas de transição (ângulo esplênico); a maioria melhora com hidratação, repouso intestinal e antibiótico nos casos moderados a graves, e cirurgia se houver gangrena ou peritonite.",
+      "revisado": false
+    },
+    {
+      "id": "dificil-tireoidite-pos-parto",
+      "data": "2027-01-17",
+      "nivel": "dificil",
+      "diagnostico": "Tireoidite pós-parto",
+      "sinonimos": [
+        "tireoidite pos parto",
+        "tireoidite puerperal",
+        "tireoidite pos-parto",
+        "tireoidite do pos parto"
+      ],
+      "dicas": [
+        "Mulher, 29 anos, vem ao pronto-atendimento com palpitações e ansiedade há 3 semanas.",
+        "Está no 3º mês após o parto, amamentando. Perdeu peso além do esperado, dorme mal e sente calor o tempo todo.",
+        "Sem doenças prévias. A mãe tem hipotireoidismo. Nega dor no pescoço ou febre recente.",
+        "FC 112 bpm, tremor fino de extremidades, pele quente. Tireoide discretamente aumentada, indolor à palpação, sem nódulos. Sem exoftalmia.",
+        "TSH < 0,01 mUI/L, T4 livre 2,4 ng/dL, TRAb negativo e anti-TPO 520 UI/mL. Ultrassom com Doppler: tireoide hipoecoica com fluxo reduzido."
+      ],
+      "comentario": "Tireoidite pós-parto (fase tireotóxica, destrutiva). Não se usa antitireoidiano: betabloqueador para sintomas e TSH seriado, porque costuma vir uma fase de hipotireoidismo.",
+      "revisado": false
+    },
+    {
+      "id": "mdificil-protoporfiria-eritropoietica",
+      "data": "2027-01-17",
+      "nivel": "mdificil",
+      "diagnostico": "Protoporfiria eritropoiética",
+      "sinonimos": [
+        "protoporfiria eritropoietica",
+        "protoporfiria eritropoetica",
+        "protoporfiria",
+        "pep",
+        "epp"
+      ],
+      "dicas": [
+        "Homem, 22 anos, procura o pronto-socorro com dor em queimação intensa nas mãos e no rosto.",
+        "A dor começa poucos minutos depois de ficar ao sol, mesmo através do vidro do carro, e dura horas. Não forma bolhas.",
+        "Tem isso desde criança, quando chorava ao brincar ao ar livre. Operou a vesícula por cálculos aos 20 anos.",
+        "Edema e eritema discretos no dorso das mãos, pele espessada com aspecto céreo nos nós dos dedos e pequenas cicatrizes lineares no nariz. Sem hipertricose.",
+        "Protoporfirina eritrocitária livre de metais muito elevada com porfirinas urinárias normais; mutação no gene FECH."
+      ],
+      "comentario": "Protoporfiria eritropoiética: fotossensibilidade dolorosa imediata sem bolhas e porfirinas urinárias normais. Fotoproteção, afamelanotida e vigilância hepática.",
+      "revisado": false
+    },
+    {
+      "id": "facil-abrasao-corneana",
+      "data": "2027-01-18",
+      "nivel": "facil",
+      "diagnostico": "Abrasão corneana",
+      "sinonimos": [
+        "abrasao corneana",
+        "abrasao de cornea",
+        "abrasao da cornea",
+        "erosao corneana",
+        "erosao corneana traumatica",
+        "desepitelizacao corneana",
+        "lesao epitelial de cornea"
+      ],
+      "dicas": [
+        "Mulher, 31 anos, procura o pronto-socorro com dor forte no olho esquerdo há 4 horas.",
+        "O filho de 1 ano passou a unha no olho dela enquanto mamava. Desde então lacrimeja e não consegue abrir o olho.",
+        "Não usa lentes de contato. Nega perda visual, trauma com objeto em alta velocidade ou produto químico.",
+        "Blefaroespasmo e hiperemia conjuntival; a dor melhora muito com uma gota de colírio anestésico. Pupila isocórica e fotorreagente; eversão palpebral sem corpo estranho.",
+        "Colírio de fluoresceína com luz azul cobalto: área linear de captação no epitélio da córnea, sem infiltrado e com câmara anterior clara."
+      ],
+      "comentario": "Abrasão corneana traumática. Colírio ou pomada antibiótica e analgesia oral; não prescrever colírio anestésico para casa e não ocluir em usuários de lente de contato.",
+      "revisado": false
+    },
+    {
+      "id": "inter-ruptura-de-musculo-papilar",
+      "data": "2027-01-18",
+      "nivel": "inter",
+      "diagnostico": "Ruptura de músculo papilar",
+      "sinonimos": [
+        "ruptura de musculo papilar",
+        "ruptura do musculo papilar",
+        "rotura de musculo papilar",
+        "insuficiencia mitral aguda",
+        "insuficiencia mitral aguda isquemica",
+        "ruptura de musculo papilar pos iam"
+      ],
+      "dicas": [
+        "Homem, 67 anos, internado na enfermaria de cardiologia, evolui com falta de ar súbita e intensa.",
+        "Está no 3º dia de um infarto de parede inferior; chegou com 14 horas de dor e não foi reperfundido.",
+        "Hipertenso e diabético. Estava estável até a manhã de hoje.",
+        "PA 80 x 50 mmHg, crepitações até os ápices, SpO2 84%. Sopro holossistólico novo em foco mitral irradiado para axila, sem frêmito paraesternal.",
+        "Ecocardiograma: cúspide mitral posterior com movimento em 'flail', cabeça do músculo papilar posteromedial solta no ventrículo e regurgitação mitral grave; septo interventricular íntegro."
+      ],
+      "comentario": "Ruptura de músculo papilar pós-IAM (posteromedial, irrigação única). Estabilizar com vasodilatador e balão intra-aórtico e indicar cirurgia valvar de emergência.",
+      "revisado": false
+    },
+    {
+      "id": "dificil-sindrome-de-ogilvie",
+      "data": "2027-01-18",
+      "nivel": "dificil",
+      "diagnostico": "Síndrome de Ogilvie",
+      "sinonimos": [
+        "sindrome de ogilvie",
+        "ogilvie",
+        "pseudo obstrucao colonica aguda",
+        "pseudoobstrucao colonica aguda",
+        "pseudo obstrucao aguda do colon",
+        "pseudo obstrucao intestinal aguda"
+      ],
+      "dicas": [
+        "Homem, 79 anos, internado na ortopedia, evolui com abdome muito distendido.",
+        "Está no 3º dia de pós-operatório de artroplastia de quadril. A distensão aumentou progressivamente em 48 horas, com pouca dor e sem eliminar gases.",
+        "Em uso de morfina para analgesia. Potássio de 3,0 mEq/L. Nega cirurgia abdominal prévia.",
+        "Abdome globoso e timpânico, ruídos hidroaéreos presentes, dor leve à palpação difusa, sem sinais de peritonite. Toque retal com ampola vazia, sem massas.",
+        "TC de abdome: dilatação acentuada de ceco (11 cm), cólon ascendente e transverso, com transição gradual no ângulo esplênico e sem lesão obstrutiva."
+      ],
+      "comentario": "Síndrome de Ogilvie (pseudo-obstrução colônica aguda). Jejum, sonda, correção de eletrólitos e suspensão de opioides; se ceco > 10–12 cm ou falha em 24–48 h, neostigmina 2 mg IV com monitorização ou descompressão colonoscópica.",
+      "revisado": false
+    },
+    {
+      "id": "mdificil-hipofosfatasia",
+      "data": "2027-01-18",
+      "nivel": "mdificil",
+      "diagnostico": "Hipofosfatasia",
+      "sinonimos": [
+        "hipofosfatasia",
+        "hipofosfatasia do adulto"
+      ],
+      "dicas": [
+        "Mulher, 45 anos, vem ao ortopedista de plantão com dor na coxa direita há 2 meses, sem trauma.",
+        "Já teve três fraturas por estresse nos metatarsos. Perdeu os dentes de leite precocemente, aos 3 anos, ainda com a raiz.",
+        "Densitometria com osteopenia; o ortopedista quer iniciar alendronato. Cálcio e fósforo séricos normais.",
+        "Dor à palpação da diáfise femoral lateral; radiografia com pseudofratura cortical lateral subtrocantérica.",
+        "Fosfatase alcalina de 16 U/L (baixa) em várias dosagens, piridoxal-5'-fosfato plasmático elevado e mutação no gene ALPL."
+      ],
+      "comentario": "Hipofosfatasia do adulto: fosfatase alcalina baixa com fraturas por estresse e perda precoce de dentes. Bisfosfonatos são contraindicados; a terapia específica é a asfotase alfa.",
+      "revisado": false
+    },
+    {
+      "id": "facil-fratura-de-arcos-costais",
+      "data": "2027-01-19",
+      "nivel": "facil",
+      "diagnostico": "Fratura de arcos costais",
+      "sinonimos": [
+        "fratura de costela",
+        "fratura de costelas",
+        "fratura costal",
+        "fratura de arcos costais",
+        "fratura de arco costal",
+        "fratura de arcos costais a direita"
+      ],
+      "dicas": [
+        "Homem, 76 anos, chega à UPA com dor torácica à direita desde ontem.",
+        "Escorregou no banheiro e bateu o lado do tórax na borda da pia. A dor piora muito ao respirar fundo e ao tossir.",
+        "Usa AAS. Nega perda de consciência, dispneia importante ou hemoptise.",
+        "Dor à compressão pontual na linha axilar média à direita, com crepitação óssea local. Murmúrio vesicular presente bilateralmente, SpO2 95%.",
+        "Radiografia de tórax: traço de descontinuidade cortical no 7º e 8º arcos costais à direita, sem pneumotórax ou hemotórax."
+      ],
+      "comentario": "Fratura de arcos costais. Em idosos, a analgesia multimodal e a fisioterapia respiratória previnem atelectasia e pneumonia; ≥ 3 costelas ou idade avançada pedem observação.",
+      "revisado": false
+    },
+    {
+      "id": "inter-abscesso-hepatico-piogenico",
+      "data": "2027-01-19",
+      "nivel": "inter",
+      "diagnostico": "Abscesso hepático piogênico",
+      "sinonimos": [
+        "abscesso hepatico",
+        "abscesso hepatico piogenico",
+        "abscesso hepatico bacteriano",
+        "abscesso piogenico do figado",
+        "abscesso de figado",
+        "abscesso hepatico por klebsiella"
+      ],
+      "dicas": [
+        "Homem, 61 anos, vem ao pronto-socorro com febre e calafrios há 10 dias.",
+        "Sente dor contínua no lado direito, abaixo das costelas, que irradia para o ombro direito. Perdeu o apetite.",
+        "Diabético com HbA1c de 11%. Nega viagens, diarreia ou contato com água de enchente.",
+        "Febril (39 °C), hepatomegalia dolorosa e dor à percussão sobre o fígado. Icterícia discreta. Leucócitos 21.000/mm³.",
+        "TC de abdome: lesão hipodensa multisseptada de 7 cm no lobo direito, com realce periférico; punção guiada com pus e cultura positiva para Klebsiella pneumoniae. Sorologia para ameba negativa."
+      ],
+      "comentario": "Abscesso hepático piogênico por Klebsiella (comum em diabéticos). Drenagem percutânea guiada mais antibiótico (ceftriaxona + metronidazol) por 4 a 6 semanas; fazer fundoscopia pelo risco de endoftalmite.",
+      "revisado": false
+    },
+    {
+      "id": "dificil-febre-tifoide",
+      "data": "2027-01-19",
+      "nivel": "dificil",
+      "diagnostico": "Febre tifoide",
+      "sinonimos": [
+        "febre tifoide",
+        "tifo abdominal",
+        "salmonella typhi",
+        "febre enterica",
+        "salmonelose tifoide",
+        "infeccao por salmonella typhi"
+      ],
+      "dicas": [
+        "Homem, 25 anos, vem ao pronto-socorro com febre há 10 dias.",
+        "A febre foi subindo dia a dia, com cefaleia, dor abdominal difusa e prisão de ventre que virou diarreia nesta semana.",
+        "Voltou há 3 semanas de uma comunidade ribeirinha no Pará, onde bebia água sem tratamento.",
+        "Temperatura 39,6 °C com FC de 76 bpm. Língua saburrosa, hepatoesplenomegalia e máculas rosadas de 2–4 mm no abdome que somem à digitopressão. Leucócitos 3.200/mm³.",
+        "Hemocultura positiva para Salmonella enterica sorotipo Typhi. Gota espessa, NS1 e sorologia para leptospirose negativos."
+      ],
+      "comentario": "Febre tifoide: febre em escada, bradicardia relativa, roséolas e leucopenia. Tratamento com ceftriaxona ou azitromicina (resistência crescente a quinolonas) e notificação compulsória.",
+      "revisado": false
+    },
+    {
+      "id": "mdificil-abetalipoproteinemia",
+      "data": "2027-01-19",
+      "nivel": "mdificil",
+      "diagnostico": "Abetalipoproteinemia",
+      "sinonimos": [
+        "abetalipoproteinemia",
+        "sindrome de bassen kornzweig",
+        "bassen kornzweig",
+        "doenca de bassen kornzweig",
+        "deficiencia de mtp"
+      ],
+      "dicas": [
+        "Homem, 19 anos, é levado ao neurologista por desequilíbrio progressivo ao andar.",
+        "Tem diarreia gordurosa e fétida desde bebê e sempre foi magro. Há alguns anos enxerga mal à noite.",
+        "Pais primos de primeiro grau. Uma irmã tem quadro parecido.",
+        "Ataxia sensitiva com Romberg positivo, arreflexia e perda da sensibilidade vibratória. Fundo de olho com retinopatia pigmentar.",
+        "Esfregaço com muitos acantócitos; colesterol total 38 mg/dL, triglicerídeos 9 mg/dL e apolipoproteína B indetectável. Biópsia duodenal com enterócitos repletos de gordura; mutação no gene MTTP."
+      ],
+      "comentario": "Abetalipoproteinemia: má absorção de gordura e de vitaminas lipossolúveis por falta de MTP. Dieta pobre em gordura de cadeia longa e altas doses de vitamina E (além de A, D e K) evitam a progressão neurológica.",
+      "revisado": false
     },
     {
       "id": "facil-convulsao-febril-simples",
