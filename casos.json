@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizado": "2026-10-09",
+  "atualizado": "2026-12-27",
   "distratores": [
     "Angina instável",
     "IAM sem supra de ST",
@@ -2963,6 +2963,679 @@
       ],
       "comentario": "Doença de Behçet: vasculite de vasos de qualquer calibre, com úlceras orais e genitais, uveíte e trombose. Trombose é inflamatória: o tratamento-base é imunossupressão; colchicina para lesões mucocutâneas.",
       "revisado": true
+    },
+    {
+      "id": "facil-angina-instavel",
+      "data": "2027-01-20",
+      "nivel": "facil",
+      "diagnostico": "Angina instável",
+      "sinonimos": [
+        "angina instavel",
+        "angina instavel de alto risco",
+        "angina instavel progressiva",
+        "angina instavel em crescendo"
+      ],
+      "dicas": [
+        "Homem, 64 anos, chega à UPA com dor no peito que o acordou de madrugada.",
+        "Dor em aperto, retroesternal, que durou cerca de 15 minutos e passou sozinha. Há 2 semanas sente a mesma dor aos pequenos esforços, cada vez mais frequente.",
+        "Hipertenso, diabético e tabagista. Chega sem dor.",
+        "PA 150/90 mmHg, FC 82 bpm, SpO2 97%. Ausculta cardíaca e pulmonar normais, sem sinais de congestão.",
+        "ECG com infradesnivelamento de ST de 1 mm em V4–V6 durante novo episódio de dor, que normaliza após nitrato; troponina ultrassensível seriada (0, 1 e 3 h) sempre abaixo do percentil 99, sem curva."
+      ],
+      "comentario": "Angina instável: síndrome coronariana aguda sem supra com troponina normal. Internar, AAS, anticoagulação e estratificação; alteração dinâmica do ST indica alto risco e cateterismo precoce (< 24 h).",
+      "revisado": false
+    },
+    {
+      "id": "inter-ingestao-de-bateria-de-botao",
+      "data": "2027-01-20",
+      "nivel": "inter",
+      "diagnostico": "Ingestão de bateria de botão",
+      "sinonimos": [
+        "ingestao de bateria de botao",
+        "bateria de botao",
+        "bateria de botao no esofago",
+        "ingestao de bateria",
+        "pilha de botao",
+        "ingestao de pilha de botao",
+        "ingestao de bateria de litio",
+        "bateria de litio no esofago",
+        "corpo estranho esofagico bateria de botao"
+      ],
+      "dicas": [
+        "Menino, 2 anos, trazido ao pronto-socorro porque está babando muito e recusando comida.",
+        "Há 2 horas a mãe o encontrou chorando ao lado do controle remoto aberto. Engasgou, tossiu e depois se acalmou, mas não aceita a mamadeira.",
+        "Sem doenças prévias, vacinação em dia. Não há produtos de limpeza ao alcance.",
+        "Sialorreia e choro ao deglutir, sem estridor e sem desconforto respiratório. Ausculta pulmonar normal; abdome flácido.",
+        "Radiografia cervical e de tórax: objeto radiopaco circular de 20 mm no esôfago proximal, com duplo contorno (halo) na incidência AP e degrau no perfil."
+      ],
+      "comentario": "Bateria de botão no esôfago é emergência: remoção endoscópica imediata (idealmente em até 2 h) pelo risco de necrose, perfuração e fístula aortoesofágica. Enquanto aguarda, mel em maiores de 1 ano se a ingestão foi há menos de 12 h.",
+      "revisado": false
+    },
+    {
+      "id": "dificil-trombocitopenia-induzida-por-heparina",
+      "data": "2027-01-20",
+      "nivel": "dificil",
+      "diagnostico": "Trombocitopenia induzida por heparina",
+      "sinonimos": [
+        "trombocitopenia induzida por heparina",
+        "plaquetopenia induzida por heparina",
+        "trombocitopenia por heparina",
+        "plaquetopenia por heparina",
+        "tih",
+        "hit",
+        "tih tipo 2",
+        "tih tipo ii",
+        "hit tipo 2",
+        "trombocitopenia induzida por heparina tipo 2"
+      ],
+      "dicas": [
+        "Mulher, 67 anos, internada, está com a perna esquerda inchada e dolorosa.",
+        "Está no 8º dia de pós-operatório de artroplastia total do joelho; as plaquetas, que eram 260.000/mm³, caíram para 95.000/mm³ a partir do 5º dia.",
+        "Recebe tromboprofilaxia com heparina não fracionada subcutânea desde a cirurgia. Sem sangramentos, sem sinais de sepse e sem medicamentos novos.",
+        "Panturrilha esquerda edemaciada e empastada; lesões eritematosas com centro necrótico nos locais das injeções subcutâneas no abdome. Sem petéquias.",
+        "Doppler com trombose de veia poplítea esquerda; escore 4T de 7 pontos; ELISA anti-PF4/heparina fortemente positivo, confirmado por teste funcional de liberação de serotonina."
+      ],
+      "comentario": "TIH: queda > 50% das plaquetas entre o 5º e o 10º dia de heparina, com trombose. Suspender toda heparina e iniciar anticoagulante não heparínico (argatrobana, fondaparinux ou DOAC); não transfundir plaquetas nem iniciar varfarina antes da recuperação plaquetária.",
+      "revisado": false
+    },
+    {
+      "id": "mdificil-amiloidose-por-transtirretina",
+      "data": "2027-01-20",
+      "nivel": "mdificil",
+      "diagnostico": "Amiloidose por transtirretina",
+      "sinonimos": [
+        "amiloidose por transtirretina",
+        "amiloidose attr",
+        "amiloidose ttr",
+        "attr",
+        "attr cm",
+        "attrwt",
+        "attr wt",
+        "amiloidose attr selvagem",
+        "amiloidose cardiaca por transtirretina",
+        "cardiomiopatia amiloide por transtirretina",
+        "cardiomiopatia amiloide attr",
+        "amiloidose senil",
+        "amiloidose transtirretina selvagem"
+      ],
+      "dicas": [
+        "Homem, 78 anos, chega ao pronto-socorro com falta de ar e inchaço nas pernas.",
+        "Há 1 ano cansa aos pequenos esforços. Parou o anti-hipertensivo porque a pressão vive baixa e sente tontura ao levantar.",
+        "Operou túnel do carpo dos dois lados há 8 anos e tem estenose de canal lombar. Sem mieloma ou doença renal conhecidos.",
+        "Turgência jugular, estertores em bases, hepatomegalia e edema 3+/4+ de membros inferiores; hipotensão ortostática.",
+        "Ecocardiograma com hipertrofia concêntrica (septo 18 mm) e strain longitudinal com preservação apical, mas ECG de baixa voltagem; cintilografia com pirofosfato-99mTc com captação miocárdica grau 3; imunofixação sérica e urinária e cadeias leves livres sem proteína monoclonal."
+      ],
+      "comentario": "Amiloidose por transtirretina (forma selvagem): IC de fração preservada com baixa voltagem desproporcional à hipertrofia e túnel do carpo bilateral. Cintilografia grau 2–3 sem proteína monoclonal confirma sem biópsia; tafamidis e pesquisa de mutação no gene TTR.",
+      "revisado": false
+    },
+    {
+      "id": "facil-enterobiase",
+      "data": "2027-01-21",
+      "nivel": "facil",
+      "diagnostico": "Enterobíase",
+      "sinonimos": [
+        "enterobiase",
+        "oxiurose",
+        "oxiuriase",
+        "oxiuros",
+        "enterobius",
+        "enterobius vermicularis",
+        "verminose por oxiuros",
+        "infeccao por enterobius"
+      ],
+      "dicas": [
+        "Menino, 6 anos, trazido à UPA pela mãe por irritação e choro à noite.",
+        "Coça muito a região anal, principalmente de madrugada, e acorda várias vezes. Sem diarreia, sangue nas fezes ou febre.",
+        "Frequenta creche e rói as unhas; a irmã mais velha tem a mesma coceira.",
+        "Bom estado geral. Escoriações perianais por coçadura, sem vesículas, fissuras ou secreção; abdome normal.",
+        "Teste da fita adesiva (método de Graham) colhido pela manhã, antes do banho: ovos alongados, achatados de um lado, típicos de Enterobius vermicularis."
+      ],
+      "comentario": "Enterobíase (oxiurose): prurido anal noturno; o diagnóstico é pelo método de Graham, já que o parasitológico de fezes costuma ser negativo. Albendazol 400 mg em dose única, repetido em 2 semanas, tratando todos do domicílio.",
+      "revisado": false
+    },
+    {
+      "id": "inter-torax-instavel",
+      "data": "2027-01-21",
+      "nivel": "inter",
+      "diagnostico": "Tórax instável",
+      "sinonimos": [
+        "torax instavel",
+        "torax flacido",
+        "torax oscilante",
+        "retalho costal",
+        "volet costal",
+        "flail chest",
+        "segmento costal instavel"
+      ],
+      "dicas": [
+        "Homem, 45 anos, motociclista, chega ao pronto-socorro após colisão com carro em alta velocidade.",
+        "Bateu o lado esquerdo do tórax no guidão. Queixa dor intensa e falta de ar crescente.",
+        "Usava capacete; sem perda de consciência. Tabagista.",
+        "FR 32 irpm, SpO2 86% em ar ambiente. Um segmento da parede torácica esquerda afunda na inspiração e se projeta na expiração (movimento paradoxal), com crepitação de várias costelas. Murmúrio diminuído à esquerda.",
+        "TC de tórax: fraturas em dois pontos do 4º ao 7º arcos costais esquerdos, com contusão pulmonar subjacente e pequeno hemopneumotórax."
+      ],
+      "comentario": "Tórax instável: duas ou mais costelas adjacentes fraturadas em dois ou mais pontos, com movimento paradoxal. O risco vem da contusão pulmonar: oxigênio, analgesia potente (incluindo bloqueio regional), drenagem do hemopneumotórax, ventilação se houver insuficiência respiratória e fixação cirúrgica em casos selecionados.",
+      "revisado": false
+    },
+    {
+      "id": "dificil-mielofibrose-primaria",
+      "data": "2027-01-21",
+      "nivel": "dificil",
+      "diagnostico": "Mielofibrose primária",
+      "sinonimos": [
+        "mielofibrose",
+        "mielofibrose primaria",
+        "mielofibrose idiopatica",
+        "metaplasia mieloide agnogenica",
+        "mielofibrose com metaplasia mieloide",
+        "mielofibrose idiopatica cronica"
+      ],
+      "dicas": [
+        "Homem, 68 anos, procura o pronto-socorro por cansaço progressivo e barriga crescendo há 6 meses.",
+        "Sente peso do lado esquerdo do abdome e enche rápido ao comer. Perdeu 7 kg, tem sudorese noturna e febre baixa ocasional.",
+        "Sem etilismo ou hepatopatia conhecida. Nunca morou em área endêmica de esquistossomose ou leishmaniose.",
+        "Descorado 2+/4+, baço palpável até a fossa ilíaca esquerda e fígado a 4 cm do rebordo costal. Sem linfonodomegalias.",
+        "Hb 8,9 g/dL com hemácias em lágrima (dacriócitos) e leucoeritroblastose; aspirado medular seco; biópsia de medula com fibrose reticulínica grau 3 e megacariócitos atípicos; mutação JAK2 V617F positiva."
+      ],
+      "comentario": "Mielofibrose primária: dacriócitos, leucoeritroblastose, punção seca e esplenomegalia maciça. Estratificar o risco (DIPSS); inibidor de JAK (ruxolitinibe) para sintomas e baço, e transplante alogênico nos pacientes de alto risco elegíveis.",
+      "revisado": false
+    },
+    {
+      "id": "mdificil-doenca-de-kennedy",
+      "data": "2027-01-21",
+      "nivel": "mdificil",
+      "diagnostico": "Doença de Kennedy",
+      "sinonimos": [
+        "doenca de kennedy",
+        "kennedy",
+        "sindrome de kennedy",
+        "atrofia muscular espinobulbar",
+        "atrofia muscular bulboespinhal",
+        "atrofia muscular bulboespinal",
+        "atrofia muscular espinal e bulbar",
+        "atrofia muscular espinobulbar ligada ao x",
+        "amsb",
+        "sbma"
+      ],
+      "dicas": [
+        "Homem, 52 anos, vem ao pronto-socorro após engasgar com comida e tossir muito.",
+        "Há 5 anos tem fraqueza lenta e progressiva nas pernas e braços, câimbras e tremor nas mãos; agora tem dificuldade para engolir e a voz ficou anasalada.",
+        "Notou aumento das mamas há 15 anos e tem diabetes. Um tio materno teve quadro igual; mãe e irmãs são saudáveis.",
+        "Fraqueza e atrofia proximais, fasciculações no queixo e ao redor da boca, língua atrófica com fasciculações; reflexos diminuídos, sem Babinski ou hiper-reflexia. Ginecomastia bilateral, testículos pequenos e vibratória reduzida nos pés.",
+        "CK 1.200 U/L; eletroneuromiografia com denervação crônica difusa e potenciais sensitivos reduzidos; teste genético com expansão de 47 repetições CAG no gene do receptor de androgênio, no cromossomo X."
+      ],
+      "comentario": "Doença de Kennedy (atrofia muscular espinobulbar): doença do neurônio motor inferior ligada ao X, com fasciculações periorais, ginecomastia e neuropatia sensitiva, sem sinais de primeiro neurônio, ao contrário da ELA. Suporte (fonoterapia, fisioterapia) e aconselhamento genético.",
+      "revisado": false
+    },
+    {
+      "id": "facil-tricomoniase",
+      "data": "2027-01-22",
+      "nivel": "facil",
+      "diagnostico": "Tricomoníase",
+      "sinonimos": [
+        "tricomoniase",
+        "tricomoniase vaginal",
+        "trichomonas",
+        "trichomonas vaginalis",
+        "tricomonas",
+        "vaginite por trichomonas",
+        "colpite por trichomonas",
+        "tricomoniase genital"
+      ],
+      "dicas": [
+        "Mulher, 28 anos, procura a UPA por corrimento vaginal há 1 semana.",
+        "Corrimento abundante, amarelo-esverdeado e bolhoso, com odor desagradável, ardor ao urinar e dor na relação sexual.",
+        "Novo parceiro sexual há 2 meses, sem preservativo. Sem febre ou dor pélvica.",
+        "Ao exame especular, paredes vaginais hiperemiadas e colo com pontilhado hemorrágico (aspecto de framboesa). pH vaginal 6,0. Sem dor à mobilização do colo.",
+        "Exame a fresco do conteúdo vaginal: protozoários flagelados, piriformes e móveis, com muitos leucócitos."
+      ],
+      "comentario": "Tricomoníase: IST por Trichomonas vaginalis. Metronidazol por 7 dias (ou 2 g em dose única), tratar a parceria sexual e oferecer testagem para HIV, sífilis e hepatites.",
+      "revisado": false
+    },
+    {
+      "id": "inter-intoxicacao-por-etilenoglicol",
+      "data": "2027-01-22",
+      "nivel": "inter",
+      "diagnostico": "Intoxicação por etilenoglicol",
+      "sinonimos": [
+        "intoxicacao por etilenoglicol",
+        "etilenoglicol",
+        "envenenamento por etilenoglicol",
+        "intoxicacao por anticongelante",
+        "intoxicacao por fluido de radiador",
+        "intoxicacao por aditivo de radiador"
+      ],
+      "dicas": [
+        "Homem, 50 anos, trazido ao pronto-socorro por confusão mental e vômitos.",
+        "A família conta que há 12 horas ele parecia embriagado, mas sem cheiro de álcool; depois ficou sonolento e começou a respirar rápido.",
+        "Etilista, trabalha como mecânico e guarda galões de produtos automotivos em casa.",
+        "Sonolento (Glasgow 12), respiração rápida e profunda (Kussmaul), PA 100/60 mmHg. Fundo de olho normal, pupilas reativas, sem hálito etílico.",
+        "Gasometria com pH 7,08 e HCO3 6 mEq/L, ânion gap 32 e gap osmolar 40 mOsm/kg; creatinina 2,8 mg/dL; urina com numerosos cristais de oxalato de cálcio em envelope e em agulha."
+      ],
+      "comentario": "Intoxicação por etilenoglicol: acidose com ânion gap e gap osmolar altos, lesão renal e cristais de oxalato de cálcio (o metanol lesa a retina). Fomepizol (ou etanol, se indisponível), bicarbonato, tiamina e piridoxina, e hemodiálise precoce.",
+      "revisado": false
+    },
+    {
+      "id": "dificil-diverticulo-de-zenker",
+      "data": "2027-01-22",
+      "nivel": "dificil",
+      "diagnostico": "Divertículo de Zenker",
+      "sinonimos": [
+        "diverticulo de zenker",
+        "zenker",
+        "diverticulo faringoesofagico",
+        "diverticulo faringo esofagico",
+        "diverticulo cricofaringeo",
+        "diverticulo hipofaringeo",
+        "diverticulo de pulsao faringoesofagico"
+      ],
+      "dicas": [
+        "Homem, 74 anos, vem ao pronto-socorro por tosse e febre há 3 dias.",
+        "Há 1 ano a comida para no alto do pescoço logo ao engolir e volta para a boca sem digerir, às vezes horas depois. Tem mau hálito persistente.",
+        "Teve duas pneumonias no último ano e perdeu 5 kg. Às vezes acorda tossindo, com restos de comida no travesseiro.",
+        "Estertores em base direita. Ao deglutir água, ouve-se gorgolejo cervical; abaulamento mole à esquerda do pescoço que esvazia à compressão.",
+        "Esofagograma baritado: bolsa de 4 cm posterior na transição faringoesofágica, logo acima do músculo cricofaríngeo (triângulo de Killian), com retenção de contraste."
+      ],
+      "comentario": "Divertículo de Zenker: pseudodivertículo de pulsão no triângulo de Killian, com regurgitação de alimento não digerido, halitose e aspiração. Cuidado na endoscopia (risco de perfuração); se sintomático, miotomia do cricofaríngeo endoscópica ou cirúrgica.",
+      "revisado": false
+    },
+    {
+      "id": "mdificil-actinomicose-cervicofacial",
+      "data": "2027-01-22",
+      "nivel": "mdificil",
+      "diagnostico": "Actinomicose cervicofacial",
+      "sinonimos": [
+        "actinomicose",
+        "actinomicose cervicofacial",
+        "actinomicose cervico facial",
+        "actinomyces",
+        "actinomyces israelii",
+        "infeccao por actinomyces"
+      ],
+      "dicas": [
+        "Homem, 45 anos, procura o pronto-socorro por um inchaço duro na mandíbula esquerda há 2 meses.",
+        "O inchaço cresceu devagar, quase sem dor, e há 1 semana começou a sair secreção amarelada por furinhos na pele. Abre pouco a boca.",
+        "Extraiu um molar inferior esquerdo há 3 meses e tem dentes em mau estado. Usou cefalexina por 7 dias, melhorou um pouco e piorou ao parar.",
+        "Massa endurecida, de consistência lenhosa, no ângulo da mandíbula esquerda, com pele violácea e vários trajetos fistulosos drenando secreção com pequenos grânulos amarelados; trismo. Sem linfonodomegalia cervical.",
+        "Exame direto da secreção: grânulos de enxofre com filamentos gram-positivos ramificados, não álcool-ácido-resistentes; cultura em anaerobiose com crescimento de Actinomyces israelii."
+      ],
+      "comentario": "Actinomicose cervicofacial: massa lenhosa com fístulas e grânulos de enxofre após manipulação dentária, que atravessa planos teciduais e simula tumor. Penicilina ou amoxicilina em dose alta por meses, com desbridamento e tratamento dentário.",
+      "revisado": false
+    },
+    {
+      "id": "facil-sifilis-primaria",
+      "data": "2027-01-23",
+      "nivel": "facil",
+      "diagnostico": "Sífilis primária",
+      "sinonimos": [
+        "sifilis primaria",
+        "cancro duro",
+        "protossifiloma",
+        "cancro sifilitico",
+        "sifilis recente primaria",
+        "lues primaria"
+      ],
+      "dicas": [
+        "Homem, 24 anos, vem à UPA por uma ferida no pênis.",
+        "Lesão única que surgiu há 10 dias; não dói e não coça. Notou também ínguas na virilha.",
+        "Relação sexual sem preservativo com parceria casual há cerca de 3 semanas. Nunca teve lesões no local.",
+        "Úlcera única de 1 cm no sulco balanoprepucial, de bordas elevadas, fundo limpo e base endurecida, indolor. Linfonodos inguinais bilaterais aumentados, firmes e indolores.",
+        "Teste treponêmico rápido reagente e VDRL reagente 1:16; teste rápido para HIV não reagente."
+      ],
+      "comentario": "Sífilis primária (cancro duro): úlcera única, indolor, de base endurecida, com adenopatia inguinal indolor. Penicilina G benzatina 2,4 milhões UI IM em dose única, notificar, tratar as parcerias e seguir com VDRL.",
+      "revisado": false
+    },
+    {
+      "id": "inter-gangrena-de-fournier",
+      "data": "2027-01-23",
+      "nivel": "inter",
+      "diagnostico": "Gangrena de Fournier",
+      "sinonimos": [
+        "gangrena de fournier",
+        "fournier",
+        "sindrome de fournier",
+        "doenca de fournier",
+        "fasceite necrosante perineal",
+        "fasceite necrotizante perineal",
+        "fasceite necrosante do perineo"
+      ],
+      "dicas": [
+        "Homem, 62 anos, chega ao pronto-socorro com dor e inchaço na bolsa escrotal há 3 dias.",
+        "A dor começou perto do ânus e se espalhou rápido para o escroto, muito mais intensa do que o aspecto da pele sugeria no início. Febre e calafrios.",
+        "Diabético mal controlado (HbA1c 12%) e obeso. Tratou um abscesso perianal em casa com compressas.",
+        "PA 88/50 mmHg, FC 124 bpm, 39 °C. Escroto e períneo edemaciados, eritemato-violáceos, com áreas de necrose escura, bolhas, crepitação à palpação e odor fétido.",
+        "TC de pelve: gás no subcutâneo dissecando os planos fasciais do períneo e do escroto até a parede abdominal inferior; lactato 5 mmol/L."
+      ],
+      "comentario": "Gangrena de Fournier: fasceíte necrosante do períneo e da genitália. Desbridamento cirúrgico amplo e imediato (com reabordagens), antibiótico de amplo espectro associado a clindamicina e suporte da sepse; exame de imagem nunca deve atrasar a cirurgia.",
+      "revisado": false
+    },
+    {
+      "id": "dificil-doenca-da-arranhadura-do-gato",
+      "data": "2027-01-23",
+      "nivel": "dificil",
+      "diagnostico": "Doença da arranhadura do gato",
+      "sinonimos": [
+        "doenca da arranhadura do gato",
+        "doenca da arranhadura de gato",
+        "doenca de arranhadura do gato",
+        "arranhadura do gato",
+        "febre da arranhadura do gato",
+        "bartonella henselae",
+        "infeccao por bartonella henselae",
+        "linforreticulose benigna de inoculacao"
+      ],
+      "dicas": [
+        "Menino, 9 anos, levado ao pronto-socorro por um caroço doloroso na axila direita há 2 semanas.",
+        "Teve febre baixa e cansaço no início. O caroço foi crescendo, ficou vermelho e agora está amolecendo.",
+        "Ganhou um filhote de gato há 1 mês e brinca muito com ele. Sem perda de peso ou sudorese noturna.",
+        "Pápula crostosa no dorso da mão direita, onde foi arranhado. Linfonodo axilar direito de 4 cm, doloroso, com eritema e flutuação. Sem hepatoesplenomegalia.",
+        "Sorologia IgG para Bartonella henselae 1:512 por imunofluorescência; PCR do aspirado do linfonodo positiva para B. henselae."
+      ],
+      "comentario": "Doença da arranhadura do gato (Bartonella henselae): linfadenite regional semanas após arranhão de filhote. Costuma regredir sozinha; azitromicina por 5 dias acelera a regressão; se flutuar, aspirar com agulha em vez de incisar (risco de fístula).",
+      "revisado": false
+    },
+    {
+      "id": "mdificil-sindrome-vexas",
+      "data": "2027-01-23",
+      "nivel": "mdificil",
+      "diagnostico": "Síndrome VEXAS",
+      "sinonimos": [
+        "sindrome vexas",
+        "vexas",
+        "sindrome de vexas",
+        "sindrome vexas uba1",
+        "vexas uba1"
+      ],
+      "dicas": [
+        "Homem, 67 anos, chega ao pronto-socorro com febre e manchas vermelhas doloridas na pele.",
+        "Há 1 ano tem febres recorrentes, perda de peso e crises de orelhas e nariz vermelhos e doloridos; teve uma trombose venosa na perna há 6 meses.",
+        "Melhora com prednisona acima de 20 mg/dia, mas piora sempre que tenta reduzir. Já recebeu diagnósticos de policondrite e de síndrome mielodisplásica de baixo risco.",
+        "38,7 °C. Placas eritematosas infiltradas e dolorosas no tronco, condrite auricular bilateral poupando o lóbulo e edema periorbitário. Sem linfonodomegalias.",
+        "Anemia macrocítica (VCM 108 fL) e plaquetas 95.000/mm³; mielograma com vacúolos citoplasmáticos em precursores mieloides e eritroides; sequenciamento com mutação somática no gene UBA1 (p.Met41Thr)."
+      ],
+      "comentario": "Síndrome VEXAS: doença autoinflamatória adquirida por mutação somática do UBA1 em homens acima de 50 anos, com policondrite, dermatose neutrofílica, tromboses, macrocitose e vacúolos nos precursores medulares. É corticodependente; opções incluem inibidor de JAK (ruxolitinibe), azacitidina e transplante alogênico.",
+      "revisado": false
+    },
+    {
+      "id": "facil-tinea-corporis",
+      "data": "2027-01-24",
+      "nivel": "facil",
+      "diagnostico": "Tinea corporis",
+      "sinonimos": [
+        "tinea corporis",
+        "tinha do corpo",
+        "tinea do corpo",
+        "tinha corporis",
+        "dermatofitose corporal",
+        "dermatofitose do corpo",
+        "impingem",
+        "impinge"
+      ],
+      "dicas": [
+        "Mulher, 32 anos, procura a UPA por manchas que coçam no braço.",
+        "Começou há 1 mês como uma mancha pequena que foi crescendo em anel, com o centro clareando. Passou uma pomada de corticoide e piorou.",
+        "Tem um gato filhote em casa que está perdendo pelo em placas.",
+        "Duas placas anulares eritematosas no antebraço, com borda elevada, descamativa e com pequenas vesículas, e centro mais claro.",
+        "Exame micológico direto do raspado da borda com KOH: hifas septadas hialinas; cultura com crescimento de Microsporum canis."
+      ],
+      "comentario": "Tinea corporis (dermatofitose), aqui zoofílica por Microsporum canis. Antifúngico tópico (azólico ou terbinafina) por 2 a 4 semanas; corticoide tópico mascara e piora o quadro. Levar o gato ao veterinário.",
+      "revisado": false
+    },
+    {
+      "id": "inter-sequestro-esplenico-agudo",
+      "data": "2027-01-24",
+      "nivel": "inter",
+      "diagnostico": "Sequestro esplênico agudo",
+      "sinonimos": [
+        "sequestro esplenico",
+        "sequestro esplenico agudo",
+        "crise de sequestro esplenico",
+        "sequestro esplenico na doenca falciforme",
+        "sequestro esplenico agudo falciforme"
+      ],
+      "dicas": [
+        "Menina, 2 anos, trazida ao pronto-socorro por palidez e prostração súbitas.",
+        "Teve febre baixa e coriza ontem; hoje amanheceu muito pálida, sonolenta e com a barriga crescendo do lado esquerdo.",
+        "Teste do pezinho com hemoglobina SS; acompanha na hematologia. Hb habitual de 8,5 g/dL.",
+        "FC 168 bpm, PA 70/40 mmHg, enchimento capilar de 4 s, mucosas muito descoradas. Baço firme, palpável a 6 cm do rebordo costal esquerdo; fígado normal.",
+        "Hb 3,8 g/dL (queda de quase 5 g/dL em relação ao basal), reticulócitos 15% e plaquetas 90.000/mm³."
+      ],
+      "comentario": "Sequestro esplênico agudo na doença falciforme: queda de Hb ≥ 2 g/dL com aumento agudo do baço e reticulocitose (na crise aplástica os reticulócitos caem). Expansão volêmica e transfusão em pequenas alíquotas, pois o sangue sequestrado volta à circulação; ensinar os pais a palpar o baço.",
+      "revisado": false
+    },
+    {
+      "id": "dificil-silicose",
+      "data": "2027-01-24",
+      "nivel": "dificil",
+      "diagnostico": "Silicose",
+      "sinonimos": [
+        "silicose",
+        "silicose pulmonar",
+        "silicose cronica",
+        "silicose complicada",
+        "pneumoconiose por silica",
+        "fibrose macica progressiva por silica"
+      ],
+      "dicas": [
+        "Homem, 47 anos, vem ao pronto-socorro por falta de ar aos esforços que piora há 1 ano.",
+        "Tosse seca e cansaço; hoje não conseguiu subir a ladeira até o trabalho. Sem febre ou perda de peso.",
+        "Trabalha há 25 anos com jateamento de areia e corte de granito em marmoraria, quase sempre sem máscara. Nunca fumou.",
+        "SpO2 92% em ar ambiente, estertores finos esparsos, sem baqueteamento digital. Sem linfonodos palpáveis.",
+        "TC de tórax: múltiplos nódulos centrolobulares e subpleurais nos lobos superiores, com conglomerados (fibrose maciça progressiva) e linfonodos hilares com calcificação em casca de ovo."
+      ],
+      "comentario": "Silicose: nódulos em lobos superiores e calcificação ganglionar em casca de ovo após anos de exposição à sílica. Afastar da exposição, notificar como doença ocupacional (CAT) e rastrear tuberculose, cujo risco é muito maior.",
+      "revisado": false
+    },
+    {
+      "id": "mdificil-sindrome-de-dubin-johnson",
+      "data": "2027-01-24",
+      "nivel": "mdificil",
+      "diagnostico": "Síndrome de Dubin-Johnson",
+      "sinonimos": [
+        "sindrome de dubin johnson",
+        "dubin johnson",
+        "doenca de dubin johnson",
+        "sindrome de dubin-johnson",
+        "dubin-johnson"
+      ],
+      "dicas": [
+        "Homem, 22 anos, vai ao pronto-socorro porque os olhos ficaram amarelos.",
+        "A icterícia vai e volta desde a adolescência e piorou depois de uma gastroenterite. Urina escura, fezes de cor normal, sem coceira ou dor abdominal.",
+        "Não bebe nem usa medicamentos. A irmã teve icterícia ao usar anticoncepcional.",
+        "Bom estado geral, icterícia escleral 2+/4+, sem estigmas de hepatopatia crônica, hepatoesplenomegalia ou escoriações.",
+        "Bilirrubina total 5,8 mg/dL (direta 4,2), transaminases, fosfatase alcalina e GGT normais; colangiorressonância normal; coproporfirina urinária total normal com > 80% de isômero I; biópsia hepática com pigmento negro-acastanhado nos hepatócitos centrolobulares."
+      ],
+      "comentario": "Síndrome de Dubin-Johnson: hiperbilirrubinemia conjugada benigna por defeito do transportador MRP2 (ABCC2), com enzimas normais, coproporfirina I > 80% e fígado pigmentado. Não exige tratamento; anticoncepcionais com estrogênio e gestação pioram a icterícia.",
+      "revisado": false
+    },
+    {
+      "id": "facil-giardiase",
+      "data": "2027-01-25",
+      "nivel": "facil",
+      "diagnostico": "Giardíase",
+      "sinonimos": [
+        "giardiase",
+        "giardia",
+        "giardia lamblia",
+        "giardia intestinalis",
+        "giardia duodenalis",
+        "lambliase",
+        "giardiose"
+      ],
+      "dicas": [
+        "Menina, 5 anos, levada à UPA por diarreia há 3 semanas.",
+        "Fezes amolecidas, claras, gordurosas e muito fétidas, que boiam no vaso; distensão, cólica e muitos gases. Sem sangue.",
+        "Frequenta creche, onde outras crianças tiveram quadro parecido. Perdeu 1 kg no período. Bebe água sem filtrar.",
+        "Afebril, hidratada, abdome distendido e timpânico, ruídos aumentados, sem dor à descompressão.",
+        "Parasitológico de fezes (3 amostras): cistos ovais com 4 núcleos e trofozoítos piriformes binucleados."
+      ],
+      "comentario": "Giardíase: diarreia arrastada com esteatorreia e má absorção. Metronidazol por 5 a 7 dias (alternativas: tinidazol, secnidazol ou nitazoxanida) e orientação sobre água tratada e higiene das mãos.",
+      "revisado": false
+    },
+    {
+      "id": "inter-mastoidite-aguda",
+      "data": "2027-01-25",
+      "nivel": "inter",
+      "diagnostico": "Mastoidite aguda",
+      "sinonimos": [
+        "mastoidite",
+        "mastoidite aguda",
+        "mastoidite aguda coalescente",
+        "mastoidite coalescente",
+        "mastoidite com abscesso subperiosteal",
+        "otomastoidite",
+        "otomastoidite aguda"
+      ],
+      "dicas": [
+        "Menino, 3 anos, levado ao pronto-socorro por febre e dor de ouvido.",
+        "Há 10 dias teve otite à direita e tomou amoxicilina por 3 dias, parando por conta própria. Há 2 dias a febre voltou e a orelha direita ficou para fora.",
+        "Sem doenças prévias, vacinação em dia. Sem cefaleia, vômitos ou convulsão.",
+        "38,9 °C. Pavilhão auricular direito deslocado para frente e para baixo, apagamento do sulco retroauricular, com edema, eritema e flutuação dolorosa atrás da orelha. Membrana timpânica abaulada e opaca.",
+        "TC de ossos temporais com contraste: velamento das células da mastoide com erosão dos septos e da cortical e abscesso subperiosteal retroauricular; sem trombose do seio sigmoide."
+      ],
+      "comentario": "Mastoidite aguda coalescente com abscesso subperiosteal, complicação da otite média. Internar, antibiótico IV (por exemplo, ceftriaxona com clindamicina), miringotomia e drenagem do abscesso ou mastoidectomia, e pesquisar complicações intracranianas.",
+      "revisado": false
+    },
+    {
+      "id": "dificil-osteomalacia",
+      "data": "2027-01-25",
+      "nivel": "dificil",
+      "diagnostico": "Osteomalácia",
+      "sinonimos": [
+        "osteomalacia",
+        "osteomalacia por deficiencia de vitamina d",
+        "osteomalacia carencial",
+        "osteomalacia pos bariatrica",
+        "osteomalacia nutricional"
+      ],
+      "dicas": [
+        "Mulher, 58 anos, procura o pronto-socorro por dor no quadril e dificuldade para andar.",
+        "Há meses sente dores ósseas difusas na bacia, nas costelas e nas coxas, e fraqueza para levantar da cadeira; agora anda gingando.",
+        "Fez bypass gástrico há 10 anos e abandonou os suplementos. Sai pouco de casa.",
+        "Dor à compressão do esterno, das costelas e das tíbias; fraqueza proximal dos membros inferiores e marcha anserina. Sinal de Chvostek positivo.",
+        "Cálcio 7,9 mg/dL, fósforo 2,1 mg/dL, fosfatase alcalina 520 U/L, 25-OH-vitamina D 6 ng/mL e PTH 210 pg/mL; radiografia da pelve com pseudofraturas de Looser bilaterais nos ramos púbicos."
+      ],
+      "comentario": "Osteomalácia: defeito de mineralização com cálcio e fósforo baixos, fosfatase alcalina e PTH altos e pseudofraturas de Looser (na osteoporose o laboratório é normal). Repor vitamina D em doses altas e cálcio, com controle laboratorial.",
+      "revisado": false
+    },
+    {
+      "id": "mdificil-trombastenia-de-glanzmann",
+      "data": "2027-01-25",
+      "nivel": "mdificil",
+      "diagnostico": "Trombastenia de Glanzmann",
+      "sinonimos": [
+        "trombastenia de glanzmann",
+        "glanzmann",
+        "doenca de glanzmann",
+        "sindrome de glanzmann",
+        "trombastenia",
+        "deficiencia de gpiib iiia",
+        "deficiencia de glicoproteina iib iiia"
+      ],
+      "dicas": [
+        "Mulher, 17 anos, chega ao pronto-socorro com sangramento menstrual intenso há 8 dias.",
+        "Troca o absorvente a cada hora, com coágulos, e sente tontura ao levantar. Sangra muito pelo nariz e pelas gengivas desde a infância.",
+        "Os pais são primos de primeiro grau. Precisou de transfusão após extração dentária. Não usa AAS nem anti-inflamatórios.",
+        "FC 118 bpm, PA 96/60 mmHg, mucosas descoradas 3+/4+. Equimoses em membros e petéquias no palato. Sem hepatoesplenomegalia ou hemartroses.",
+        "Plaquetas 280.000/mm³ de tamanho normal, TP e TTPa normais; agregação plaquetária ausente com ADP, colágeno, epinefrina e ácido araquidônico, mas normal com ristocetina; citometria de fluxo com ausência de GPIIb/IIIa (CD41/CD61)."
+      ],
+      "comentario": "Trombastenia de Glanzmann: deficiência autossômica recessiva da GPIIb/IIIa, com plaquetas normais em número e tamanho e agregação ausente a todos os agonistas, exceto ristocetina. Ácido tranexâmico, controle hormonal da menorragia e, em sangramento grave, transfusão de plaquetas ou fator VII ativado recombinante.",
+      "revisado": false
+    },
+    {
+      "id": "facil-celulite-infecciosa",
+      "data": "2027-01-26",
+      "nivel": "facil",
+      "diagnostico": "Celulite infecciosa",
+      "sinonimos": [
+        "celulite",
+        "celulite infecciosa",
+        "celulite bacteriana",
+        "celulite de membro inferior",
+        "celulite de perna",
+        "celulite nao purulenta"
+      ],
+      "dicas": [
+        "Homem, 52 anos, chega à UPA com a perna direita vermelha e dolorida há 3 dias.",
+        "A vermelhidão começou perto de uma frieira entre os dedos e foi subindo pela perna; teve febre de 38,3 °C ontem.",
+        "Diabético tipo 2 e obeso. Sem trauma, viagem recente ou imobilização.",
+        "Eritema de limites imprecisos, sem borda elevada, quente e doloroso na face anterior da perna, com edema; maceração interdigital no pé. Sem crepitação, bolhas ou dor desproporcional. Pulsos presentes.",
+        "Ultrassonografia: espessamento do subcutâneo com aspecto em paralelepípedo, sem coleção drenável; Doppler venoso sem trombose."
+      ],
+      "comentario": "Celulite infecciosa: infecção da derme profunda e do subcutâneo, de limites imprecisos (na erisipela a borda é elevada e nítida), com porta de entrada interdigital. Cefalexina, elevação do membro e tratamento da tinha interdigital; o ultrassom afasta abscesso.",
+      "revisado": false
+    },
+    {
+      "id": "inter-abscesso-cerebral",
+      "data": "2027-01-26",
+      "nivel": "inter",
+      "diagnostico": "Abscesso cerebral",
+      "sinonimos": [
+        "abscesso cerebral",
+        "abscesso encefalico",
+        "abscesso intracraniano",
+        "abscesso cerebral bacteriano",
+        "abscesso cerebral piogenico",
+        "abscesso frontal",
+        "abscesso cerebral frontal"
+      ],
+      "dicas": [
+        "Homem, 38 anos, vem ao pronto-socorro com dor de cabeça há 10 dias, cada vez pior.",
+        "A dor é contínua e não melhora com analgésicos. Há 2 dias tem dificuldade para mexer a mão esquerda e hoje teve uma crise convulsiva.",
+        "Tratou uma sinusite frontal há 1 mês por apenas 3 dias. HIV não reagente há 6 meses; não usa drogas.",
+        "Temperatura 37,8 °C. Hemiparesia esquerda grau 4 de predomínio braquial e papiledema bilateral. Sem rigidez de nuca.",
+        "RM de crânio: lesão frontal direita com realce anelar fino e liso, edema perilesional e restrição acentuada à difusão no centro (ADC baixo); espectroscopia com picos de aminoácidos e lactato."
+      ],
+      "comentario": "Abscesso cerebral: realce anelar com restrição à difusão no centro diferencia de tumor necrótico. Não colher líquor (risco de herniação); aspiração ou drenagem neurocirúrgica, antibiótico IV prolongado (ceftriaxona com metronidazol) e tratamento do foco sinusal.",
+      "revisado": false
+    },
+    {
+      "id": "dificil-narcolepsia-tipo-1",
+      "data": "2027-01-26",
+      "nivel": "dificil",
+      "diagnostico": "Narcolepsia tipo 1",
+      "sinonimos": [
+        "narcolepsia",
+        "narcolepsia tipo 1",
+        "narcolepsia tipo i",
+        "narcolepsia com cataplexia",
+        "sindrome de gelineau",
+        "doenca de gelineau"
+      ],
+      "dicas": [
+        "Homem, 19 anos, trazido ao pronto-socorro após bater o carro.",
+        "Diz que dormiu ao volante. Há 2 anos tem sono irresistível durante o dia, cochila nas aulas e até conversando, e acorda revigorado após cochilos curtos.",
+        "Quando ri muito ou fica com raiva, os joelhos amolecem e às vezes cai, sem perder a consciência. Vê figuras ao adormecer e às vezes acorda sem conseguir se mexer.",
+        "Exame físico e neurológico normais, IMC 24 kg/m². Escala de sonolência de Epworth 19.",
+        "Polissonografia sem apneia significativa, seguida de teste de latências múltiplas do sono com latência média de 3 min e 4 episódios de sono REM precoce; hipocretina-1 no líquor < 110 pg/mL."
+      ],
+      "comentario": "Narcolepsia tipo 1: sonolência diurna excessiva com cataplexia; teste de latências múltiplas com latência ≤ 8 min e ≥ 2 episódios de REM precoce, ou hipocretina baixa no líquor. Cochilos programados, modafinila ou metilfenidato para a sonolência, oxibato ou antidepressivos para a cataplexia, e orientação sobre direção.",
+      "revisado": false
+    },
+    {
+      "id": "mdificil-sindrome-de-plummer-vinson",
+      "data": "2027-01-26",
+      "nivel": "mdificil",
+      "diagnostico": "Síndrome de Plummer-Vinson",
+      "sinonimos": [
+        "sindrome de plummer vinson",
+        "plummer vinson",
+        "sindrome de plummer-vinson",
+        "plummer-vinson",
+        "sindrome de paterson kelly",
+        "paterson kelly",
+        "sindrome de paterson brown kelly",
+        "disfagia sideropenica"
+      ],
+      "dicas": [
+        "Mulher, 48 anos, vem ao pronto-socorro porque um pedaço de carne parou na garganta.",
+        "Há 1 ano tem dificuldade para engolir sólidos, sentida no alto do pescoço, sem progressão para líquidos. Anda muito cansada.",
+        "Menstruações abundantes há anos, sem acompanhamento. Não fuma nem bebe.",
+        "Palidez cutânea, queilite angular, língua lisa e dolorosa e unhas em colher.",
+        "Hb 7,8 g/dL, VCM 66 fL e ferritina 4 ng/mL; esofagograma e endoscopia com membrana fina no esôfago cervical, logo abaixo da região pós-cricoide."
+      ],
+      "comentario": "Síndrome de Plummer-Vinson: disfagia por membrana no esôfago cervical associada a anemia ferropriva. Repor ferro (que muitas vezes alivia a disfagia), dilatação endoscópica se persistir e vigilância pelo maior risco de carcinoma espinocelular de hipofaringe e esôfago.",
+      "revisado": false
     },
     {
       "id": "facil-convulsao-febril-simples",
